@@ -1,0 +1,701 @@
+{
+  "board": "security",
+  "display_name": "安全",
+  "date": "2026-11-16",
+  "generated_at": "2026-11-16T02:31:00.573167Z",
+  "raw_count": 120,
+  "selected_count": 15,
+  "selection_stats": {
+    "total": 15,
+    "chinese": 7,
+    "direct": 15,
+    "tier_t2": 13,
+    "kind_cn_expert": 7,
+    "kind_media": 5,
+    "tier_t1": 2,
+    "kind_official": 2,
+    "kind_expert": 1,
+    "wechat": 3
+  },
+  "clustering_stats": {
+    "deterministic_merged": 1,
+    "llm_merged": 1,
+    "merged_total": 2
+  },
+  "delivered_filter_stats": {
+    "url": 8,
+    "story": 2,
+    "total": 10
+  },
+  "candidate_share_stats": {},
+  "items": [
+    {
+      "title_zh": "WordPress Core 4.7至7.1.3存在竞争条件远程代码执行漏洞（CVE-2026-119977）",
+      "title_orig": "WordPress Core竞争条件远程代码执行漏洞(CVE-2026-119977）",
+      "summary": "WordPress 核心程序 4.7 至 7.1.3 版本存在竞争条件远程代码执行漏洞（CVE-2026-119977），该漏洞的 CVSS 3.1 评分为 8.1 分（高危），可通过网络利用，虽然攻击复杂度较高，但无需任何权限或用户交互，对机密性、完整性和可用性均造成高影响。",
+      "tags": [
+        "WordPres",
+        "竞争条件",
+        "RCE"
+      ],
+      "url": "https://xz.aliyun.com/news/93320",
+      "source": "xz.aliyun.com",
+      "category": "Synthesis",
+      "published": "2026-11-13T06:24:36+00:00",
+      "cve_ids": [
+        "CVE-2026-119977"
+      ],
+      "selection_reason": "高危核心组件漏洞，影响全球超百万资产，具备复现与防御关注价值",
+      "feed_url": "https://xz.aliyun.com/feed",
+      "feed_title": "先知社区",
+      "source_tier": "t2",
+      "source_kind": "cn_expert",
+      "source_label": "中文安全",
+      "source_key": "xz.aliyun.com",
+      "story_id": "cve:cve-2026-119977",
+      "related_urls": [],
+      "related_count": 0,
+      "score": 8,
+      "score_dimensions": {
+        "impact_scope": 10.0,
+        "actionability": 9.0,
+        "technical_depth": 9.0,
+        "relevance": 10.0,
+        "exploitability": 9.0
+      },
+      "dimension_score": 9.45,
+      "final_score": 10.0,
+      "score_breakdown": {
+        "source_bonus": 0.0,
+        "kind_bonus": 0.3,
+        "freshness_bonus": 0.0,
+        "cn_visibility_bonus": 0.3,
+        "raw_adjustment": 0.6,
+        "applied_adjustment": 0.6
+      }
+    },
+    {
+      "title_zh": "红队内网演练复盘：利用 GLPI 漏洞突破并串联 Kerberos 票据与 RBCD 绕过 Server 2025 防护",
+      "title_orig": "红队实战复盘之 DollarTicket + SPN 劫持 + RBCD 桥接",
+      "summary": "为保护客户隐私，该内网演练在实验室环境中复盘了以 Ubuntu 24.04 GLPI Web 服务器为入口的渗透路径，通过 MSF 模块利用 CVE-2025-24799 未授权 SQL 注入漏洞获取加密密码并耗时数天成功破解出 web 用户密码。",
+      "tags": [
+        "红队实战",
+        "内网渗透",
+        "域渗透"
+      ],
+      "url": "https://xz.aliyun.com/news/93281",
+      "source": "xz.aliyun.com",
+      "category": "Synthesis",
+      "published": "2026-11-12T16:20:49+00:00",
+      "cve_ids": [
+        "CVE-2025-24799"
+      ],
+      "selection_reason": "涵盖最新 Server 2025 域环境绕过与多技术串联的实",
+      "feed_url": "https://xz.aliyun.com/feed",
+      "feed_title": "先知社区",
+      "source_tier": "t2",
+      "source_kind": "cn_expert",
+      "source_label": "中文安全",
+      "source_key": "xz.aliyun.com",
+      "story_id": "cve:cve-2025-24799",
+      "related_urls": [],
+      "related_count": 0,
+      "score": 9,
+      "score_dimensions": {
+        "impact_scope": 8.0,
+        "actionability": 9.0,
+        "technical_depth": 9.0,
+        "relevance": 9.0,
+        "exploitability": 9.0
+      },
+      "dimension_score": 8.8,
+      "final_score": 9.4,
+      "score_breakdown": {
+        "source_bonus": 0.0,
+        "kind_bonus": 0.3,
+        "freshness_bonus": 0.0,
+        "cn_visibility_bonus": 0.3,
+        "raw_adjustment": 0.6,
+        "applied_adjustment": 0.6
+      }
+    },
+    {
+      "title_zh": "rConfig 存在未授权反序列化远程代码执行漏洞 CVE-2026-124079",
+      "title_orig": "深度剖析 CVE-2026-124079：rConfig 未授权反序列化 RCE 漏洞复现与代码审计",
+      "summary": "rConfig 存在未授权反序列化远程代码执行漏洞（CVE-2026-124079），源于其依赖的 Laravel Horizon 队列组件与 Redis 服务配置缺陷，攻击者无需身份认证即可通过未授权 Redis 端口向队列注入恶意序列化对象，并利用 laravel/tinker 组件触发任意命令执行。该漏洞可能导致服务器内明文或弱加密保存的核心网络设备凭据泄露并引发全网沦陷，具体受影响版本原文未披露，官方已发布 8.2.18 等补丁（完整修复版本因原文截断未披露）。",
+      "tags": [
+        "反序列化",
+        "命令执行",
+        "漏洞分析"
+      ],
+      "url": "https://xz.aliyun.com/news/93271",
+      "source": "xz.aliyun.com",
+      "category": "Synthesis",
+      "published": "2026-11-12T10:28:20+00:00",
+      "cve_ids": [
+        "CVE-2026-124079"
+      ],
+      "selection_reason": "剖析未授权Redis队列反序列化RCE原理与Gadget链",
+      "feed_url": "https://xz.aliyun.com/feed",
+      "feed_title": "先知社区",
+      "source_tier": "t2",
+      "source_kind": "cn_expert",
+      "source_label": "中文安全",
+      "source_key": "xz.aliyun.com",
+      "story_id": "cve:cve-2026-124079",
+      "related_urls": [],
+      "related_count": 0,
+      "score": 9,
+      "score_dimensions": {
+        "impact_scope": 8.0,
+        "actionability": 8.0,
+        "technical_depth": 9.0,
+        "relevance": 9.0,
+        "exploitability": 9.0
+      },
+      "dimension_score": 8.7,
+      "final_score": 9.3,
+      "score_breakdown": {
+        "source_bonus": 0.0,
+        "kind_bonus": 0.3,
+        "freshness_bonus": 0.0,
+        "cn_visibility_bonus": 0.3,
+        "raw_adjustment": 0.6,
+        "applied_adjustment": 0.6
+      }
+    },
+    {
+      "title_zh": "Linux内核assoc_array密钥环组件被曝存在未修补的本地提权漏洞",
+      "title_orig": "Unpatched Linux Kernel Keyring Flaw Gives Local Root",
+      "summary": "Linux内核的assoc_array密钥环代码中存在一处未修复的安全漏洞，且目前网络上已出现公开的漏洞利用代码，非特权本地用户可借此直接将自身权限提升至root最高权限级别。由于该漏洞的修复补丁至今尚未合入内核主线代码库，这意味着运行相关内核的系统目前仍面临较高的本地提权安全风险，而原文并未披露具体的漏洞类型、触发条件、受影响内核版本以及官方缓解措施。",
+      "tags": [
+        "Linux内核",
+        "本地提权",
+        "未修补漏洞"
+      ],
+      "url": "https://www.cyberkendra.com/2026/11/linux-kernel-assoc-array-keyring-root-exploit.html",
+      "source": "cyberkendra.com",
+      "category": "Synthesis",
+      "published": "2026-11-15T15:36:45+00:00",
+      "cve_ids": [],
+      "selection_reason": "涉及Linux内核密钥环组件的本地提权漏洞且已有公开利用代码",
+      "feed_url": "https://www.cyberkendra.com/feeds/posts/default",
+      "feed_title": "Cyber Kendra",
+      "source_tier": "t2",
+      "source_kind": "media",
+      "source_label": "安全媒体",
+      "source_key": "cyberkendra.com",
+      "story_id": "url:cyberkendra.com/2026/11/linux-kernel-assoc-array-keyring-root-exploit.html",
+      "related_urls": [
+        "https://x.com/IntCyberDigest/status/2122152424164950266"
+      ],
+      "related_count": 1,
+      "score": 9,
+      "score_dimensions": {
+        "impact_scope": 9.0,
+        "actionability": 8.0,
+        "technical_depth": 8.0,
+        "relevance": 10.0,
+        "exploitability": 9.0
+      },
+      "dimension_score": 8.9,
+      "final_score": 9.2,
+      "score_breakdown": {
+        "source_bonus": 0.0,
+        "kind_bonus": 0.0,
+        "freshness_bonus": 0.3,
+        "cn_visibility_bonus": 0.0,
+        "raw_adjustment": 0.3,
+        "applied_adjustment": 0.3
+      }
+    },
+    {
+      "title_zh": "SCKit 滥用 ScreenConnect 部署未授权远程访问并针对技术人员会话",
+      "title_orig": "SCKit abuses ScreenConnect to deploy remote access and target technician sessions",
+      "summary": "微软安全博客近日发布文章披露，SCKit 正在滥用 ScreenConnect 部署未授权的远程访问，并将攻击目标直接指向技术人员以及技术人员的会话，这一针对性攻击行为值得相关安全团队高度关注。为了帮助防御者有效应对此次安全威胁，该文章重点探讨了 SCKit 滥用 ScreenConnect 实施攻击的完整攻击链条、可行的安全缓解措施，以及如何利用 Microsoft Defender XDR 开展威胁狩猎，不过原文摘要目前尚未进一步披露具体的技术细节与受影响范围。",
+      "tags": [
+        "远程访问",
+        "威胁狩猎",
+        "攻击链"
+      ],
+      "url": "https://www.microsoft.com/en-us/security/blog/2026/11/13/sckit-abuses-screenconnect-deploy-remote-access-target-technician-sessions/",
+      "source": "microsoft.com",
+      "category": "Synthesis",
+      "published": "2026-11-13T21:31:44+00:00",
+      "cve_ids": [],
+      "selection_reason": "揭示 SCKit 滥用工具的攻击链及 XDR 狩猎方法",
+      "feed_url": "https://www.microsoft.com/security/blog/feed/",
+      "feed_title": "Microsoft Security Blog",
+      "source_tier": "t1",
+      "source_kind": "official",
+      "source_label": "官网",
+      "source_key": "microsoft.com",
+      "story_id": "url:microsoft.com/en-us/security/blog/2026/11/13/sckit-abuses-screenconnect-deploy-remote-access-target-technician-sessions",
+      "related_urls": [],
+      "related_count": 0,
+      "score": 8,
+      "score_dimensions": {
+        "impact_scope": 7.0,
+        "actionability": 8.0,
+        "technical_depth": 8.0,
+        "relevance": 9.0,
+        "exploitability": 8.0
+      },
+      "dimension_score": 8.05,
+      "final_score": 8.79,
+      "score_breakdown": {
+        "source_bonus": 1.0,
+        "kind_bonus": 0.5,
+        "freshness_bonus": 0.0,
+        "cn_visibility_bonus": 0.0,
+        "raw_adjustment": 1.5,
+        "applied_adjustment": 0.74
+      }
+    },
+    {
+      "title_zh": "CISA将UnrealIRCd与Check Point两项在野利用漏洞列入KEV目录",
+      "title_orig": "CISA Adds Two Known Exploited Vulnerabilities to Catalog",
+      "summary": "基于存在积极利用的证据，CISA正式将两项新漏洞列入其已知被利用漏洞（KEV）目录，具体包括涉及UnrealIRCd的分隔符中和不当漏洞（CVE-2026-114713），以及涉及Check Point多款产品的关键资源权限分配不当漏洞（CVE-2026-123039）。原文指出，这类漏洞是恶意攻击者经常使用的攻击向量，因此相关机构需要重点关注并及时防范潜在风险，但目前该公告尚未披露具体的漏洞触发条件、受影响的具体软件版本号、实际造成的攻击后果以及相应的修复缓解措施。",
+      "tags": [
+        "漏洞预警",
+        "在野利用",
+        "CISA"
+      ],
+      "url": "https://www.cisa.gov/news-events/alerts/2026/11/13/cisa-adds-two-known-exploited-vulnerabilities-catalog",
+      "source": "cisa.gov",
+      "category": "OfficialAdvisories",
+      "published": "2026-11-13T12:00:00+00:00",
+      "cve_ids": [
+        "CVE-2026-114713",
+        "CVE-2026-123039"
+      ],
+      "selection_reason": "官方确认两项高危组件漏洞存在在野利用，需优先排查。",
+      "feed_url": "https://www.cisa.gov/cybersecurity-advisories/all.xml",
+      "feed_title": "CISA Advisories",
+      "source_tier": "t1",
+      "source_kind": "official",
+      "source_label": "官方通告",
+      "source_key": "cisa.gov",
+      "story_id": "cve:cve-2026-114713,cve-2026-123039",
+      "related_urls": [
+        "https://thehackernews.com/2026/11/attackers-exploit-unrealircd-flaw-that.html"
+      ],
+      "related_count": 1,
+      "score": 8,
+      "score_dimensions": {
+        "impact_scope": 8.0,
+        "actionability": 8.0,
+        "technical_depth": 6.0,
+        "relevance": 9.0,
+        "exploitability": 9.0
+      },
+      "dimension_score": 7.95,
+      "final_score": 8.69,
+      "score_breakdown": {
+        "source_bonus": 1.0,
+        "kind_bonus": 0.5,
+        "freshness_bonus": 0.0,
+        "cn_visibility_bonus": 0.0,
+        "raw_adjustment": 1.5,
+        "applied_adjustment": 0.74
+      }
+    },
+    {
+      "title_zh": "PostgreSQL 修复 52 个安全漏洞，含可致已认证远程代码执行的 22 年旧类型混淆漏洞",
+      "title_orig": "PostgreSQL Patches 52 Flaws, Including 22-Year-Old Bug Enabling Authenticated RCE",
+      "summary": "PostgreSQL 昨日发布安全更新，修复了包括编号为 CVE-2026-6460 的类型混淆漏洞在内的 52 个安全漏洞，该潜伏 22 年的漏洞 CVSS 评分为 8.8，允许具备创建对象权限的数据库用户在服务器上执行代码，从而实现经身份验证的远程代码执行。尽管官方已发布更新修复上述问题，但要完全防御 CVE-2026-6460 带来的风险，管理员还必须重新编译服务器上安装的所有 C 语言扩展，不过原文未披露具体的受影响版本。",
+      "tags": [
+        "PostgreS",
+        "类型混淆",
+        "远程代码执行"
+      ],
+      "url": "https://thehackernews.com/2026/11/postgresql-patches-52-flaws-including.html",
+      "source": "thehackernews.com",
+      "category": "OfficialAdvisories",
+      "published": "2026-11-13T16:53:08+00:00",
+      "cve_ids": [
+        "CVE-2026-6460"
+      ],
+      "selection_reason": "高危数据库 RCE 漏洞修复，涉及 C 扩展重编译，运维需关",
+      "feed_url": "https://feeds.feedburner.com/TheHackersNews",
+      "feed_title": "The Hacker News",
+      "source_tier": "t2",
+      "source_kind": "media",
+      "source_label": "安全媒体",
+      "source_key": "thehackernews.com",
+      "story_id": "cve:cve-2026-6460",
+      "related_urls": [],
+      "related_count": 0,
+      "score": 8,
+      "score_dimensions": {
+        "impact_scope": 9.0,
+        "actionability": 9.0,
+        "technical_depth": 8.0,
+        "relevance": 9.0,
+        "exploitability": 8.0
+      },
+      "dimension_score": 8.55,
+      "final_score": 8.55,
+      "score_breakdown": {
+        "source_bonus": 0.0,
+        "kind_bonus": 0.0,
+        "freshness_bonus": 0.0,
+        "cn_visibility_bonus": 0.0,
+        "raw_adjustment": 0.0,
+        "applied_adjustment": 0.0
+      }
+    },
+    {
+      "title_zh": "Linux 内核曝光 NoisyTCP 漏洞，CVE-2026-99288 可致云服务器崩溃",
+      "title_orig": "CVE-2026-99288 NoisyTCP: Linux TCP Flaw Crashes Servers",
+      "summary": "Linux 内核曝光名为 NoisyTCP 的 TCP 漏洞（编号为 CVE-2026-99288），攻击者只需通过任意开放的 TCP 端口即可触发该漏洞，最快可在 5 秒内导致云服务器或虚拟机发生崩溃，对云端服务稳定性构成严重威胁，不过具体漏洞原理与受影响版本范围原文未作披露。目前官方已针对该漏洞发布修复补丁，受影响的用户可通过将内核升级至 Linux 6.12.117、6.18.63 或 7.3.4 版本进行修复，但原文未提及无需升级的临时缓解措施。",
+      "tags": [
+        "Linux内核",
+        "拒绝服务",
+        "TCP漏洞"
+      ],
+      "url": "https://www.cyberkendra.com/2026/11/cve-2026-99288-noisytcp-linux-kernel-tcp-flaw.html",
+      "source": "cyberkendra.com",
+      "category": "Synthesis",
+      "published": "2026-11-15T17:40:45+00:00",
+      "cve_ids": [
+        "CVE-2026-99288"
+      ],
+      "selection_reason": "仅需开放TCP端口即可快速致服务器崩溃，影响面广且已有修复。",
+      "feed_url": "https://www.cyberkendra.com/feeds/posts/default",
+      "feed_title": "Cyber Kendra",
+      "source_tier": "t2",
+      "source_kind": "media",
+      "source_label": "安全媒体",
+      "source_key": "cyberkendra.com",
+      "story_id": "cve:cve-2026-99288",
+      "related_urls": [],
+      "related_count": 0,
+      "score": 8,
+      "score_dimensions": {
+        "impact_scope": 9.0,
+        "actionability": 8.0,
+        "technical_depth": 7.0,
+        "relevance": 9.0,
+        "exploitability": 8.0
+      },
+      "dimension_score": 8.2,
+      "final_score": 8.5,
+      "score_breakdown": {
+        "source_bonus": 0.0,
+        "kind_bonus": 0.0,
+        "freshness_bonus": 0.3,
+        "cn_visibility_bonus": 0.0,
+        "raw_adjustment": 0.3,
+        "applied_adjustment": 0.3
+      }
+    },
+    {
+      "title_zh": "Fastjson 反序列化实战复盘：AutoType 探测与利用边界分析",
+      "title_orig": "Fastjson 反序列化实战复盘：从黑盒 AutoType 探测到容器层面的利用边界",
+      "summary": "该文章复盘了针对某金融企业外网接口的 Fastjson 反序列化实战过程，梳理了从 1.2.24 到 1.2.80 及 Fastjson2 各版本中 autoType 开关、黑名单绕过与 safeMode 机制的演变规律。作者介绍了在黑盒环境下通过构造畸形参数探测触发点的实战思路，以及向容器层面拓展的利用边界分析，对安全从业者排查老旧 Java 应用反序列化风险及理解版本防护差异具有参考价值。",
+      "tags": [
+        "Fastjson",
+        "反序列化",
+        "实战复盘"
+      ],
+      "url": "https://xz.aliyun.com/news/93279",
+      "source": "xz.aliyun.com",
+      "category": "Synthesis",
+      "published": "2026-11-12T14:57:44+00:00",
+      "cve_ids": [],
+      "selection_reason": "梳理Fastjson各版本防护机制与黑盒探测思路",
+      "feed_url": "https://xz.aliyun.com/feed",
+      "feed_title": "先知社区",
+      "source_tier": "t2",
+      "source_kind": "cn_expert",
+      "source_label": "中文安全",
+      "source_key": "xz.aliyun.com",
+      "story_id": "url:xz.aliyun.com/news/93279",
+      "related_urls": [],
+      "related_count": 0,
+      "score": 8,
+      "score_dimensions": {
+        "impact_scope": 7.0,
+        "actionability": 8.0,
+        "technical_depth": 8.0,
+        "relevance": 8.0,
+        "exploitability": 8.0
+      },
+      "dimension_score": 7.8,
+      "final_score": 8.4,
+      "score_breakdown": {
+        "source_bonus": 0.0,
+        "kind_bonus": 0.3,
+        "freshness_bonus": 0.0,
+        "cn_visibility_bonus": 0.3,
+        "raw_adjustment": 0.6,
+        "applied_adjustment": 0.6
+      }
+    },
+    {
+      "title_zh": "Cisco FMC 远程代码执行漏洞 CVE-2026-20131 遭 Interlock 组织在野利用",
+      "title_orig": "CVE-2026-20131: Cisco FMC RCE Exploited by Interlock",
+      "summary": "Cisco FMC 存在远程代码执行漏洞 CVE-2026-20131，目前已遭 Interlock 组织在野利用，但原文未披露具体的漏洞原理、触发条件及受影响软件版本。鉴于仅安装官方补丁并不足以消除潜在安全风险，自 1 月 26 日起曾运行易受攻击软件版本的 Cisco FMC 实例，均需对照亚马逊发布的 Interlock 威胁指标开展全面的入侵排查工作，具体修复版本原文同样未作说明。",
+      "tags": [
+        "漏洞预警",
+        "远程代码执行",
+        "入侵排查"
+      ],
+      "url": "https://www.cyberkendra.com/2026/11/cve-2026-20131-cisco-fmc-rce-interlock-ransomware.html",
+      "source": "cyberkendra.com",
+      "category": "Synthesis",
+      "published": "2026-11-15T16:25:18+00:00",
+      "cve_ids": [
+        "CVE-2026-20131"
+      ],
+      "selection_reason": "Cisco FMC 漏洞遭在野利用，需结合指标排查。",
+      "feed_url": "https://www.cyberkendra.com/feeds/posts/default",
+      "feed_title": "Cyber Kendra",
+      "source_tier": "t2",
+      "source_kind": "media",
+      "source_label": "安全媒体",
+      "source_key": "cyberkendra.com",
+      "story_id": "cve:cve-2026-20131",
+      "related_urls": [],
+      "related_count": 0,
+      "score": 8,
+      "score_dimensions": {
+        "impact_scope": 8.0,
+        "actionability": 9.0,
+        "technical_depth": 7.0,
+        "relevance": 9.0,
+        "exploitability": 8.0
+      },
+      "dimension_score": 8.1,
+      "final_score": 8.4,
+      "score_breakdown": {
+        "source_bonus": 0.0,
+        "kind_bonus": 0.0,
+        "freshness_bonus": 0.3,
+        "cn_visibility_bonus": 0.0,
+        "raw_adjustment": 0.3,
+        "applied_adjustment": 0.3
+      }
+    },
+    {
+      "title_zh": "NVISO披露LiteLLM语义缓存隔离漏洞CVE-2026-89032",
+      "title_orig": "Breaking the Semantic Cache: A LiteLLM Case Study (CVE-2026-89032)",
+      "summary": "NVISO研究团队在LiteLLM中发现了缓存隔离漏洞CVE-2026-89032，并指出语义缓存技术虽然能够有效降低人工智能推理成本，但如果发生隔离失效就会引发严重的安全风险。研究人员通过概念验证攻击深入探索并演示了这些安全风险，表明此类缓存隔离失效不仅可能暴露系统中的敏感数据，还可能使攻击者能够诱导生成恶意响应或触发工具调用，但原文尚未披露受影响版本及修复状态。",
+      "tags": [
+        "LiteLLM",
+        "AI安全",
+        "缓存隔离"
+      ],
+      "url": "https://blog.nviso.eu/2026/11/12/breaking-the-semantic-cache-a-litellm-case-study-cve-2026-89032/",
+      "source": "blog.nviso.eu",
+      "category": "Research",
+      "published": "2026-11-12T12:16:18+00:00",
+      "cve_ids": [
+        "CVE-2026-89032"
+      ],
+      "selection_reason": "揭示大模型语义缓存隔离失效风险及真实CVE案例",
+      "feed_url": "https://blog.nviso.eu/feed/",
+      "feed_title": "NVISO Labs",
+      "source_tier": "t2",
+      "source_kind": "expert",
+      "source_label": "安全研究",
+      "source_key": "blog.nviso.eu",
+      "story_id": "cve:cve-2026-89032",
+      "related_urls": [],
+      "related_count": 0,
+      "score": 8,
+      "score_dimensions": {
+        "impact_scope": 8.0,
+        "actionability": 8.0,
+        "technical_depth": 8.0,
+        "relevance": 8.0,
+        "exploitability": 8.0
+      },
+      "dimension_score": 8.0,
+      "final_score": 8.2,
+      "score_breakdown": {
+        "source_bonus": 0.0,
+        "kind_bonus": 0.2,
+        "freshness_bonus": 0.0,
+        "cn_visibility_bonus": 0.0,
+        "raw_adjustment": 0.2,
+        "applied_adjustment": 0.2
+      }
+    },
+    {
+      "title_zh": "W46供应链安全周报：npm、PyPI及GitHub Actions等面临CI与凭证复用风险",
+      "title_orig": "供应链安全威胁档案周报——W46",
+      "summary": "在 W46 期供应链安全威胁档案周报中，本周共记录了四起典型安全事件，分别发生在 npm 与桌面端发布、GitHub Actions、PyPI 软件包以及第三方云信任等关键领域。由于攻击者在这些事件中直接复用了合法 CI、被盗 Token 与既有 IAM 角色，因此相关方面除了进行常规的版本核对之外，还必须重点审查发布提交、生命周期脚本、跨账号角色以及凭证暴露范围，从而全面掌握潜在的安全影响。",
+      "tags": [
+        "供应链安全",
+        "CI/CD",
+        "凭证安全"
+      ],
+      "url": "https://mp.weixin.qq.com/s?__biz=MzI2MDc2MDA4OA==&mid=2247521370&idx=2&sn=3ff8802d5533bc48a7d5474def5ebd52",
+      "source": "mp.weixin.qq.com",
+      "category": "Synthesis",
+      "published": "2026-11-13T10:10:00+00:00",
+      "cve_ids": [],
+      "selection_reason": "总结多起供应链攻击手法，提示审查CI与云凭证暴露。",
+      "feed_url": "https://wechat2rss.xlab.app/feed/b93962f981247c0091dad08df5b7a6864ab888e9.xml",
+      "feed_title": "奇安信威胁情报中心",
+      "source_tier": "t2",
+      "source_kind": "cn_expert",
+      "source_label": "中文公众号",
+      "source_key": "https://wechat2rss.xlab.app/feed/b93962f981247c0091dad08df5b7a6864ab888e9.xml",
+      "story_id": "url:mp.weixin.qq.com/s?__biz=MzI2MDc2MDA4OA%3D%3D&mid=2247521370&idx=2&sn=3ff8802d5533bc48a7d5474def5ebd52",
+      "related_urls": [],
+      "related_count": 0,
+      "score": 6,
+      "score_dimensions": {
+        "impact_scope": 7.0,
+        "actionability": 8.0,
+        "technical_depth": 7.0,
+        "relevance": 8.0,
+        "exploitability": 7.0
+      },
+      "dimension_score": 7.35,
+      "final_score": 7.95,
+      "score_breakdown": {
+        "source_bonus": 0.0,
+        "kind_bonus": 0.3,
+        "freshness_bonus": 0.0,
+        "cn_visibility_bonus": 0.3,
+        "raw_adjustment": 0.6,
+        "applied_adjustment": 0.6
+      }
+    },
+    {
+      "title_zh": "蓝队分析取证工具箱 V5.11 发布，支持 Webshell 流量自动解密与大流量包分析",
+      "title_orig": "蓝队分析取证工具箱 V5.11，自动化分析",
+      "summary": "蓝队分析取证工具箱 V5.11 迎来大幅更新，新增 Webshell 流量自动解密功能，支持魔蝎、GTWebShell 等工具识别、字典爆破及树形目录展示，并可对内存马、Java 反序列化及多款中间件数据包进行全量自动解密与流程图导出。此外，该版本支持十余 GB 级别 pcap 大流量包解析，重写了 XSS 与 JWT 编解码模块，扩展了 NPS 代理反制，并基于本机显卡重新训练了四个 DGA 恶意域名识别模型，进一步提升自动化取证效率。",
+      "tags": [
+        "蓝队工具",
+        "流量取证",
+        "Webshell"
+      ],
+      "url": "https://mp.weixin.qq.com/s?__biz=MzkzMjI1NjI3Ng==&mid=2247488712&idx=1&sn=d9001ff833c6ec55af9fd4d27034465e",
+      "source": "mp.weixin.qq.com",
+      "category": "Synthesis",
+      "published": "2026-11-12T10:04:00+00:00",
+      "cve_ids": [],
+      "selection_reason": "集成了自动化解密与大流量分析能力，可提升蓝队应急溯源效率。",
+      "feed_url": "https://wechat2rss.xlab.app/feed/f7dd0925a96c6f025dab0dbe8f80e1eb17d12538.xml",
+      "feed_title": "希潭实验室",
+      "source_tier": "t2",
+      "source_kind": "cn_expert",
+      "source_label": "中文公众号",
+      "source_key": "https://wechat2rss.xlab.app/feed/f7dd0925a96c6f025dab0dbe8f80e1eb17d12538.xml",
+      "story_id": "url:mp.weixin.qq.com/s?__biz=MzkzMjI1NjI3Ng%3D%3D&mid=2247488712&idx=1&sn=d9001ff833c6ec55af9fd4d27034465e",
+      "related_urls": [],
+      "related_count": 0,
+      "score": 7,
+      "score_dimensions": {
+        "impact_scope": 6.0,
+        "actionability": 8.0,
+        "technical_depth": 7.0,
+        "relevance": 8.0,
+        "exploitability": 5.0
+      },
+      "dimension_score": 6.75,
+      "final_score": 7.35,
+      "score_breakdown": {
+        "source_bonus": 0.0,
+        "kind_bonus": 0.3,
+        "freshness_bonus": 0.0,
+        "cn_visibility_bonus": 0.3,
+        "raw_adjustment": 0.6,
+        "applied_adjustment": 0.6
+      }
+    },
+    {
+      "title_zh": "分析 AI 智能体在 CTF Pwn 题目中能发现漏洞并编写利用代码却无法获取 flag 的原因",
+      "title_orig": "为什么你的 AI 智能体解不出 CTF 题：Pwn 篇",
+      "summary": "该文章聚焦于人工智能智能体在应对CTF竞赛二进制漏洞利用（Pwn）题目时，虽然能够成功定位漏洞并编写出相应的利用代码，但最终依然无法获取flag的技术现象。关于该现象涉及的具体漏洞类型与原理、触发条件、受影响的组件或版本、修复与缓解状态，以及智能体未能拿到flag的具体技术原因，原文均未披露。",
+      "tags": [
+        "AI智能体",
+        "CTF",
+        "Pwn"
+      ],
+      "url": "https://mp.weixin.qq.com/s?__biz=MzAxODM5ODQzNQ==&mid=2247497241&idx=1&sn=a325c5565c08456d899c2ecedb4f4baf",
+      "source": "mp.weixin.qq.com",
+      "category": "CN_News",
+      "published": "2026-11-15T06:33:00+00:00",
+      "cve_ids": [],
+      "selection_reason": "探讨AI智能体在CTF Pwn解题中的实际利用瓶颈。",
+      "feed_url": "https://wechat2rss.xlab.app/feed/8dd9857e540441b90ee86986df74b5e1a96d2abb.xml",
+      "feed_title": "securitainment",
+      "source_tier": "t2",
+      "source_kind": "cn_expert",
+      "source_label": "中文公众号",
+      "source_key": "https://wechat2rss.xlab.app/feed/8dd9857e540441b90ee86986df74b5e1a96d2abb.xml",
+      "story_id": "url:mp.weixin.qq.com/s?__biz=MzAxODM5ODQzNQ%3D%3D&mid=2247497241&idx=1&sn=a325c5565c08456d899c2ecedb4f4baf",
+      "related_urls": [],
+      "related_count": 0,
+      "score": 7,
+      "score_dimensions": {
+        "impact_scope": 5.0,
+        "actionability": 6.0,
+        "technical_depth": 7.0,
+        "relevance": 8.0,
+        "exploitability": 6.0
+      },
+      "dimension_score": 6.55,
+      "final_score": 7.25,
+      "score_breakdown": {
+        "source_bonus": 0.0,
+        "kind_bonus": 0.3,
+        "freshness_bonus": 0.1,
+        "cn_visibility_bonus": 0.3,
+        "raw_adjustment": 0.7,
+        "applied_adjustment": 0.7
+      }
+    },
+    {
+      "title_zh": "Cursor披露：Fireworks AI密钥被盗导致Claude Code扩展遭投毒",
+      "title_orig": "Cursor Says Stolen Fireworks AI Key Led to Trojanized Claude Code Extension Incident",
+      "summary": "Cursor在周五发布的更新中表示，其扩展市场上Anthropic官方Claude Code扩展遭篡改并被植入木马的安全事件，源于此前针对Fireworks AI的入侵泄露事件，该事件导致一个关键的访问密钥遭到窃取并被恶意利用。Cursor指出该访问密钥由其签发给Fireworks并被对方暴露，攻击者在获取该密钥后利用其从只读环境中复制了相关数据，目前原文尚未披露此次事件的具体受影响范围、涉及的版本信息以及后续的修复处置情况。",
+      "tags": [
+        "供应链安全",
+        "密钥泄露",
+        "扩展投毒"
+      ],
+      "url": "https://thehackernews.com/2026/11/stolen-fireworks-ai-key-led-to-cursor.html",
+      "source": "thehackernews.com",
+      "category": "OfficialAdvisories",
+      "published": "2026-11-15T08:22:04+00:00",
+      "cve_ids": [],
+      "selection_reason": "揭示AI开发工具链中第三方密钥泄露引发的扩展投毒风险。",
+      "feed_url": "https://feeds.feedburner.com/TheHackersNews",
+      "feed_title": "The Hacker News",
+      "source_tier": "t2",
+      "source_kind": "media",
+      "source_label": "安全媒体",
+      "source_key": "thehackernews.com",
+      "story_id": "url:thehackernews.com/2026/11/stolen-fireworks-ai-key-led-to-cursor.html",
+      "related_urls": [
+        "https://www.bleepingcomputer.com/news/security/cursor-confirms-security-breach-led-to-malicious-claude-code-extension/"
+      ],
+      "related_count": 1,
+      "score": 7,
+      "score_dimensions": {
+        "impact_scope": 7.0,
+        "actionability": 7.0,
+        "technical_depth": 7.0,
+        "relevance": 8.0,
+        "exploitability": 6.0
+      },
+      "dimension_score": 7.05,
+      "final_score": 7.15,
+      "score_breakdown": {
+        "source_bonus": 0.0,
+        "kind_bonus": 0.0,
+        "freshness_bonus": 0.1,
+        "cn_visibility_bonus": 0.0,
+        "raw_adjustment": 0.1,
+        "applied_adjustment": 0.1
+      }
+    }
+  ]
+}
