@@ -1,0 +1,725 @@
+{
+  "board": "security",
+  "display_name": "安全",
+  "date": "2026-11-23",
+  "generated_at": "2026-11-23T03:16:26.905606Z",
+  "raw_count": 120,
+  "selected_count": 15,
+  "selection_stats": {
+    "total": 15,
+    "chinese": 13,
+    "direct": 15,
+    "wechat": 5,
+    "tier_t2": 13,
+    "kind_cn_expert": 13,
+    "tier_t1": 2,
+    "kind_official": 2
+  },
+  "clustering_stats": {
+    "deterministic_merged": 3,
+    "llm_merged": 1,
+    "merged_total": 4
+  },
+  "delivered_filter_stats": {
+    "url": 0,
+    "story": 0,
+    "total": 0
+  },
+  "candidate_share_stats": {},
+  "items": [
+    {
+      "title_zh": "PHP修复文件session处理器非原子写反序列化漏洞CVE-2026-126714",
+      "title_orig": "【风险提示-已复现】天融信关于PHP反序列化远程代码执行漏洞phpAfterShell（CVE-2026-126714）的风险提示",
+      "summary": "近日阿尔法实验室监测到PHP官方发布安全更新，天融信也就此发布风险提示，指出官方修复了一处文件session处理器非原子写导致的反序列化漏洞phpAfterShell（CVE-2026-126714），且该漏洞目前已被成功复现。该漏洞在写操作中途被打断时，会导致session文件残留新旧两段数据的拼接，当应用存在合适的反序列化gadget链时即可触发远程代码执行，虽然原文未披露具体受影响版本号，但已明确官方发布安全更新以应对此风险。",
+      "tags": [
+        "PHP",
+        "反序列化",
+        "远程代码执行"
+      ],
+      "url": "https://mp.weixin.qq.com/s?__biz=Mzg3MDAzMDQxNw==&mid=2247497129&idx=1&sn=a37fd4951cee3b1d6140328ecf1159ad",
+      "source": "mp.weixin.qq.com",
+      "category": "Synthesis",
+      "published": "2026-11-20T04:10:00+00:00",
+      "cve_ids": [
+        "CVE-2026-126714"
+      ],
+      "selection_reason": "涉及PHP核心组件反序列化RCE，已有复现且官方已修复。",
+      "feed_url": "https://wechat2rss.xlab.app/feed/a9cfdddef757b0ebac0428f629869b69028c43fa.xml",
+      "feed_title": "天融信阿尔法实验室",
+      "source_tier": "t2",
+      "source_kind": "cn_expert",
+      "source_label": "中文公众号",
+      "source_key": "https://wechat2rss.xlab.app/feed/a9cfdddef757b0ebac0428f629869b69028c43fa.xml",
+      "story_id": "cve:cve-2026-115560,cve-2026-126714,cve-2026-129182,cve-2026-129289,cve-2026-129474,cve-2026-129481,cve-2026-129496",
+      "related_urls": [
+        "https://blog.nsfocus.net/php%e8%bf%9c%e7%a8%8b%e4%bb%a3%e7%a0%81%e6%89%a7%e8%a1%8c%e6%bc%8f%e6%b4%9e%ef%bc%88cve-2026-126714%ef%bc%89%e9%80%9a%e5%91%8a/",
+        "https://mp.weixin.qq.com/s?__biz=Mzk0MjE3ODkxNg==&mid=2247494212&idx=1&sn=6a538230b1fa15acf64d2d18135d0026",
+        "https://mp.weixin.qq.com/s?__biz=MzU5NDgxODU1MQ==&mid=2247508191&idx=1&sn=81fa4f829d3bd2e4d52b367892eecc42",
+        "https://mp.weixin.qq.com/s?__biz=Mzg2NjgzNjA5NQ==&mid=2247526537&idx=1&sn=c9538af4fae785647a200693d9a3f900",
+        "https://mp.weixin.qq.com/s?__biz=MzI5MzY2MzM0Mw==&mid=2247486429&idx=1&sn=508beeac8227cb1bad570ebc718642af",
+        "https://blog.cloudflare.com/phpaftershell-waf-protection/"
+      ],
+      "related_count": 6,
+      "score": 9,
+      "score_dimensions": {
+        "relevance": 10.0,
+        "actionability": 9.0,
+        "impact_scope": 9.0,
+        "exploitability": 9.0,
+        "technical_depth": 9.0
+      },
+      "dimension_score": 9.25,
+      "final_score": 9.85,
+      "score_breakdown": {
+        "source_bonus": 0.0,
+        "kind_bonus": 0.3,
+        "freshness_bonus": 0.0,
+        "cn_visibility_bonus": 0.3,
+        "raw_adjustment": 0.6,
+        "applied_adjustment": 0.6
+      }
+    },
+    {
+      "title_zh": "Nginx HTTP/2流控窗口整数下溢漏洞CVE-2026-123007分析与利用",
+      "title_orig": "CVE-2026-123007 Nginx HTTP/2 流控窗口整数下溢漏洞分析与利用",
+      "summary": "CVE-2026-123007是影响nginx Open Source 1.9.5至1.31.8版本的HTTP/2流控窗口整数下溢漏洞（CWE-191），攻击者无需任何凭据，只需网络可达目标HTTP/2端口并建立维持连接，持续发送WINDOW_UPDATE、PING、SETTINGS和RST_STREAM等控制帧，即可在编译并启用HTTP/2且能返回响应体内容的目标上触发堆缓冲区越界写（CWE-787）。",
+      "tags": [
+        "Nginx",
+        "HTTP/2",
+        "整数下溢"
+      ],
+      "url": "https://xz.aliyun.com/news/93402",
+      "source": "xz.aliyun.com",
+      "category": "CN_News",
+      "published": "2026-11-19T07:07:38+00:00",
+      "cve_ids": [
+        "CVE-2026-123007"
+      ],
+      "selection_reason": "Nginx组件存在无需凭据的堆越界写漏洞，可致代码执行。",
+      "feed_url": "https://xz.aliyun.com/feed",
+      "feed_title": "先知社区",
+      "source_tier": "t2",
+      "source_kind": "cn_expert",
+      "source_label": "中文安全",
+      "source_key": "xz.aliyun.com",
+      "story_id": "cve:cve-2026-123007",
+      "related_urls": [
+        "https://blog.nsfocus.net/nginx%e5%a4%9a%e4%b8%aa%e8%bf%9c%e7%a8%8b%e4%bb%a3%e7%a0%81%e6%89%a7%e8%a1%8c%e6%bc%8f%e6%b4%9e%ef%bc%88cve-2026-123007-cve-2026-123634-cve-2026-123633-cve-2026-121810-cve-2026-113425%ef%bc%89/",
+        "https://blog.qualys.com/category/vulnerabilities-threat-research",
+        "https://www.wiz.io/blog/nginx-http2-rce-vulnerabilities",
+        "https://www.rapid7.com/blog/post/ve-cve-2026-123007-critical-nginx-http-2-integer-underflow-leads-to-rce-fixed"
+      ],
+      "related_count": 4,
+      "score": 9,
+      "score_dimensions": {
+        "relevance": 10.0,
+        "actionability": 9.0,
+        "impact_scope": 9.0,
+        "exploitability": 9.0,
+        "technical_depth": 9.0
+      },
+      "dimension_score": 9.25,
+      "final_score": 9.85,
+      "score_breakdown": {
+        "source_bonus": 0.0,
+        "kind_bonus": 0.3,
+        "freshness_bonus": 0.0,
+        "cn_visibility_bonus": 0.3,
+        "raw_adjustment": 0.6,
+        "applied_adjustment": 0.6
+      }
+    },
+    {
+      "title_zh": "OpenJDK AVX-512 越界写漏洞 CVE-2026-114938 可致 Java Base64 解码 RCE",
+      "title_orig": "利用AVX-512越界写漏洞CVE-2026-114938实现Java Base64解码远程代码执行",
+      "summary": "安全公司 Calif 发现并披露了 OpenJDK hotspot/compiler 组件中的 AVX-512 越界写漏洞 CVE-2026-114938，当运行环境的处理器同时具备 avx512f、avx512bw、avx512vbmi 和 bmi2 指令集时，攻击者可利用该缺陷在 Java Base64 解码过程中实现远程代码执行，OpenJDK 与 NVD 分别给出了 8.1 和 9.2 的高危及严重级别风险评分。",
+      "tags": [
+        "OpenJDK",
+        "越界写",
+        "远程代码执行"
+      ],
+      "url": "https://xz.aliyun.com/news/93395",
+      "source": "xz.aliyun.com",
+      "category": "CN_News",
+      "published": "2026-11-19T05:08:10+00:00",
+      "cve_ids": [
+        "CVE-2026-114938"
+      ],
+      "selection_reason": "涉及高危 JVM 编译器漏洞及 RCE 利用，需及时排查升级",
+      "feed_url": "https://xz.aliyun.com/feed",
+      "feed_title": "先知社区",
+      "source_tier": "t2",
+      "source_kind": "cn_expert",
+      "source_label": "中文安全",
+      "source_key": "xz.aliyun.com",
+      "story_id": "cve:cve-2026-114938",
+      "related_urls": [
+        "https://mp.weixin.qq.com/s?__biz=MzI0MTE4ODY3Nw==&mid=2247493048&idx=1&sn=9c4df8303ad15b94957fbc6bccb9f677",
+        "https://blog.cloudflare.com/ruby2shell-waf-protection/",
+        "https://blog.qualys.com/category/qualys-insights",
+        "https://mp.weixin.qq.com/s?__biz=Mzg2NjgzNjA5NQ==&mid=2247526537&idx=3&sn=d3994fc9cd73ceb292a7ed2a9d6f65f6",
+        "https://blog.nsfocus.net/ruby%e8%bf%9c%e7%a8%8b%e4%bb%a3%e7%a0%81%e6%89%a7%e8%a1%8c%e6%bc%8f%e6%b4%9e%ef%bc%88cve-2026-132825%ef%bc%89%e9%80%9a%e5%91%8a/",
+        "https://mp.weixin.qq.com/s?__biz=Mzk0MjE3ODkxNg==&mid=2247494212&idx=2&sn=e53b088391f020973f3fdb5ae146ab2d",
+        "https://mp.weixin.qq.com/s?__biz=MzA5NDYyNDI0MA==&mid=2651960591&idx=1&sn=c7b44ac12dbd91248eaf6a756df254d1",
+        "https://blog.cloudflare.com/java4shell-waf-protection/",
+        "https://mp.weixin.qq.com/s?__biz=MzA5NDYyNDI0MA==&mid=2651960588&idx=1&sn=5f3aec9dfc3f078f7c3b3dd3d448d044"
+      ],
+      "related_count": 9,
+      "score": 9,
+      "score_dimensions": {
+        "relevance": 10.0,
+        "actionability": 8.0,
+        "impact_scope": 9.0,
+        "exploitability": 9.0,
+        "technical_depth": 9.0
+      },
+      "dimension_score": 9.15,
+      "final_score": 9.75,
+      "score_breakdown": {
+        "source_bonus": 0.0,
+        "kind_bonus": 0.3,
+        "freshness_bonus": 0.0,
+        "cn_visibility_bonus": 0.3,
+        "raw_adjustment": 0.6,
+        "applied_adjustment": 0.6
+      }
+    },
+    {
+      "title_zh": "nginx2root 披露五项 nginx 内存破坏漏洞，可致未授权远程代码执行",
+      "title_orig": "nginx2root: Five new nginx vulnerabilities, and how Cloudflare protects origins from the worst of them",
+      "summary": "安全研究披露了名为 nginx2root 的五项全新 nginx 内存破坏漏洞，未授权攻击者可借此在受影响的服务器上执行任意代码，文章也解析了这些漏洞的具体运作机制，但摘要未提及受影响版本或官方补丁情况。与此同时，Cloudflare 方面解释称，部署在其代理服务背后的后端源站能够获得有效保护，从而免受其中最严重漏洞的攻击与利用风险，这为依赖其代理架构的站点提供了关键的安全缓冲。",
+      "tags": [
+        "nginx",
+        "内存破坏",
+        "远程代码执行"
+      ],
+      "url": "https://blog.cloudflare.com/nginx2root/",
+      "source": "blog.cloudflare.com",
+      "category": "OfficialAdvisories",
+      "published": "2026-11-20T01:58:29+00:00",
+      "cve_ids": [],
+      "selection_reason": "涉及主流 Web 服务器的未授权 RCE 漏洞及代理防护机制",
+      "feed_url": "https://blog.cloudflare.com/tag/security/rss/",
+      "feed_title": "Cloudflare Security",
+      "source_tier": "t1",
+      "source_kind": "official",
+      "source_label": "官网",
+      "source_key": "blog.cloudflare.com",
+      "story_id": "url:blog.cloudflare.com/nginx2root",
+      "related_urls": [],
+      "related_count": 0,
+      "score": 9,
+      "score_dimensions": {
+        "relevance": 9.0,
+        "actionability": 8.0,
+        "impact_scope": 9.0,
+        "exploitability": 9.0,
+        "technical_depth": 9.0
+      },
+      "dimension_score": 8.9,
+      "final_score": 9.64,
+      "score_breakdown": {
+        "source_bonus": 1.0,
+        "kind_bonus": 0.5,
+        "freshness_bonus": 0.0,
+        "cn_visibility_bonus": 0.0,
+        "raw_adjustment": 1.5,
+        "applied_adjustment": 0.74
+      }
+    },
+    {
+      "title_zh": "PHP2Shell（CVE-2026-109618）UAF 漏洞路径分析与隔离环境复现记录",
+      "title_orig": "PHP2Shell（CVE-2026-109618）UAF 路径分析与隔离环境复现记录",
+      "summary": "看雪论坛作者“和沉默做朋友”最新发布了一篇安全技术文章，重点针对名为 PHP2Shell（CVE-2026-109618）的释放后重用（UAF）漏洞，详细开展了路径分析工作并记录了在隔离环境下的复现过程。不过，目前所提供的原文摘要信息较为有限，尚未进一步披露该漏洞的具体触发条件、受影响的组件或版本范围、可能造成的实际安全影响以及官方目前的修复进展或临时缓解措施等核心细节，相关情况仍有待后续进一步核实与补充。",
+      "tags": [
+        "PHP",
+        "UAF",
+        "漏洞复现"
+      ],
+      "url": "https://mp.weixin.qq.com/s?__biz=MjM5NTc2MDYxMw==&mid=2458624361&idx=1&sn=35c1bfcaa62d03b1ebed692d70c5a7f0",
+      "source": "mp.weixin.qq.com",
+      "category": "Synthesis",
+      "published": "2026-11-21T09:59:00+00:00",
+      "cve_ids": [
+        "CVE-2026-109618"
+      ],
+      "selection_reason": "提供 CVE 漏洞的 UAF 路径分析与隔离环境复现参考。",
+      "feed_url": "https://wechat2rss.xlab.app/feed/0e026637254d450ae84c59f87d4e4fb4616651ca.xml",
+      "feed_title": "看雪学院",
+      "source_tier": "t2",
+      "source_kind": "cn_expert",
+      "source_label": "中文公众号",
+      "source_key": "https://wechat2rss.xlab.app/feed/0e026637254d450ae84c59f87d4e4fb4616651ca.xml",
+      "story_id": "cve:cve-2026-109618",
+      "related_urls": [],
+      "related_count": 0,
+      "score": 9,
+      "score_dimensions": {
+        "relevance": 9.0,
+        "actionability": 8.0,
+        "impact_scope": 8.0,
+        "exploitability": 9.0,
+        "technical_depth": 9.0
+      },
+      "dimension_score": 8.7,
+      "final_score": 9.3,
+      "score_breakdown": {
+        "source_bonus": 0.0,
+        "kind_bonus": 0.3,
+        "freshness_bonus": 0.0,
+        "cn_visibility_bonus": 0.3,
+        "raw_adjustment": 0.6,
+        "applied_adjustment": 0.6
+      }
+    },
+    {
+      "title_zh": "NGINX 爆出两个严重 HTTP/2 远程代码执行漏洞，可链式提权至 root",
+      "title_orig": "严重 NGINX “NGINX2Root” 漏洞可让攻击者劫持服务器",
+      "summary": "两个被命名为“nginx2root”的严重 NGINX HTTP/2 漏洞允许未认证攻击者在易受攻击的 Web 服务器上远程执行代码并劫持服务器，研究人员还演示了如何将这些漏洞与一个 Linux 内核漏洞链接以获取服务器 root 权限。这两个漏洞由来自 Xint、Wiz、Ikotas Labs、Metnir 和 Rapid7 的研究人员独立发现，此外 Xint 还发现了另外三个 NGINX 漏洞，但涉及具体触发条件、受影响版本号以及修复补丁等相关细节在原文中均未予以披露。",
+      "tags": [
+        "NGINX",
+        "HTTP/2",
+        "远程代码执行"
+      ],
+      "url": "https://hackernews.cc/post/64934",
+      "source": "hackernews.cc",
+      "category": "Synthesis",
+      "published": "2026-11-20T07:20:00+00:00",
+      "cve_ids": [],
+      "selection_reason": "涉及广泛使用的 NGINX 服务器高危 RCE 与提权链",
+      "feed_url": "http://hackernews.cc/feed",
+      "feed_title": "HackerNews",
+      "source_tier": "t2",
+      "source_kind": "cn_expert",
+      "source_label": "中文安全媒体",
+      "source_key": "hackernews.cc",
+      "story_id": "url:hackernews.cc/post/64934",
+      "related_urls": [],
+      "related_count": 0,
+      "score": 8,
+      "score_dimensions": {
+        "relevance": 9.0,
+        "actionability": 7.0,
+        "impact_scope": 9.0,
+        "exploitability": 9.0,
+        "technical_depth": 8.0
+      },
+      "dimension_score": 8.55,
+      "final_score": 9.15,
+      "score_breakdown": {
+        "source_bonus": 0.0,
+        "kind_bonus": 0.3,
+        "freshness_bonus": 0.0,
+        "cn_visibility_bonus": 0.3,
+        "raw_adjustment": 0.6,
+        "applied_adjustment": 0.6
+      }
+    },
+    {
+      "title_zh": "PHP发布安全更新修复18个漏洞，含未认证远程代码执行严重漏洞",
+      "title_orig": "PHP 安全更新修复 18 个漏洞，包括严重的远程代码执行漏洞",
+      "summary": "PHP开发团队于11月19日星期四正式发布安全更新，修复了由安全公司Aikido报告的18个CVE漏洞，其中包括可让未认证攻击者在易受攻击的服务器上远程执行代码的严重安全漏洞，但具体漏洞原理与触发条件原文未披露。此次发布的安全更新主要涉及PHP核心引擎、会话处理、PHP-FPM及CGI等关键组件，全面覆盖了所有受支持的PHP分支，官方目前已正式提供PHP 8.5.13、8.4.28、8.3.37和8.2.36等对应更新版本。",
+      "tags": [
+        "PHP",
+        "远程代码执行",
+        "安全更新"
+      ],
+      "url": "https://hackernews.cc/post/64932",
+      "source": "hackernews.cc",
+      "category": "Synthesis",
+      "published": "2026-11-20T07:05:00+00:00",
+      "cve_ids": [],
+      "selection_reason": "PHP官方修复多个高危RCE漏洞，涉及核心组件，影响广泛。",
+      "feed_url": "http://hackernews.cc/feed",
+      "feed_title": "HackerNews",
+      "source_tier": "t2",
+      "source_kind": "cn_expert",
+      "source_label": "中文安全媒体",
+      "source_key": "hackernews.cc",
+      "story_id": "url:hackernews.cc/post/64932",
+      "related_urls": [],
+      "related_count": 0,
+      "score": 8,
+      "score_dimensions": {
+        "relevance": 9.0,
+        "actionability": 9.0,
+        "impact_scope": 9.0,
+        "exploitability": 8.0,
+        "technical_depth": 7.0
+      },
+      "dimension_score": 8.3,
+      "final_score": 8.9,
+      "score_breakdown": {
+        "source_bonus": 0.0,
+        "kind_bonus": 0.3,
+        "freshness_bonus": 0.0,
+        "cn_visibility_bonus": 0.3,
+        "raw_adjustment": 0.6,
+        "applied_adjustment": 0.6
+      }
+    },
+    {
+      "title_zh": "Nautilus 披露 eBPF Rootkit GhostMap 现身 npm 与 Arch AUR 两起供应链攻击",
+      "title_orig": "看不见≠不存在：拆解 GhostMap，一个藏身于两大供应链攻击背后的 eBPF Rootkit",
+      "summary": "Nautilus 的最新研究披露了名为 GhostMap 的 eBPF Rootkit 组件，该组件并不通过删除数据来实现隐身，而是直接篡改呈现给系统工具的数据，从而让恶意进程、文件和套接字从常规视图中完全“消失”。研究指出，这一隐蔽组件已同时出现在 npm 平台的 IronWorm 与 Arch AUR 的 Atomic Arch 两起独立的供应链攻击事件中，由于其能规避常规检测，值得开发者与运维人员关注，目前原文尚未披露具体的修复或缓解状态。",
+      "tags": [
+        "eBPF",
+        "Rootkit",
+        "供应链攻击"
+      ],
+      "url": "https://mp.weixin.qq.com/s?__biz=MzI2MDc2MDA4OA==&mid=2247521462&idx=2&sn=658b0b589425488dda58a7b36d7344d8",
+      "source": "mp.weixin.qq.com",
+      "category": "Synthesis",
+      "published": "2026-11-20T04:07:00+00:00",
+      "cve_ids": [],
+      "selection_reason": "揭示篡改工具视图的新型隐身 Rootkit 及跨平台供应链威",
+      "feed_url": "https://wechat2rss.xlab.app/feed/b93962f981247c0091dad08df5b7a6864ab888e9.xml",
+      "feed_title": "奇安信威胁情报中心",
+      "source_tier": "t2",
+      "source_kind": "cn_expert",
+      "source_label": "中文公众号",
+      "source_key": "https://wechat2rss.xlab.app/feed/b93962f981247c0091dad08df5b7a6864ab888e9.xml",
+      "story_id": "url:mp.weixin.qq.com/s?__biz=MzI2MDc2MDA4OA%3D%3D&mid=2247521462&idx=2&sn=658b0b589425488dda58a7b36d7344d8",
+      "related_urls": [],
+      "related_count": 0,
+      "score": 8,
+      "score_dimensions": {
+        "relevance": 9.0,
+        "actionability": 7.0,
+        "impact_scope": 8.0,
+        "exploitability": 7.0,
+        "technical_depth": 9.0
+      },
+      "dimension_score": 8.2,
+      "final_score": 8.8,
+      "score_breakdown": {
+        "source_bonus": 0.0,
+        "kind_bonus": 0.3,
+        "freshness_bonus": 0.0,
+        "cn_visibility_bonus": 0.3,
+        "raw_adjustment": 0.6,
+        "applied_adjustment": 0.6
+      }
+    },
+    {
+      "title_zh": "ASUS修复Control Center Express严重硬编码密钥漏洞（CVSS 10.0）",
+      "title_orig": "ASUS 警告 Control Center Express 存在严重的硬编码密钥漏洞",
+      "summary": "ASUS官方近日发布Control Center Express v1.7.29版本，正式修复了三个严重安全漏洞，远程攻击者可利用这些漏洞获取管理控制台及其所管理设备的管理员权限，目前原文未披露受影响的具体旧版本范围及另外两个漏洞的完整详情。在这三个漏洞中，编号为CVE-2026-114202的漏洞达到最高严重级别（CVSS评分10.0），该漏洞源于产品中使用的硬编码加密密钥，允许未认证的远程攻击者在无需任何权限或用户交互的情况下，直接伪造认证令牌并获取管理员权限。",
+      "tags": [
+        "硬编码密钥",
+        "权限绕过",
+        "ASUS"
+      ],
+      "url": "https://hackernews.cc/post/64930",
+      "source": "hackernews.cc",
+      "category": "Synthesis",
+      "published": "2026-11-20T06:46:00+00:00",
+      "cve_ids": [
+        "CVE-2026-114202"
+      ],
+      "selection_reason": "高危远程未授权管理控制台接管漏洞，危害极大。",
+      "feed_url": "http://hackernews.cc/feed",
+      "feed_title": "HackerNews",
+      "source_tier": "t2",
+      "source_kind": "cn_expert",
+      "source_label": "中文安全媒体",
+      "source_key": "hackernews.cc",
+      "story_id": "cve:cve-2026-114202",
+      "related_urls": [],
+      "related_count": 0,
+      "score": 8,
+      "score_dimensions": {
+        "relevance": 9.0,
+        "actionability": 8.0,
+        "impact_scope": 8.0,
+        "exploitability": 9.0,
+        "technical_depth": 7.0
+      },
+      "dimension_score": 8.2,
+      "final_score": 8.8,
+      "score_breakdown": {
+        "source_bonus": 0.0,
+        "kind_bonus": 0.3,
+        "freshness_bonus": 0.0,
+        "cn_visibility_bonus": 0.3,
+        "raw_adjustment": 0.6,
+        "applied_adjustment": 0.6
+      }
+    },
+    {
+      "title_zh": "CISA 将四个已被积极利用的漏洞列入已知被利用漏洞目录",
+      "title_orig": "CISA Adds Four Known Exploited Vulnerabilities to Catalog",
+      "summary": "美国网络安全和基础设施安全局（CISA）基于积极利用的证据，将四个新漏洞列入已知被利用漏洞目录，其中包括 SAP NetWeaver 数据查询逻辑特殊元素中和不当漏洞（CVE-2025-42884）、Cisco Expressway 系列硬编码凭据漏洞（CVE-2026-76466）以及 VMware vCenter 身份验证绕过漏洞（CVE-2026-123890）。上述漏洞的具体触发条件、受影响版本号、实际影响范围、修复缓解状态以及第四个漏洞的详细信息，原文均未披露。",
+      "tags": [
+        "已知被利用漏洞",
+        "身份验证绕过",
+        "硬编码凭据"
+      ],
+      "url": "https://www.cisa.gov/news-events/alerts/2026/11/20/cisa-adds-four-known-exploited-vulnerabilities-catalog",
+      "source": "cisa.gov",
+      "category": "OfficialAdvisories",
+      "published": "2026-11-20T12:00:00+00:00",
+      "cve_ids": [
+        "CVE-2025-42884",
+        "CVE-2026-123890",
+        "CVE-2026-76466"
+      ],
+      "selection_reason": "官方确认多个企业级组件漏洞存在在野利用，需优先排查。",
+      "feed_url": "https://www.cisa.gov/cybersecurity-advisories/all.xml",
+      "feed_title": "CISA Advisories",
+      "source_tier": "t1",
+      "source_kind": "official",
+      "source_label": "官方通告",
+      "source_key": "cisa.gov",
+      "story_id": "cve:cve-2025-42884,cve-2026-123890,cve-2026-76466",
+      "related_urls": [
+        "https://www.cisa.gov/news-events/alerts/2026/11/18/cisa-adds-four-known-exploited-vulnerabilities-catalog",
+        "https://www.rapid7.com/blog/post/etr-cve-2026-123890-critical-authentication-bypass-vmware-vcenter"
+      ],
+      "related_count": 2,
+      "score": 8,
+      "score_dimensions": {
+        "relevance": 9.0,
+        "actionability": 9.0,
+        "impact_scope": 8.0,
+        "exploitability": 9.0,
+        "technical_depth": 6.0
+      },
+      "dimension_score": 8.05,
+      "final_score": 8.79,
+      "score_breakdown": {
+        "source_bonus": 1.0,
+        "kind_bonus": 0.5,
+        "freshness_bonus": 0.0,
+        "cn_visibility_bonus": 0.0,
+        "raw_adjustment": 1.5,
+        "applied_adjustment": 0.74
+      }
+    },
+    {
+      "title_zh": "Artifex Ghostscript -dSAFER 沙箱绕过漏洞（CVE-2026-125396）安全风险通告",
+      "title_orig": "【已复现】Artifex Ghostscript -dSAFER 沙箱绕过漏洞(CVE-2026-125396)安全风险通告",
+      "summary": "致力于为企业级用户提供权威漏洞情报和有效解决方案的安全机构发布了针对 Artifex Ghostscript 的安全风险通告，指出该组件存在 -dSAFER 沙箱绕过漏洞（CVE-2026-125396），且目前已确认完成复现。不过，关于该漏洞的具体成因、触发条件、受影响的版本范围、实际危害影响以及官方修复或缓解方案，通告原文中均未披露具体技术细节，企业级用户需持续关注后续权威漏洞情报与有效解决方案的更新。",
+      "tags": [
+        "漏洞通告",
+        "Ghostscr",
+        "沙箱绕过"
+      ],
+      "url": "https://mp.weixin.qq.com/s?__biz=MzU5NDgxODU1MQ==&mid=2247508224&idx=1&sn=2ab11be61822d4389080836c4f6663af",
+      "source": "mp.weixin.qq.com",
+      "category": "Synthesis",
+      "published": "2026-11-22T04:43:00+00:00",
+      "cve_ids": [
+        "CVE-2026-125396"
+      ],
+      "selection_reason": "涉及常用文档处理组件的沙箱绕过漏洞且已复现，需关注后续细节。",
+      "feed_url": "https://wechat2rss.xlab.app/feed/981c000a01bbdc1f128d260cc91c15d3a6afb530.xml",
+      "feed_title": "奇安信CERT",
+      "source_tier": "t2",
+      "source_kind": "cn_expert",
+      "source_label": "中文公众号",
+      "source_key": "https://wechat2rss.xlab.app/feed/981c000a01bbdc1f128d260cc91c15d3a6afb530.xml",
+      "story_id": "cve:cve-2026-125396",
+      "related_urls": [],
+      "related_count": 0,
+      "score": 8,
+      "score_dimensions": {
+        "relevance": 9.0,
+        "actionability": 8.0,
+        "impact_scope": 8.0,
+        "exploitability": 8.0,
+        "technical_depth": 7.0
+      },
+      "dimension_score": 8.0,
+      "final_score": 8.7,
+      "score_breakdown": {
+        "source_bonus": 0.0,
+        "kind_bonus": 0.3,
+        "freshness_bonus": 0.1,
+        "cn_visibility_bonus": 0.3,
+        "raw_adjustment": 0.7,
+        "applied_adjustment": 0.7
+      }
+    },
+    {
+      "title_zh": "VMware vCenter曝出CVSS 9.8严重零日漏洞，黑客已利用该漏洞绕过认证数月",
+      "title_orig": "VMware vCenter曝出CVSS 9.8严重零日漏洞，黑客已利用数月绕过认证",
+      "summary": "VMware vCenter近期曝出一个CVSS评分高达9.8的严重零日漏洞，攻击者可利用该漏洞绕过身份认证并直接获取系统管理员权限，对系统安全构成严重威胁，且黑客已利用该漏洞持续活动数月之久。目前原文尚未披露该漏洞的具体CVE编号、底层触发原理与利用条件、受影响的vCenter具体版本范围，同时也未提及官方目前的补丁修复进展或临时缓解措施，相关安全风险值得高度关注。",
+      "tags": [
+        "零日漏洞",
+        "认证绕过",
+        "虚拟化安全"
+      ],
+      "url": "https://mp.weixin.qq.com/s?__biz=MjM5NTc2MDYxMw==&mid=2458624360&idx=3&sn=218adceed0e08c2de1c303e925c5a008",
+      "source": "mp.weixin.qq.com",
+      "category": "Synthesis",
+      "published": "2026-11-20T10:04:00+00:00",
+      "cve_ids": [],
+      "selection_reason": "高危零日漏洞已被在野利用数月，涉及核心虚拟化管理组件。",
+      "feed_url": "https://wechat2rss.xlab.app/feed/0e026637254d450ae84c59f87d4e4fb4616651ca.xml",
+      "feed_title": "看雪学院",
+      "source_tier": "t2",
+      "source_kind": "cn_expert",
+      "source_label": "中文公众号",
+      "source_key": "https://wechat2rss.xlab.app/feed/0e026637254d450ae84c59f87d4e4fb4616651ca.xml",
+      "story_id": "url:mp.weixin.qq.com/s?__biz=MjM5NTc2MDYxMw%3D%3D&mid=2458624360&idx=3&sn=218adceed0e08c2de1c303e925c5a008",
+      "related_urls": [],
+      "related_count": 0,
+      "score": 8,
+      "score_dimensions": {
+        "relevance": 9.0,
+        "actionability": 7.0,
+        "impact_scope": 9.0,
+        "exploitability": 9.0,
+        "technical_depth": 6.0
+      },
+      "dimension_score": 8.05,
+      "final_score": 8.65,
+      "score_breakdown": {
+        "source_bonus": 0.0,
+        "kind_bonus": 0.3,
+        "freshness_bonus": 0.0,
+        "cn_visibility_bonus": 0.3,
+        "raw_adjustment": 0.6,
+        "applied_adjustment": 0.6
+      }
+    },
+    {
+      "title_zh": "ThingsBoard 远程 JS 执行器存在沙箱逃逸漏洞 CVE-2026-53676",
+      "title_orig": "CVE-2026-53676：ThingsBoard 远程 JS 执行器沙箱逃逸漏洞分析",
+      "summary": "2026 年 6 月，JVN 披露了编号为 JVN#16937365（随后分配为 CVE-2026-53676）的漏洞，指出开源物联网平台 ThingsBoard 的远程脚本执行器 tb-js-executor 存在沙箱逃逸问题，导致租户管理员提交的规则链脚本在 Node.js vm 沙箱中受限执行时能够突破限制。",
+      "tags": [
+        "沙箱逃逸",
+        "物联网",
+        "漏洞分析"
+      ],
+      "url": "https://xz.aliyun.com/news/93399",
+      "source": "xz.aliyun.com",
+      "category": "CN_News",
+      "published": "2026-11-19T03:57:14+00:00",
+      "cve_ids": [
+        "CVE-2026-53676"
+      ],
+      "selection_reason": "物联网平台远程脚本执行器存在 Node.js 沙箱逃逸漏洞。",
+      "feed_url": "https://xz.aliyun.com/feed",
+      "feed_title": "先知社区",
+      "source_tier": "t2",
+      "source_kind": "cn_expert",
+      "source_label": "中文安全",
+      "source_key": "xz.aliyun.com",
+      "story_id": "cve:cve-2026-53676",
+      "related_urls": [],
+      "related_count": 0,
+      "score": 8,
+      "score_dimensions": {
+        "relevance": 9.0,
+        "actionability": 8.0,
+        "impact_scope": 7.0,
+        "exploitability": 8.0,
+        "technical_depth": 8.0
+      },
+      "dimension_score": 8.05,
+      "final_score": 8.65,
+      "score_breakdown": {
+        "source_bonus": 0.0,
+        "kind_bonus": 0.3,
+        "freshness_bonus": 0.0,
+        "cn_visibility_bonus": 0.3,
+        "raw_adjustment": 0.6,
+        "applied_adjustment": 0.6
+      }
+    },
+    {
+      "title_zh": "Drupal修复严重远程代码执行漏洞CVE-2026-132165，匿名用户可利用其重新安装CMS",
+      "title_orig": "Drupal 修复严重远程代码执行漏洞，警告漏洞利用可能很快出现",
+      "summary": "Drupal安全团队已修复由Anthropic的OSS Scanner发现的严重远程代码执行漏洞（编号CVE-2026-132165），匿名用户可利用该漏洞重新安装Drupal CMS，从而使攻击者接管易受攻击的站点，官方警告漏洞利用可能很快出现。该内容管理系统常被管理多站点部署和海量数据结构的大型组织使用，涵盖政府机构、教育机构、重点研究型大学以及知名企业和媒体组织，不过原文未披露具体的受影响版本范围及详细技术触发条件。",
+      "tags": [
+        "Drupal",
+        "远程代码执行",
+        "漏洞修复"
+      ],
+      "url": "https://hackernews.cc/post/64933",
+      "source": "hackernews.cc",
+      "category": "Synthesis",
+      "published": "2026-11-20T07:10:00+00:00",
+      "cve_ids": [
+        "CVE-2026-132165"
+      ],
+      "selection_reason": "高危CMS远程代码执行漏洞，匿名可触发且官方预警近期可能出现",
+      "feed_url": "http://hackernews.cc/feed",
+      "feed_title": "HackerNews",
+      "source_tier": "t2",
+      "source_kind": "cn_expert",
+      "source_label": "中文安全媒体",
+      "source_key": "hackernews.cc",
+      "story_id": "cve:cve-2026-132165",
+      "related_urls": [
+        "https://www.cyberkendra.com/2026/11/cve-2026-132165-drupal-installer-rce.html"
+      ],
+      "related_count": 1,
+      "score": 8,
+      "score_dimensions": {
+        "relevance": 9.0,
+        "actionability": 8.0,
+        "impact_scope": 8.0,
+        "exploitability": 8.0,
+        "technical_depth": 7.0
+      },
+      "dimension_score": 8.0,
+      "final_score": 8.6,
+      "score_breakdown": {
+        "source_bonus": 0.0,
+        "kind_bonus": 0.3,
+        "freshness_bonus": 0.0,
+        "cn_visibility_bonus": 0.3,
+        "raw_adjustment": 0.6,
+        "applied_adjustment": 0.6
+      }
+    },
+    {
+      "title_zh": "Chrome 路径拦截绕过漏洞 CVE-2026-121104 调用链分析",
+      "title_orig": "cve-2026-121104 chrome路径拦截调用链分析",
+      "summary": "CVE-2026-121104 是 Chrome 浏览器存在的敏感路径拦截漏洞，由于目录拦截列表由 GenerateBlockPaths() 函数生成且主目录规则设为 kDontBlockChildren，导致 ~/.cache 在多个平台上完全不在拦截范围内，即便在 $XDG_CACHE_HOME 环境变量指向其他位置时也同样无法命中该路径。",
+      "tags": [
+        "Chrome",
+        "路径拦截",
+        "代码执行"
+      ],
+      "url": "https://xz.aliyun.com/news/93396",
+      "source": "xz.aliyun.com",
+      "category": "CN_News",
+      "published": "2026-11-18T18:36:05+00:00",
+      "cve_ids": [
+        "CVE-2026-121104"
+      ],
+      "selection_reason": "分析Chrome敏感路径拦截机制绕过及调用链",
+      "feed_url": "https://xz.aliyun.com/feed",
+      "feed_title": "先知社区",
+      "source_tier": "t2",
+      "source_kind": "cn_expert",
+      "source_label": "中文安全",
+      "source_key": "xz.aliyun.com",
+      "story_id": "cve:cve-2026-121104",
+      "related_urls": [],
+      "related_count": 0,
+      "score": 8,
+      "score_dimensions": {
+        "relevance": 9.0,
+        "actionability": 7.0,
+        "impact_scope": 8.0,
+        "exploitability": 7.0,
+        "technical_depth": 8.0
+      },
+      "dimension_score": 7.95,
+      "final_score": 8.55,
+      "score_breakdown": {
+        "source_bonus": 0.0,
+        "kind_bonus": 0.3,
+        "freshness_bonus": 0.0,
+        "cn_visibility_bonus": 0.3,
+        "raw_adjustment": 0.6,
+        "applied_adjustment": 0.6
+      }
+    }
+  ]
+}
