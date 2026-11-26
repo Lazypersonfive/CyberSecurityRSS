@@ -1,0 +1,715 @@
+{
+  "board": "security",
+  "display_name": "安全",
+  "date": "2026-11-26",
+  "generated_at": "2026-11-26T04:31:50.659948Z",
+  "raw_count": 120,
+  "selected_count": 15,
+  "selection_stats": {
+    "total": 15,
+    "chinese": 6,
+    "direct": 15,
+    "wechat": 4,
+    "tier_t2": 11,
+    "kind_cn_expert": 6,
+    "tier_t1": 4,
+    "kind_expert": 6,
+    "kind_official": 2,
+    "kind_media": 1
+  },
+  "clustering_stats": {
+    "deterministic_merged": 1,
+    "llm_merged": 1,
+    "merged_total": 2
+  },
+  "delivered_filter_stats": {
+    "url": 0,
+    "story": 1,
+    "total": 1
+  },
+  "candidate_share_stats": {},
+  "items": [
+    {
+      "title_zh": "GeoServer五个独立漏洞可串联构成未认证远程代码执行利用链",
+      "title_orig": "【风险提示-已复现】天融信关于GeoServer未认证远程代码执行漏洞链的风险提示",
+      "summary": "近日，天融信阿尔法实验室监测到GeoServer官方已修复CVE-2026-129244、CVE-2026-129243、CVE-2026-120705、CVE-2026-129245和CVE-2026-129242这五个安全漏洞，天融信官方已针对该情况发布了已复现的风险提示。",
+      "tags": [
+        "GeoServe",
+        "远程代码执行",
+        "漏洞链"
+      ],
+      "url": "https://mp.weixin.qq.com/s?__biz=Mzg3MDAzMDQxNw==&mid=2247497135&idx=1&sn=38665ad3d96449e6732a77f8b6f5ef14",
+      "source": "mp.weixin.qq.com",
+      "category": "Synthesis",
+      "published": "2026-11-25T05:06:00+00:00",
+      "cve_ids": [
+        "CVE-2026-120705",
+        "CVE-2026-129242",
+        "CVE-2026-129243",
+        "CVE-2026-129244",
+        "CVE-2026-129245"
+      ],
+      "selection_reason": "默认配置下可未认证串联RCE且已有复现，风险极高",
+      "feed_url": "https://wechat2rss.xlab.app/feed/a9cfdddef757b0ebac0428f629869b69028c43fa.xml",
+      "feed_title": "天融信阿尔法实验室",
+      "source_tier": "t2",
+      "source_kind": "cn_expert",
+      "source_label": "中文公众号",
+      "source_key": "https://wechat2rss.xlab.app/feed/a9cfdddef757b0ebac0428f629869b69028c43fa.xml",
+      "story_id": "cve:cve-2026-120705,cve-2026-129242,cve-2026-129243,cve-2026-129244,cve-2026-129245",
+      "related_urls": [
+        "https://mp.weixin.qq.com/s?__biz=Mzg2NjgzNjA5NQ==&mid=2247526564&idx=1&sn=8299bac7d2c75d1a0804de094f9efbf0",
+        "https://mp.weixin.qq.com/s?__biz=Mzk0MjE3ODkxNg==&mid=2247494326&idx=1&sn=0024f2b1ed3f2501f3eed5b511583632",
+        "https://mp.weixin.qq.com/s?__biz=MzIwMDk1MjMyMg==&mid=2247493592&idx=1&sn=460367a3b63201226c2e356541bc04f3",
+        "https://thehackernews.com/2026/11/hackers-exploit-two-geoserver-flaws-as.html"
+      ],
+      "related_count": 4,
+      "score": 8,
+      "score_dimensions": {
+        "relevance": 9.0,
+        "exploitability": 9.0,
+        "impact_scope": 9.0,
+        "technical_depth": 8.0,
+        "actionability": 9.0
+      },
+      "dimension_score": 8.75,
+      "final_score": 9.45,
+      "score_breakdown": {
+        "source_bonus": 0.0,
+        "kind_bonus": 0.3,
+        "freshness_bonus": 0.1,
+        "cn_visibility_bonus": 0.3,
+        "raw_adjustment": 0.7,
+        "applied_adjustment": 0.7
+      }
+    },
+    {
+      "title_zh": "Dagu 1.23.0 至 2.0.0 之前版本存在未授权远程命令执行漏洞（CVE-2026-126752）",
+      "title_orig": "Dagu 未授权远程命令执行（CVE-2026-126752）复现与代码审计",
+      "summary": "2026 年 11 月 NVD 收录的 CVE-2026-126752 显示，Dagu 在 1.23.0 至 2.0.0 之前的版本中默认将 auth.mode 置为 none，导致 v2 API 缺乏身份校验，攻击者只需向 POST /api/v2/dag-runs 提交包含 shell 命令的完整 DAG 定义即可立即执行，从而实现未授权远程命令执行。",
+      "tags": [
+        "未授权访问",
+        "命令执行",
+        "代码审计"
+      ],
+      "url": "https://xz.aliyun.com/news/93419",
+      "source": "xz.aliyun.com",
+      "category": "Synthesis",
+      "published": "2026-11-24T04:44:15+00:00",
+      "cve_ids": [
+        "CVE-2026-126752"
+      ],
+      "selection_reason": "高危未授权命令执行漏洞，默认配置即受影响且已有在野利用。",
+      "feed_url": "https://xz.aliyun.com/feed",
+      "feed_title": "先知社区",
+      "source_tier": "t2",
+      "source_kind": "cn_expert",
+      "source_label": "中文安全",
+      "source_key": "xz.aliyun.com",
+      "story_id": "cve:cve-2026-126752",
+      "related_urls": [],
+      "related_count": 0,
+      "score": 8,
+      "score_dimensions": {
+        "relevance": 9.0,
+        "exploitability": 9.0,
+        "impact_scope": 8.0,
+        "technical_depth": 9.0,
+        "actionability": 9.0
+      },
+      "dimension_score": 8.8,
+      "final_score": 9.4,
+      "score_breakdown": {
+        "source_bonus": 0.0,
+        "kind_bonus": 0.3,
+        "freshness_bonus": 0.0,
+        "cn_visibility_bonus": 0.3,
+        "raw_adjustment": 0.6,
+        "applied_adjustment": 0.6
+      }
+    },
+    {
+      "title_zh": "Palo Alto 确认 Fragnesia 漏洞遭在野利用，可致防火墙 Root 权限沦陷",
+      "title_orig": "Palo Alto 确认 Fragnesia 漏洞遭在野利用，攻击者可获取防火墙 Root 权限",
+      "summary": "Palo Alto 正式确认 Fragnesia 漏洞已遭在野利用，攻击者可针对暴露于互联网的管理接口利用 PHP2Shell 漏洞执行代码，随后结合 Linux 内核提权漏洞 Fragnesia 将权限提升至 Root，从而获取防火墙的控制权限。虽然原文尚未披露具体受影响的防火墙版本、其他触发条件以及官方的修复或缓解状态，但鉴于该漏洞组合已确认遭到在野利用，存在暴露于互联网管理接口的防火墙设备仍需高度关注被攻击者获取最高权限的风险。",
+      "tags": [
+        "在野利用",
+        "权限提升",
+        "防火墙安全"
+      ],
+      "url": "https://mp.weixin.qq.com/s?__biz=MjM5NTc2MDYxMw==&mid=2458624483&idx=2&sn=13a8727ea8f92e5c6a13ae495432be1b",
+      "source": "mp.weixin.qq.com",
+      "category": "Synthesis",
+      "published": "2026-11-25T10:06:00+00:00",
+      "cve_ids": [],
+      "selection_reason": "涉及防火墙在野利用链，需关注管理接口暴露风险",
+      "feed_url": "https://wechat2rss.xlab.app/feed/0e026637254d450ae84c59f87d4e4fb4616651ca.xml",
+      "feed_title": "看雪学院",
+      "source_tier": "t2",
+      "source_kind": "cn_expert",
+      "source_label": "中文公众号",
+      "source_key": "https://wechat2rss.xlab.app/feed/0e026637254d450ae84c59f87d4e4fb4616651ca.xml",
+      "story_id": "url:mp.weixin.qq.com/s?__biz=MjM5NTc2MDYxMw%3D%3D&mid=2458624483&idx=2&sn=13a8727ea8f92e5c6a13ae495432be1b",
+      "related_urls": [],
+      "related_count": 0,
+      "score": 8,
+      "score_dimensions": {
+        "relevance": 9.0,
+        "exploitability": 9.0,
+        "impact_scope": 9.0,
+        "technical_depth": 8.0,
+        "actionability": 8.0
+      },
+      "dimension_score": 8.65,
+      "final_score": 9.35,
+      "score_breakdown": {
+        "source_bonus": 0.0,
+        "kind_bonus": 0.3,
+        "freshness_bonus": 0.1,
+        "cn_visibility_bonus": 0.3,
+        "raw_adjustment": 0.7,
+        "applied_adjustment": 0.7
+      }
+    },
+    {
+      "title_zh": "Wiz研究揭示ARTEX等智能体攻击框架正推动云入侵激增并分享检测方案",
+      "title_orig": "Agentic Attacks: In The Wild",
+      "summary": "Wiz Research 针对当前云安全态势分享了多起真实环境中的入侵案例，指出以 ARTEX 为代表的智能体攻击框架正推动云入侵事件数量急剧攀升，给云上资产带来显著风险。该研究不仅借助攻击操作者泄露的日志还原了一次典型攻击的攻防双重视角，还同步了 Black October 威胁活动的最新进展，并详细阐述了用于识别和捕获此类高噪点、机器速度级攻击的有效检测方法。",
+      "tags": [
+        "智能体攻击",
+        "云安全",
+        "威胁检测"
+      ],
+      "url": "https://www.wiz.io/blog/agentic-attacks-artex-offensive-ai-frameworks",
+      "source": "wiz.io",
+      "category": "OfficialAdvisories",
+      "published": "2026-11-23T14:46:19+00:00",
+      "cve_ids": [],
+      "selection_reason": "揭示AI智能体攻击框架的实战威胁与云端检测思路。",
+      "feed_url": "https://www.wiz.io/feed/rss.xml",
+      "feed_title": "Wiz Blog",
+      "source_tier": "t1",
+      "source_kind": "expert",
+      "source_label": "研究团队",
+      "source_key": "wiz.io",
+      "story_id": "url:wiz.io/blog/agentic-attacks-artex-offensive-ai-frameworks",
+      "related_urls": [],
+      "related_count": 0,
+      "score": 8,
+      "score_dimensions": {
+        "relevance": 9.0,
+        "exploitability": 8.0,
+        "impact_scope": 8.0,
+        "technical_depth": 8.0,
+        "actionability": 8.0
+      },
+      "dimension_score": 8.25,
+      "final_score": 8.99,
+      "score_breakdown": {
+        "source_bonus": 1.0,
+        "kind_bonus": 0.2,
+        "freshness_bonus": 0.0,
+        "cn_visibility_bonus": 0.0,
+        "raw_adjustment": 1.2,
+        "applied_adjustment": 0.74
+      }
+    },
+    {
+      "title_zh": "Oracle AI Database 26ai 曝远程代码执行漏洞（CVE-2026-71062），导入恶意 ONNX 模型可触发越界写",
+      "title_orig": "Oracle 26ai RCE: two imports, some crashes, and a missing “=” (CVE-2026-71062)",
+      "summary": "安全研究人员近期披露，Oracle AI Database 26ai 存在一处远程代码执行漏洞，其追踪编号为 CVE-2026-71062，该漏洞位于 ONNX Runtime Extensions 组件中，主要是由代码中缺失一个等号而引发的越界写问题所致。根据目前公开的摘要信息，攻击者只需向目标数据库导入两次经过特制的 ONNX 模型，即可触发系统崩溃并进一步实现命令执行，值得相关数据库管理员高度关注，但原文尚未披露具体的受影响版本号以及官方修复状态。",
+      "tags": [
+        "Oracle",
+        "越界写",
+        "远程代码执行"
+      ],
+      "url": "https://fuzzinglabs.com/oracle-26ai-rce-cve-2026-71062/",
+      "source": "fuzzinglabs.com",
+      "category": "Pwn",
+      "published": "2026-11-24T13:20:33+00:00",
+      "cve_ids": [
+        "CVE-2026-71062"
+      ],
+      "selection_reason": "揭示数据库导入ONNX模型触发底层越界写导致RCE的利用链",
+      "feed_url": "https://webassembly-security.com/feed/",
+      "feed_title": "Fuzzing Labs",
+      "source_tier": "t2",
+      "source_kind": "expert",
+      "source_label": "安全研究",
+      "source_key": "fuzzinglabs.com",
+      "story_id": "cve:cve-2026-71062",
+      "related_urls": [],
+      "related_count": 0,
+      "score": 9,
+      "score_dimensions": {
+        "relevance": 9.0,
+        "exploitability": 8.0,
+        "impact_scope": 9.0,
+        "technical_depth": 9.0,
+        "actionability": 8.0
+      },
+      "dimension_score": 8.7,
+      "final_score": 8.9,
+      "score_breakdown": {
+        "source_bonus": 0.0,
+        "kind_bonus": 0.2,
+        "freshness_bonus": 0.0,
+        "cn_visibility_bonus": 0.0,
+        "raw_adjustment": 0.2,
+        "applied_adjustment": 0.2
+      }
+    },
+    {
+      "title_zh": "Apache mod_http2 同步不当漏洞 CVE-2026-119618 根因分析与检测研究",
+      "title_orig": "Understanding the Root Cause of CVE‑2026‑119618",
+      "summary": "Apache 近期针对 mod_http2 组件中编号为 CVE-2026-119618 的安全漏洞发布了官方安全公告，指出该漏洞属于同步不当问题，会导致堆损坏并可能进一步引发远程代码执行风险。虽然原文目前尚未披露该漏洞的具体触发条件、受影响的版本范围以及修复缓解状态，但安全研究人员在漏洞公开披露后已立即着手深入分析其根本原因，并积极构建用于识别受影响目标的扫描器与检测规则。",
+      "tags": [
+        "漏洞分析",
+        "Apache",
+        "远程代码执行"
+      ],
+      "url": "https://www.praetorian.com/blog/cve-2026-119618-2/",
+      "source": "praetorian.com",
+      "category": "WebSecurity",
+      "published": "2026-11-24T21:16:56+00:00",
+      "cve_ids": [
+        "CVE-2026-119618"
+      ],
+      "selection_reason": "剖析 mod_http2 堆损坏漏洞根因并构建检测规则。",
+      "feed_url": "https://www.praetorian.com/blog/feed",
+      "feed_title": "Blog | Praetorian",
+      "source_tier": "t2",
+      "source_kind": "expert",
+      "source_label": "安全研究",
+      "source_key": "praetorian.com",
+      "story_id": "cve:cve-2026-119618",
+      "related_urls": [],
+      "related_count": 0,
+      "score": 8,
+      "score_dimensions": {
+        "relevance": 9.0,
+        "exploitability": 8.0,
+        "impact_scope": 9.0,
+        "technical_depth": 9.0,
+        "actionability": 8.0
+      },
+      "dimension_score": 8.7,
+      "final_score": 8.9,
+      "score_breakdown": {
+        "source_bonus": 0.0,
+        "kind_bonus": 0.2,
+        "freshness_bonus": 0.0,
+        "cn_visibility_bonus": 0.0,
+        "raw_adjustment": 0.2,
+        "applied_adjustment": 0.2
+      }
+    },
+    {
+      "title_zh": "微软官方AI智能体开发包agent-framework在PyPI遭投毒，窃取六类云凭据并主动申请令牌",
+      "title_orig": "微软官方Agent框架被投毒31分钟，偷密钥已经过时，攻击者开始「造」密钥",
+      "summary": "微软官方AI智能体开发包agent-framework在PyPI平台上遭到恶意投毒，两个恶意版本在持续的31分钟时间里，不仅以Python启动钩子的形式窃取六类云凭据，还表明偷密钥已经过时，攻击者开始主动「造」密钥，直接申请全新的Azure托管身份令牌与CI联合令牌。针对此次投毒攻击事件，本文全面复盘了完整的攻击链全链条，并结合《Agent身份治理与数字信任体系建设研究》的相关内容，给出了具体的治理映射与行动清单。",
+      "tags": [
+        "供应链投毒",
+        "PyPI",
+        "Agent安全"
+      ],
+      "url": "https://mp.weixin.qq.com/s?__biz=MjM5Njc3NjM4MA==&mid=2651143387&idx=1&sn=bca8222f27fbbe159f9d28089fe80429",
+      "source": "mp.weixin.qq.com",
+      "category": "Synthesis",
+      "published": "2026-11-25T03:24:00+00:00",
+      "cve_ids": [],
+      "selection_reason": "披露AI智能体框架PyPI投毒及主动申请云令牌的新型攻击手法",
+      "feed_url": "https://wechat2rss.xlab.app/feed/10f1ba549b70cdb4216f7ade606d30a813305aa1.xml",
+      "feed_title": "安全牛",
+      "source_tier": "t2",
+      "source_kind": "cn_expert",
+      "source_label": "中文公众号",
+      "source_key": "https://wechat2rss.xlab.app/feed/10f1ba549b70cdb4216f7ade606d30a813305aa1.xml",
+      "story_id": "url:mp.weixin.qq.com/s?__biz=MjM5Njc3NjM4MA%3D%3D&mid=2651143387&idx=1&sn=bca8222f27fbbe159f9d28089fe80429",
+      "related_urls": [],
+      "related_count": 0,
+      "score": 8,
+      "score_dimensions": {
+        "relevance": 9.0,
+        "exploitability": 8.0,
+        "impact_scope": 8.0,
+        "technical_depth": 8.0,
+        "actionability": 8.0
+      },
+      "dimension_score": 8.25,
+      "final_score": 8.85,
+      "score_breakdown": {
+        "source_bonus": 0.0,
+        "kind_bonus": 0.3,
+        "freshness_bonus": 0.0,
+        "cn_visibility_bonus": 0.3,
+        "raw_adjustment": 0.6,
+        "applied_adjustment": 0.6
+      }
+    },
+    {
+      "title_zh": "Microsoft Entra Agent ID 凭据注入与钓鱼攻击链分析及检测",
+      "title_orig": "Microsoft Entra Agent ID 凭据注入与钓鱼攻击链分析及检测",
+      "summary": "微软 Entra Agent ID 是为 AI 代理设计的独立身份体系，建立在与服务主体相同的对象模型之上，并引入了代理蓝图和蓝图主体等新目录对象，而 M365 公告称 11 月后普通用户默认可创建代理蓝图，将特定攻击场景所需的管理员权限扩大至全员。本文从基础概念入手，通过完整攻击链剖析了代理蓝图如何建立、凭据落地后如何实现不依赖实时认证的访问、权限如何流转，以及防御方在哪些环节仍可进行检测。",
+      "tags": [
+        "云安全",
+        "身份认证",
+        "攻击链分析"
+      ],
+      "url": "https://xz.aliyun.com/news/93443",
+      "source": "xz.aliyun.com",
+      "category": "CN_News",
+      "published": "2026-11-23T12:36:34+00:00",
+      "cve_ids": [],
+      "selection_reason": "解析AI代理身份体系的攻击链与检测方法，助力云身份安全防护。",
+      "feed_url": "https://xz.aliyun.com/feed",
+      "feed_title": "先知社区",
+      "source_tier": "t2",
+      "source_kind": "cn_expert",
+      "source_label": "中文安全",
+      "source_key": "xz.aliyun.com",
+      "story_id": "url:xz.aliyun.com/news/93443",
+      "related_urls": [],
+      "related_count": 0,
+      "score": 8,
+      "score_dimensions": {
+        "relevance": 9.0,
+        "exploitability": 8.0,
+        "impact_scope": 8.0,
+        "technical_depth": 8.0,
+        "actionability": 8.0
+      },
+      "dimension_score": 8.25,
+      "final_score": 8.85,
+      "score_breakdown": {
+        "source_bonus": 0.0,
+        "kind_bonus": 0.3,
+        "freshness_bonus": 0.0,
+        "cn_visibility_bonus": 0.3,
+        "raw_adjustment": 0.6,
+        "applied_adjustment": 0.6
+      }
+    },
+    {
+      "title_zh": "VMware vCenter 目录服务曝严重身份验证绕过漏洞 CVE-2026-123903",
+      "title_orig": "CVE-2026-123903: Critical VMware Directory Service Authentication Bypass affects vCenter",
+      "summary": "2026年11月24日，Broadcom 正式发布了 VMware 安全公告 VMSA-2026-0011，旨在解决包括 CVE-2026-123903 在内的多个新发现漏洞，其中 CVE-2026-123903 是存在于 vCenter 的 VMware Directory Service（vmdir）目录服务组件中的严重身份验证绕过漏洞，Broadcom 官方为其评定了 9.8 分的 CVSSv3.1 严重级别评分。",
+      "tags": [
+        "VMware",
+        "身份验证绕过",
+        "vCenter"
+      ],
+      "url": "https://www.rapid7.com/blog/post/etr-cve-2026-123903-critical-vmware-directory-service-authentication-bypass-affects-vcenter",
+      "source": "rapid7.com",
+      "category": "OfficialAdvisories",
+      "published": "2026-11-25T12:19:20+00:00",
+      "cve_ids": [
+        "CVE-2026-123903"
+      ],
+      "selection_reason": "高危基础设施组件存在远程身份验证绕过漏洞，CVSS 评分高达",
+      "feed_url": "https://blog.rapid7.com/rss/",
+      "feed_title": "Rapid7 Blog",
+      "source_tier": "t2",
+      "source_kind": "expert",
+      "source_label": "安全厂商",
+      "source_key": "rapid7.com",
+      "story_id": "cve:cve-2026-123903",
+      "related_urls": [
+        "https://mp.weixin.qq.com/s?__biz=MzIwMDk1MjMyMg==&mid=2247493598&idx=1&sn=899540bf708cb2de1abeae080790a194",
+        "https://defend.network/briefings/broadcom-patched-vmware-flaws-incl-2026-11-25.html",
+        "https://mp.weixin.qq.com/s?__biz=Mzk0MjE3ODkxNg==&mid=2247494326&idx=2&sn=75c5ad1f4323892c18ceff3a1a5950cd",
+        "https://www.rapid7.com/blog/post/ra-rapid7-analysis-vmware-vcenter-srp-authentication-bypass-to-root-cve-2026-123890"
+      ],
+      "related_count": 4,
+      "score": 9,
+      "score_dimensions": {
+        "relevance": 9.0,
+        "exploitability": 9.0,
+        "impact_scope": 9.0,
+        "technical_depth": 7.0,
+        "actionability": 9.0
+      },
+      "dimension_score": 8.5,
+      "final_score": 8.8,
+      "score_breakdown": {
+        "source_bonus": 0.0,
+        "kind_bonus": 0.2,
+        "freshness_bonus": 0.1,
+        "cn_visibility_bonus": 0.0,
+        "raw_adjustment": 0.3,
+        "applied_adjustment": 0.3
+      }
+    },
+    {
+      "title_zh": "LiteLLM 1.107.0 遭遇供应链攻击：官方发布流水线构建并签名恶意镜像",
+      "title_orig": "LiteLLM 1.107.0 Supply Chain Attack: How to Secure AI Gateways Beyond Code Signatures",
+      "summary": "2026年10月21日，LiteLLM官方发布流水线从攻击者控制的仿冒分支构建、签名并发布了1.107.0版本，导致这起供应链攻击事件中受感染的镜像依然带有有效签名，尽管GitHub上的v1.107.0源码标签本身是干净的。目前维护者已发布根因分析报告并转向无密钥签名机制，以便安全团队能够进行核查，同时原文也探讨了如何超越代码签名来保障AI网关的安全，但未披露该事件的具体触发条件、恶意载荷细节及实际受影响范围。",
+      "tags": [
+        "供应链攻击",
+        "代码签名",
+        "AI网关"
+      ],
+      "url": "https://blog.qualys.com/category/product-tech",
+      "source": "blog.qualys.com",
+      "category": "OfficialAdvisories",
+      "published": "2026-11-23T15:27:20+00:00",
+      "cve_ids": [],
+      "selection_reason": "揭示发布流水线被仿冒分支投毒及有效签名失效的供应链风险。",
+      "feed_url": "https://blog.qualys.com/feed",
+      "feed_title": "Qualys Security Blog",
+      "source_tier": "t2",
+      "source_kind": "expert",
+      "source_label": "安全厂商",
+      "source_key": "blog.qualys.com",
+      "story_id": "url:blog.qualys.com/category/product-tech",
+      "related_urls": [],
+      "related_count": 0,
+      "score": 9,
+      "score_dimensions": {
+        "relevance": 9.0,
+        "exploitability": 8.0,
+        "impact_scope": 9.0,
+        "technical_depth": 8.0,
+        "actionability": 9.0
+      },
+      "dimension_score": 8.55,
+      "final_score": 8.75,
+      "score_breakdown": {
+        "source_bonus": 0.0,
+        "kind_bonus": 0.2,
+        "freshness_bonus": 0.0,
+        "cn_visibility_bonus": 0.0,
+        "raw_adjustment": 0.2,
+        "applied_adjustment": 0.2
+      }
+    },
+    {
+      "title_zh": "Windows 版 VirtualBox 进程加固机制与内核驱动保护绕过研究回顾",
+      "title_orig": "VirtualBox Process Hardening on Windows 2026 Edition: What’s a Single Bit Between Friends?",
+      "summary": "该研究回顾了 Windows 平台 Oracle VirtualBox 虚拟机进程保护机制的设计缺陷，其通过限制内核驱动打开权限来防止宿主机用户提权，但原文未披露具体的最新受影响版本。研究者在 2017 年曾发现三种绕过该保护机制的方法及 COM 运行时中的额外问题，但受限于原文截断，此次更新的具体触发条件、实际影响及修复状态原文未披露。",
+      "tags": [
+        "虚拟化安全",
+        "权限提升",
+        "内核驱动"
+      ],
+      "url": "https://projectzero.google/2026/11/virtualbox-process-hardening.html",
+      "source": "projectzero.google",
+      "category": "OfficialAdvisories",
+      "published": "2026-11-23T08:00:00+00:00",
+      "cve_ids": [],
+      "selection_reason": "探讨 VirtualBox 进程加固与内核驱动权限绕过思路。",
+      "feed_url": "https://googleprojectzero.blogspot.com/feeds/posts/default",
+      "feed_title": "Project Zero",
+      "source_tier": "t1",
+      "source_kind": "official",
+      "source_label": "研究团队",
+      "source_key": "projectzero.google",
+      "story_id": "url:projectzero.google/2026/11/virtualbox-process-hardening.html",
+      "related_urls": [],
+      "related_count": 0,
+      "score": 8,
+      "score_dimensions": {
+        "relevance": 9.0,
+        "exploitability": 7.0,
+        "impact_scope": 7.0,
+        "technical_depth": 9.0,
+        "actionability": 7.0
+      },
+      "dimension_score": 8.0,
+      "final_score": 8.74,
+      "score_breakdown": {
+        "source_bonus": 1.0,
+        "kind_bonus": 0.5,
+        "freshness_bonus": 0.0,
+        "cn_visibility_bonus": 0.0,
+        "raw_adjustment": 1.5,
+        "applied_adjustment": 0.74
+      }
+    },
+    {
+      "title_zh": "CISA将10个已被主动利用的漏洞纳入已知被利用漏洞目录，涉及Danfoss等产品",
+      "title_orig": "CISA Adds 10 Known Exploited Vulnerabilities to Catalog",
+      "summary": "CISA基于存在主动利用的证据，将10个新漏洞正式纳入其已知被利用漏洞（KEV）目录，此次新增内容涵盖Danfoss AK-SM 800A系列的路径遍历漏洞CVE-2023-25914、输入验证不当漏洞CVE-2023-25915、认证不当漏洞CVE-2025-41450，以及Hewlett的CVE-2026-103406。",
+      "tags": [
+        "CISA",
+        "在野利用",
+        "工控漏洞"
+      ],
+      "url": "https://www.cisa.gov/news-events/alerts/2026/11/25/cisa-adds-10-known-exploited-vulnerabilities-catalog",
+      "source": "cisa.gov",
+      "category": "OfficialAdvisories",
+      "published": "2026-11-25T12:00:00+00:00",
+      "cve_ids": [
+        "CVE-2023-25914",
+        "CVE-2023-25915",
+        "CVE-2025-41450",
+        "CVE-2026-103406"
+      ],
+      "selection_reason": "官方确认存在主动利用的漏洞清单，提示相关设备需优先排查。",
+      "feed_url": "https://www.cisa.gov/cybersecurity-advisories/all.xml",
+      "feed_title": "CISA Advisories",
+      "source_tier": "t1",
+      "source_kind": "official",
+      "source_label": "官方通告",
+      "source_key": "cisa.gov",
+      "story_id": "cve:cve-2023-25914,cve-2023-25915,cve-2025-41450,cve-2026-103406",
+      "related_urls": [
+        "https://www.cisa.gov/news-events/alerts/2026/11/24/cisa-adds-three-known-exploited-vulnerabilities-catalog",
+        "https://defend.network/briefings/n-able-mail-assure-azure-apim-kev-exploit-2026-11-24.html",
+        "https://www.cisa.gov/news-events/alerts/2026/11/23/cisa-adds-two-known-exploited-vulnerabilities-catalog"
+      ],
+      "related_count": 3,
+      "score": 8,
+      "score_dimensions": {
+        "relevance": 9.0,
+        "exploitability": 9.0,
+        "impact_scope": 8.0,
+        "technical_depth": 5.0,
+        "actionability": 9.0
+      },
+      "dimension_score": 7.8,
+      "final_score": 8.54,
+      "score_breakdown": {
+        "source_bonus": 1.0,
+        "kind_bonus": 0.5,
+        "freshness_bonus": 0.1,
+        "cn_visibility_bonus": 0.0,
+        "raw_adjustment": 1.6,
+        "applied_adjustment": 0.74
+      }
+    },
+    {
+      "title_zh": "已停更的 Idunno AntiCsrf 库曝未修补漏洞 CVE-2026-131914 遭在野利用",
+      "title_orig": "Hackers Exploit Unpatched Flaw in Defunct Idunno AntiCsrf Library",
+      "summary": "据安全媒体报道，已停止维护的 Idunno AntiCsrf 库被曝存在未修补的安全漏洞 CVE-2026-131914，攻击者只需通过发送包含特制数据的单个 Web 请求，即可触发该漏洞并实现远程代码执行。目前该漏洞已遭黑客在野利用，这意味着仍在使用该废弃组件的相关应用程序正面临严重且直接的远程代码执行安全风险，而原文目前并未披露具体的漏洞原理、受影响版本范围以及修复缓解状态。",
+      "tags": [
+        "远程代码执行",
+        "未修补漏洞",
+        "在野利用"
+      ],
+      "url": "https://www.securityweek.com/hackers-exploit-unpatched-flaw-in-defunct-idunno-anticsrf-library/",
+      "source": "securityweek.com",
+      "category": "Synthesis",
+      "published": "2026-11-25T09:05:13+00:00",
+      "cve_ids": [
+        "CVE-2026-131914"
+      ],
+      "selection_reason": "已停更组件曝在野RCE漏洞，单请求即可触发。",
+      "feed_url": "https://www.securityweek.com/feed/",
+      "feed_title": "SecurityWeek",
+      "source_tier": "t2",
+      "source_kind": "media",
+      "source_label": "安全媒体",
+      "source_key": "securityweek.com",
+      "story_id": "cve:cve-2026-131914",
+      "related_urls": [
+        "https://www.cyberkendra.com/2026/11/cve-2026-131914-idunno-anticsrf-rce-exploited.html"
+      ],
+      "related_count": 1,
+      "score": 8,
+      "score_dimensions": {
+        "relevance": 9.0,
+        "exploitability": 9.0,
+        "impact_scope": 8.0,
+        "technical_depth": 7.0,
+        "actionability": 9.0
+      },
+      "dimension_score": 8.3,
+      "final_score": 8.4,
+      "score_breakdown": {
+        "source_bonus": 0.0,
+        "kind_bonus": 0.0,
+        "freshness_bonus": 0.1,
+        "cn_visibility_bonus": 0.0,
+        "raw_adjustment": 0.1,
+        "applied_adjustment": 0.1
+      }
+    },
+    {
+      "title_zh": "DLSS 5 Swapper官网安装包遭供应链攻击被替换为恶意版本",
+      "title_orig": "【原创】面向游戏玩家的供应链攻击：DLSS 5 Swapper 官网安装包被替换",
+      "summary": "针对面向游戏玩家的工具 DLSS 5 Swapper 近期发生了一起官网安装包被替换的供应链攻击事件，其官网页面虽然仍保留着正常安装包的 SHA-256 校验值，但实际向用户下发的同名安装文件却具有完全不同的哈希值。技术分析显示，该被篡改安装包中的 Electron 主程序入口已被替换为高度混淆的恶意 JavaScript 代码，这可能导致下载安装该工具的游戏玩家面临安全风险，不过原文并未披露受影响的具体版本、恶意代码的具体行为以及目前的修复状态。",
+      "tags": [
+        "供应链攻击",
+        "恶意软件",
+        "Electron"
+      ],
+      "url": "https://mp.weixin.qq.com/s?__biz=MzI2MDc2MDA4OA==&mid=2247521528&idx=1&sn=6633daf792ad9501abfb9865bf28cec1",
+      "source": "mp.weixin.qq.com",
+      "category": "Synthesis",
+      "published": "2026-11-25T04:06:00+00:00",
+      "cve_ids": [],
+      "selection_reason": "揭示官网下载文件与页面哈希不一致的供应链投毒手法。",
+      "feed_url": "https://wechat2rss.xlab.app/feed/b93962f981247c0091dad08df5b7a6864ab888e9.xml",
+      "feed_title": "奇安信威胁情报中心",
+      "source_tier": "t2",
+      "source_kind": "cn_expert",
+      "source_label": "中文公众号",
+      "source_key": "https://wechat2rss.xlab.app/feed/b93962f981247c0091dad08df5b7a6864ab888e9.xml",
+      "story_id": "url:mp.weixin.qq.com/s?__biz=MzI2MDc2MDA4OA%3D%3D&mid=2247521528&idx=1&sn=6633daf792ad9501abfb9865bf28cec1",
+      "related_urls": [],
+      "related_count": 0,
+      "score": 8,
+      "score_dimensions": {
+        "relevance": 8.0,
+        "exploitability": 7.0,
+        "impact_scope": 7.0,
+        "technical_depth": 8.0,
+        "actionability": 8.0
+      },
+      "dimension_score": 7.6,
+      "final_score": 8.2,
+      "score_breakdown": {
+        "source_bonus": 0.0,
+        "kind_bonus": 0.3,
+        "freshness_bonus": 0.0,
+        "cn_visibility_bonus": 0.3,
+        "raw_adjustment": 0.6,
+        "applied_adjustment": 0.6
+      }
+    },
+    {
+      "title_zh": "深入剖析代理式攻击框架中的意图标识符泄露现象及其防御应用",
+      "title_orig": "Inside Agentic Offensive Frameworks: Intent IDs",
+      "summary": "当前，诸如 ARTEX 和 Cairn 等代理式攻击框架在运行过程中产生的意图标识符（iNNNN），正不断泄露并记录在受害者的系统日志当中，引起了安全研究人员的关注。相关技术分析深入拆解了这些计数器在底层代码中的具体工作机制，详细探讨了防御者如何利用它们来研判攻击者的活动节奏并消除不同攻击活动之间的冲突，同时也明确指出了该检测信号在何种情况下会失效的边界条件。",
+      "tags": [
+        "代理式攻击",
+        "日志检测",
+        "红蓝对抗"
+      ],
+      "url": "https://www.wiz.io/blog/agentic-offensive-frameworks-intent-ids-artex-cairn",
+      "source": "wiz.io",
+      "category": "OfficialAdvisories",
+      "published": "2026-11-25T14:27:03+00:00",
+      "cve_ids": [],
+      "selection_reason": "揭示新型代理式攻击框架的日志特征，为防御者提供实用的检测与分",
+      "feed_url": "https://www.wiz.io/feed/rss.xml",
+      "feed_title": "Wiz Blog",
+      "source_tier": "t1",
+      "source_kind": "expert",
+      "source_label": "研究团队",
+      "source_key": "wiz.io",
+      "story_id": "url:wiz.io/blog/agentic-offensive-frameworks-intent-ids-artex-cairn",
+      "related_urls": [],
+      "related_count": 0,
+      "score": 8,
+      "score_dimensions": {
+        "relevance": 8.0,
+        "exploitability": 6.0,
+        "impact_scope": 7.0,
+        "technical_depth": 8.0,
+        "actionability": 8.0
+      },
+      "dimension_score": 7.4,
+      "final_score": 8.14,
+      "score_breakdown": {
+        "source_bonus": 1.0,
+        "kind_bonus": 0.2,
+        "freshness_bonus": 0.1,
+        "cn_visibility_bonus": 0.0,
+        "raw_adjustment": 1.3,
+        "applied_adjustment": 0.74
+      }
+    }
+  ]
+}

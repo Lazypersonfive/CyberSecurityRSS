@@ -1,0 +1,2335 @@
+{
+  "date": "2026-11-26",
+  "boards": {
+    "security": {
+      "display_name": "安全",
+      "items": [
+        {
+          "title_zh": "GeoServer五个独立漏洞可串联构成未认证远程代码执行利用链",
+          "title_orig": "【风险提示-已复现】天融信关于GeoServer未认证远程代码执行漏洞链的风险提示",
+          "summary": "近日，天融信阿尔法实验室监测到GeoServer官方已修复CVE-2026-129244、CVE-2026-129243、CVE-2026-120705、CVE-2026-129245和CVE-2026-129242这五个安全漏洞，天融信官方已针对该情况发布了已复现的风险提示。",
+          "tags": [
+            "GeoServe",
+            "远程代码执行",
+            "漏洞链"
+          ],
+          "url": "https://mp.weixin.qq.com/s?__biz=Mzg3MDAzMDQxNw==&mid=2247497135&idx=1&sn=38665ad3d96449e6732a77f8b6f5ef14",
+          "source": "mp.weixin.qq.com",
+          "category": "Synthesis",
+          "published": "2026-11-25T05:06:00+00:00",
+          "cve_ids": [
+            "CVE-2026-120705",
+            "CVE-2026-129242",
+            "CVE-2026-129243",
+            "CVE-2026-129244",
+            "CVE-2026-129245"
+          ],
+          "selection_reason": "默认配置下可未认证串联RCE且已有复现，风险极高",
+          "feed_url": "https://wechat2rss.xlab.app/feed/a9cfdddef757b0ebac0428f629869b69028c43fa.xml",
+          "feed_title": "天融信阿尔法实验室",
+          "source_tier": "t2",
+          "source_kind": "cn_expert",
+          "source_label": "中文公众号",
+          "source_key": "https://wechat2rss.xlab.app/feed/a9cfdddef757b0ebac0428f629869b69028c43fa.xml",
+          "story_id": "cve:cve-2026-120705,cve-2026-129242,cve-2026-129243,cve-2026-129244,cve-2026-129245",
+          "related_urls": [
+            "https://mp.weixin.qq.com/s?__biz=Mzg2NjgzNjA5NQ==&mid=2247526564&idx=1&sn=8299bac7d2c75d1a0804de094f9efbf0",
+            "https://mp.weixin.qq.com/s?__biz=Mzk0MjE3ODkxNg==&mid=2247494326&idx=1&sn=0024f2b1ed3f2501f3eed5b511583632",
+            "https://mp.weixin.qq.com/s?__biz=MzIwMDk1MjMyMg==&mid=2247493592&idx=1&sn=460367a3b63201226c2e356541bc04f3",
+            "https://thehackernews.com/2026/11/hackers-exploit-two-geoserver-flaws-as.html"
+          ],
+          "related_count": 4,
+          "score": 8,
+          "score_dimensions": {
+            "relevance": 9.0,
+            "exploitability": 9.0,
+            "impact_scope": 9.0,
+            "technical_depth": 8.0,
+            "actionability": 9.0
+          },
+          "dimension_score": 8.75,
+          "final_score": 9.45,
+          "score_breakdown": {
+            "source_bonus": 0.0,
+            "kind_bonus": 0.3,
+            "freshness_bonus": 0.1,
+            "cn_visibility_bonus": 0.3,
+            "raw_adjustment": 0.7,
+            "applied_adjustment": 0.7
+          }
+        },
+        {
+          "title_zh": "Dagu 1.23.0 至 2.0.0 之前版本存在未授权远程命令执行漏洞（CVE-2026-126752）",
+          "title_orig": "Dagu 未授权远程命令执行（CVE-2026-126752）复现与代码审计",
+          "summary": "2026 年 11 月 NVD 收录的 CVE-2026-126752 显示，Dagu 在 1.23.0 至 2.0.0 之前的版本中默认将 auth.mode 置为 none，导致 v2 API 缺乏身份校验，攻击者只需向 POST /api/v2/dag-runs 提交包含 shell 命令的完整 DAG 定义即可立即执行，从而实现未授权远程命令执行。",
+          "tags": [
+            "未授权访问",
+            "命令执行",
+            "代码审计"
+          ],
+          "url": "https://xz.aliyun.com/news/93419",
+          "source": "xz.aliyun.com",
+          "category": "Synthesis",
+          "published": "2026-11-24T04:44:15+00:00",
+          "cve_ids": [
+            "CVE-2026-126752"
+          ],
+          "selection_reason": "高危未授权命令执行漏洞，默认配置即受影响且已有在野利用。",
+          "feed_url": "https://xz.aliyun.com/feed",
+          "feed_title": "先知社区",
+          "source_tier": "t2",
+          "source_kind": "cn_expert",
+          "source_label": "中文安全",
+          "source_key": "xz.aliyun.com",
+          "story_id": "cve:cve-2026-126752",
+          "related_urls": [],
+          "related_count": 0,
+          "score": 8,
+          "score_dimensions": {
+            "relevance": 9.0,
+            "exploitability": 9.0,
+            "impact_scope": 8.0,
+            "technical_depth": 9.0,
+            "actionability": 9.0
+          },
+          "dimension_score": 8.8,
+          "final_score": 9.4,
+          "score_breakdown": {
+            "source_bonus": 0.0,
+            "kind_bonus": 0.3,
+            "freshness_bonus": 0.0,
+            "cn_visibility_bonus": 0.3,
+            "raw_adjustment": 0.6,
+            "applied_adjustment": 0.6
+          }
+        },
+        {
+          "title_zh": "Palo Alto 确认 Fragnesia 漏洞遭在野利用，可致防火墙 Root 权限沦陷",
+          "title_orig": "Palo Alto 确认 Fragnesia 漏洞遭在野利用，攻击者可获取防火墙 Root 权限",
+          "summary": "Palo Alto 正式确认 Fragnesia 漏洞已遭在野利用，攻击者可针对暴露于互联网的管理接口利用 PHP2Shell 漏洞执行代码，随后结合 Linux 内核提权漏洞 Fragnesia 将权限提升至 Root，从而获取防火墙的控制权限。虽然原文尚未披露具体受影响的防火墙版本、其他触发条件以及官方的修复或缓解状态，但鉴于该漏洞组合已确认遭到在野利用，存在暴露于互联网管理接口的防火墙设备仍需高度关注被攻击者获取最高权限的风险。",
+          "tags": [
+            "在野利用",
+            "权限提升",
+            "防火墙安全"
+          ],
+          "url": "https://mp.weixin.qq.com/s?__biz=MjM5NTc2MDYxMw==&mid=2458624483&idx=2&sn=13a8727ea8f92e5c6a13ae495432be1b",
+          "source": "mp.weixin.qq.com",
+          "category": "Synthesis",
+          "published": "2026-11-25T10:06:00+00:00",
+          "cve_ids": [],
+          "selection_reason": "涉及防火墙在野利用链，需关注管理接口暴露风险",
+          "feed_url": "https://wechat2rss.xlab.app/feed/0e026637254d450ae84c59f87d4e4fb4616651ca.xml",
+          "feed_title": "看雪学院",
+          "source_tier": "t2",
+          "source_kind": "cn_expert",
+          "source_label": "中文公众号",
+          "source_key": "https://wechat2rss.xlab.app/feed/0e026637254d450ae84c59f87d4e4fb4616651ca.xml",
+          "story_id": "url:mp.weixin.qq.com/s?__biz=MjM5NTc2MDYxMw%3D%3D&mid=2458624483&idx=2&sn=13a8727ea8f92e5c6a13ae495432be1b",
+          "related_urls": [],
+          "related_count": 0,
+          "score": 8,
+          "score_dimensions": {
+            "relevance": 9.0,
+            "exploitability": 9.0,
+            "impact_scope": 9.0,
+            "technical_depth": 8.0,
+            "actionability": 8.0
+          },
+          "dimension_score": 8.65,
+          "final_score": 9.35,
+          "score_breakdown": {
+            "source_bonus": 0.0,
+            "kind_bonus": 0.3,
+            "freshness_bonus": 0.1,
+            "cn_visibility_bonus": 0.3,
+            "raw_adjustment": 0.7,
+            "applied_adjustment": 0.7
+          }
+        },
+        {
+          "title_zh": "Wiz研究揭示ARTEX等智能体攻击框架正推动云入侵激增并分享检测方案",
+          "title_orig": "Agentic Attacks: In The Wild",
+          "summary": "Wiz Research 针对当前云安全态势分享了多起真实环境中的入侵案例，指出以 ARTEX 为代表的智能体攻击框架正推动云入侵事件数量急剧攀升，给云上资产带来显著风险。该研究不仅借助攻击操作者泄露的日志还原了一次典型攻击的攻防双重视角，还同步了 Black October 威胁活动的最新进展，并详细阐述了用于识别和捕获此类高噪点、机器速度级攻击的有效检测方法。",
+          "tags": [
+            "智能体攻击",
+            "云安全",
+            "威胁检测"
+          ],
+          "url": "https://www.wiz.io/blog/agentic-attacks-artex-offensive-ai-frameworks",
+          "source": "wiz.io",
+          "category": "OfficialAdvisories",
+          "published": "2026-11-23T14:46:19+00:00",
+          "cve_ids": [],
+          "selection_reason": "揭示AI智能体攻击框架的实战威胁与云端检测思路。",
+          "feed_url": "https://www.wiz.io/feed/rss.xml",
+          "feed_title": "Wiz Blog",
+          "source_tier": "t1",
+          "source_kind": "expert",
+          "source_label": "研究团队",
+          "source_key": "wiz.io",
+          "story_id": "url:wiz.io/blog/agentic-attacks-artex-offensive-ai-frameworks",
+          "related_urls": [],
+          "related_count": 0,
+          "score": 8,
+          "score_dimensions": {
+            "relevance": 9.0,
+            "exploitability": 8.0,
+            "impact_scope": 8.0,
+            "technical_depth": 8.0,
+            "actionability": 8.0
+          },
+          "dimension_score": 8.25,
+          "final_score": 8.99,
+          "score_breakdown": {
+            "source_bonus": 1.0,
+            "kind_bonus": 0.2,
+            "freshness_bonus": 0.0,
+            "cn_visibility_bonus": 0.0,
+            "raw_adjustment": 1.2,
+            "applied_adjustment": 0.74
+          }
+        },
+        {
+          "title_zh": "Apache mod_http2 同步不当漏洞 CVE-2026-119618 根因分析与检测研究",
+          "title_orig": "Understanding the Root Cause of CVE‑2026‑119618",
+          "summary": "Apache 近期针对 mod_http2 组件中编号为 CVE-2026-119618 的安全漏洞发布了官方安全公告，指出该漏洞属于同步不当问题，会导致堆损坏并可能进一步引发远程代码执行风险。虽然原文目前尚未披露该漏洞的具体触发条件、受影响的版本范围以及修复缓解状态，但安全研究人员在漏洞公开披露后已立即着手深入分析其根本原因，并积极构建用于识别受影响目标的扫描器与检测规则。",
+          "tags": [
+            "漏洞分析",
+            "Apache",
+            "远程代码执行"
+          ],
+          "url": "https://www.praetorian.com/blog/cve-2026-119618-2/",
+          "source": "praetorian.com",
+          "category": "WebSecurity",
+          "published": "2026-11-24T21:16:56+00:00",
+          "cve_ids": [
+            "CVE-2026-119618"
+          ],
+          "selection_reason": "剖析 mod_http2 堆损坏漏洞根因并构建检测规则。",
+          "feed_url": "https://www.praetorian.com/blog/feed",
+          "feed_title": "Blog | Praetorian",
+          "source_tier": "t2",
+          "source_kind": "expert",
+          "source_label": "安全研究",
+          "source_key": "praetorian.com",
+          "story_id": "cve:cve-2026-119618",
+          "related_urls": [],
+          "related_count": 0,
+          "score": 8,
+          "score_dimensions": {
+            "relevance": 9.0,
+            "exploitability": 8.0,
+            "impact_scope": 9.0,
+            "technical_depth": 9.0,
+            "actionability": 8.0
+          },
+          "dimension_score": 8.7,
+          "final_score": 8.9,
+          "score_breakdown": {
+            "source_bonus": 0.0,
+            "kind_bonus": 0.2,
+            "freshness_bonus": 0.0,
+            "cn_visibility_bonus": 0.0,
+            "raw_adjustment": 0.2,
+            "applied_adjustment": 0.2
+          }
+        },
+        {
+          "title_zh": "Oracle AI Database 26ai 曝远程代码执行漏洞（CVE-2026-71062），导入恶意 ONNX 模型可触发越界写",
+          "title_orig": "Oracle 26ai RCE: two imports, some crashes, and a missing “=” (CVE-2026-71062)",
+          "summary": "安全研究人员近期披露，Oracle AI Database 26ai 存在一处远程代码执行漏洞，其追踪编号为 CVE-2026-71062，该漏洞位于 ONNX Runtime Extensions 组件中，主要是由代码中缺失一个等号而引发的越界写问题所致。根据目前公开的摘要信息，攻击者只需向目标数据库导入两次经过特制的 ONNX 模型，即可触发系统崩溃并进一步实现命令执行，值得相关数据库管理员高度关注，但原文尚未披露具体的受影响版本号以及官方修复状态。",
+          "tags": [
+            "Oracle",
+            "越界写",
+            "远程代码执行"
+          ],
+          "url": "https://fuzzinglabs.com/oracle-26ai-rce-cve-2026-71062/",
+          "source": "fuzzinglabs.com",
+          "category": "Pwn",
+          "published": "2026-11-24T13:20:33+00:00",
+          "cve_ids": [
+            "CVE-2026-71062"
+          ],
+          "selection_reason": "揭示数据库导入ONNX模型触发底层越界写导致RCE的利用链",
+          "feed_url": "https://webassembly-security.com/feed/",
+          "feed_title": "Fuzzing Labs",
+          "source_tier": "t2",
+          "source_kind": "expert",
+          "source_label": "安全研究",
+          "source_key": "fuzzinglabs.com",
+          "story_id": "cve:cve-2026-71062",
+          "related_urls": [],
+          "related_count": 0,
+          "score": 9,
+          "score_dimensions": {
+            "relevance": 9.0,
+            "exploitability": 8.0,
+            "impact_scope": 9.0,
+            "technical_depth": 9.0,
+            "actionability": 8.0
+          },
+          "dimension_score": 8.7,
+          "final_score": 8.9,
+          "score_breakdown": {
+            "source_bonus": 0.0,
+            "kind_bonus": 0.2,
+            "freshness_bonus": 0.0,
+            "cn_visibility_bonus": 0.0,
+            "raw_adjustment": 0.2,
+            "applied_adjustment": 0.2
+          }
+        },
+        {
+          "title_zh": "微软官方AI智能体开发包agent-framework在PyPI遭投毒，窃取六类云凭据并主动申请令牌",
+          "title_orig": "微软官方Agent框架被投毒31分钟，偷密钥已经过时，攻击者开始「造」密钥",
+          "summary": "微软官方AI智能体开发包agent-framework在PyPI平台上遭到恶意投毒，两个恶意版本在持续的31分钟时间里，不仅以Python启动钩子的形式窃取六类云凭据，还表明偷密钥已经过时，攻击者开始主动「造」密钥，直接申请全新的Azure托管身份令牌与CI联合令牌。针对此次投毒攻击事件，本文全面复盘了完整的攻击链全链条，并结合《Agent身份治理与数字信任体系建设研究》的相关内容，给出了具体的治理映射与行动清单。",
+          "tags": [
+            "供应链投毒",
+            "PyPI",
+            "Agent安全"
+          ],
+          "url": "https://mp.weixin.qq.com/s?__biz=MjM5Njc3NjM4MA==&mid=2651143387&idx=1&sn=bca8222f27fbbe159f9d28089fe80429",
+          "source": "mp.weixin.qq.com",
+          "category": "Synthesis",
+          "published": "2026-11-25T03:24:00+00:00",
+          "cve_ids": [],
+          "selection_reason": "披露AI智能体框架PyPI投毒及主动申请云令牌的新型攻击手法",
+          "feed_url": "https://wechat2rss.xlab.app/feed/10f1ba549b70cdb4216f7ade606d30a813305aa1.xml",
+          "feed_title": "安全牛",
+          "source_tier": "t2",
+          "source_kind": "cn_expert",
+          "source_label": "中文公众号",
+          "source_key": "https://wechat2rss.xlab.app/feed/10f1ba549b70cdb4216f7ade606d30a813305aa1.xml",
+          "story_id": "url:mp.weixin.qq.com/s?__biz=MjM5Njc3NjM4MA%3D%3D&mid=2651143387&idx=1&sn=bca8222f27fbbe159f9d28089fe80429",
+          "related_urls": [],
+          "related_count": 0,
+          "score": 8,
+          "score_dimensions": {
+            "relevance": 9.0,
+            "exploitability": 8.0,
+            "impact_scope": 8.0,
+            "technical_depth": 8.0,
+            "actionability": 8.0
+          },
+          "dimension_score": 8.25,
+          "final_score": 8.85,
+          "score_breakdown": {
+            "source_bonus": 0.0,
+            "kind_bonus": 0.3,
+            "freshness_bonus": 0.0,
+            "cn_visibility_bonus": 0.3,
+            "raw_adjustment": 0.6,
+            "applied_adjustment": 0.6
+          }
+        },
+        {
+          "title_zh": "Microsoft Entra Agent ID 凭据注入与钓鱼攻击链分析及检测",
+          "title_orig": "Microsoft Entra Agent ID 凭据注入与钓鱼攻击链分析及检测",
+          "summary": "微软 Entra Agent ID 是为 AI 代理设计的独立身份体系，建立在与服务主体相同的对象模型之上，并引入了代理蓝图和蓝图主体等新目录对象，而 M365 公告称 11 月后普通用户默认可创建代理蓝图，将特定攻击场景所需的管理员权限扩大至全员。本文从基础概念入手，通过完整攻击链剖析了代理蓝图如何建立、凭据落地后如何实现不依赖实时认证的访问、权限如何流转，以及防御方在哪些环节仍可进行检测。",
+          "tags": [
+            "云安全",
+            "身份认证",
+            "攻击链分析"
+          ],
+          "url": "https://xz.aliyun.com/news/93443",
+          "source": "xz.aliyun.com",
+          "category": "CN_News",
+          "published": "2026-11-23T12:36:34+00:00",
+          "cve_ids": [],
+          "selection_reason": "解析AI代理身份体系的攻击链与检测方法，助力云身份安全防护。",
+          "feed_url": "https://xz.aliyun.com/feed",
+          "feed_title": "先知社区",
+          "source_tier": "t2",
+          "source_kind": "cn_expert",
+          "source_label": "中文安全",
+          "source_key": "xz.aliyun.com",
+          "story_id": "url:xz.aliyun.com/news/93443",
+          "related_urls": [],
+          "related_count": 0,
+          "score": 8,
+          "score_dimensions": {
+            "relevance": 9.0,
+            "exploitability": 8.0,
+            "impact_scope": 8.0,
+            "technical_depth": 8.0,
+            "actionability": 8.0
+          },
+          "dimension_score": 8.25,
+          "final_score": 8.85,
+          "score_breakdown": {
+            "source_bonus": 0.0,
+            "kind_bonus": 0.3,
+            "freshness_bonus": 0.0,
+            "cn_visibility_bonus": 0.3,
+            "raw_adjustment": 0.6,
+            "applied_adjustment": 0.6
+          }
+        },
+        {
+          "title_zh": "VMware vCenter 目录服务曝严重身份验证绕过漏洞 CVE-2026-123903",
+          "title_orig": "CVE-2026-123903: Critical VMware Directory Service Authentication Bypass affects vCenter",
+          "summary": "2026年11月24日，Broadcom 正式发布了 VMware 安全公告 VMSA-2026-0011，旨在解决包括 CVE-2026-123903 在内的多个新发现漏洞，其中 CVE-2026-123903 是存在于 vCenter 的 VMware Directory Service（vmdir）目录服务组件中的严重身份验证绕过漏洞，Broadcom 官方为其评定了 9.8 分的 CVSSv3.1 严重级别评分。",
+          "tags": [
+            "VMware",
+            "身份验证绕过",
+            "vCenter"
+          ],
+          "url": "https://www.rapid7.com/blog/post/etr-cve-2026-123903-critical-vmware-directory-service-authentication-bypass-affects-vcenter",
+          "source": "rapid7.com",
+          "category": "OfficialAdvisories",
+          "published": "2026-11-25T12:19:20+00:00",
+          "cve_ids": [
+            "CVE-2026-123903"
+          ],
+          "selection_reason": "高危基础设施组件存在远程身份验证绕过漏洞，CVSS 评分高达",
+          "feed_url": "https://blog.rapid7.com/rss/",
+          "feed_title": "Rapid7 Blog",
+          "source_tier": "t2",
+          "source_kind": "expert",
+          "source_label": "安全厂商",
+          "source_key": "rapid7.com",
+          "story_id": "cve:cve-2026-123903",
+          "related_urls": [
+            "https://mp.weixin.qq.com/s?__biz=MzIwMDk1MjMyMg==&mid=2247493598&idx=1&sn=899540bf708cb2de1abeae080790a194",
+            "https://defend.network/briefings/broadcom-patched-vmware-flaws-incl-2026-11-25.html",
+            "https://mp.weixin.qq.com/s?__biz=Mzk0MjE3ODkxNg==&mid=2247494326&idx=2&sn=75c5ad1f4323892c18ceff3a1a5950cd",
+            "https://www.rapid7.com/blog/post/ra-rapid7-analysis-vmware-vcenter-srp-authentication-bypass-to-root-cve-2026-123890"
+          ],
+          "related_count": 4,
+          "score": 9,
+          "score_dimensions": {
+            "relevance": 9.0,
+            "exploitability": 9.0,
+            "impact_scope": 9.0,
+            "technical_depth": 7.0,
+            "actionability": 9.0
+          },
+          "dimension_score": 8.5,
+          "final_score": 8.8,
+          "score_breakdown": {
+            "source_bonus": 0.0,
+            "kind_bonus": 0.2,
+            "freshness_bonus": 0.1,
+            "cn_visibility_bonus": 0.0,
+            "raw_adjustment": 0.3,
+            "applied_adjustment": 0.3
+          }
+        },
+        {
+          "title_zh": "LiteLLM 1.107.0 遭遇供应链攻击：官方发布流水线构建并签名恶意镜像",
+          "title_orig": "LiteLLM 1.107.0 Supply Chain Attack: How to Secure AI Gateways Beyond Code Signatures",
+          "summary": "2026年10月21日，LiteLLM官方发布流水线从攻击者控制的仿冒分支构建、签名并发布了1.107.0版本，导致这起供应链攻击事件中受感染的镜像依然带有有效签名，尽管GitHub上的v1.107.0源码标签本身是干净的。目前维护者已发布根因分析报告并转向无密钥签名机制，以便安全团队能够进行核查，同时原文也探讨了如何超越代码签名来保障AI网关的安全，但未披露该事件的具体触发条件、恶意载荷细节及实际受影响范围。",
+          "tags": [
+            "供应链攻击",
+            "代码签名",
+            "AI网关"
+          ],
+          "url": "https://blog.qualys.com/category/product-tech",
+          "source": "blog.qualys.com",
+          "category": "OfficialAdvisories",
+          "published": "2026-11-23T15:27:20+00:00",
+          "cve_ids": [],
+          "selection_reason": "揭示发布流水线被仿冒分支投毒及有效签名失效的供应链风险。",
+          "feed_url": "https://blog.qualys.com/feed",
+          "feed_title": "Qualys Security Blog",
+          "source_tier": "t2",
+          "source_kind": "expert",
+          "source_label": "安全厂商",
+          "source_key": "blog.qualys.com",
+          "story_id": "url:blog.qualys.com/category/product-tech",
+          "related_urls": [],
+          "related_count": 0,
+          "score": 9,
+          "score_dimensions": {
+            "relevance": 9.0,
+            "exploitability": 8.0,
+            "impact_scope": 9.0,
+            "technical_depth": 8.0,
+            "actionability": 9.0
+          },
+          "dimension_score": 8.55,
+          "final_score": 8.75,
+          "score_breakdown": {
+            "source_bonus": 0.0,
+            "kind_bonus": 0.2,
+            "freshness_bonus": 0.0,
+            "cn_visibility_bonus": 0.0,
+            "raw_adjustment": 0.2,
+            "applied_adjustment": 0.2
+          }
+        },
+        {
+          "title_zh": "Windows 版 VirtualBox 进程加固机制与内核驱动保护绕过研究回顾",
+          "title_orig": "VirtualBox Process Hardening on Windows 2026 Edition: What’s a Single Bit Between Friends?",
+          "summary": "该研究回顾了 Windows 平台 Oracle VirtualBox 虚拟机进程保护机制的设计缺陷，其通过限制内核驱动打开权限来防止宿主机用户提权，但原文未披露具体的最新受影响版本。研究者在 2017 年曾发现三种绕过该保护机制的方法及 COM 运行时中的额外问题，但受限于原文截断，此次更新的具体触发条件、实际影响及修复状态原文未披露。",
+          "tags": [
+            "虚拟化安全",
+            "权限提升",
+            "内核驱动"
+          ],
+          "url": "https://projectzero.google/2026/11/virtualbox-process-hardening.html",
+          "source": "projectzero.google",
+          "category": "OfficialAdvisories",
+          "published": "2026-11-23T08:00:00+00:00",
+          "cve_ids": [],
+          "selection_reason": "探讨 VirtualBox 进程加固与内核驱动权限绕过思路。",
+          "feed_url": "https://googleprojectzero.blogspot.com/feeds/posts/default",
+          "feed_title": "Project Zero",
+          "source_tier": "t1",
+          "source_kind": "official",
+          "source_label": "研究团队",
+          "source_key": "projectzero.google",
+          "story_id": "url:projectzero.google/2026/11/virtualbox-process-hardening.html",
+          "related_urls": [],
+          "related_count": 0,
+          "score": 8,
+          "score_dimensions": {
+            "relevance": 9.0,
+            "exploitability": 7.0,
+            "impact_scope": 7.0,
+            "technical_depth": 9.0,
+            "actionability": 7.0
+          },
+          "dimension_score": 8.0,
+          "final_score": 8.74,
+          "score_breakdown": {
+            "source_bonus": 1.0,
+            "kind_bonus": 0.5,
+            "freshness_bonus": 0.0,
+            "cn_visibility_bonus": 0.0,
+            "raw_adjustment": 1.5,
+            "applied_adjustment": 0.74
+          }
+        },
+        {
+          "title_zh": "CISA将10个已被主动利用的漏洞纳入已知被利用漏洞目录，涉及Danfoss等产品",
+          "title_orig": "CISA Adds 10 Known Exploited Vulnerabilities to Catalog",
+          "summary": "CISA基于存在主动利用的证据，将10个新漏洞正式纳入其已知被利用漏洞（KEV）目录，此次新增内容涵盖Danfoss AK-SM 800A系列的路径遍历漏洞CVE-2023-25914、输入验证不当漏洞CVE-2023-25915、认证不当漏洞CVE-2025-41450，以及Hewlett的CVE-2026-103406。",
+          "tags": [
+            "CISA",
+            "在野利用",
+            "工控漏洞"
+          ],
+          "url": "https://www.cisa.gov/news-events/alerts/2026/11/25/cisa-adds-10-known-exploited-vulnerabilities-catalog",
+          "source": "cisa.gov",
+          "category": "OfficialAdvisories",
+          "published": "2026-11-25T12:00:00+00:00",
+          "cve_ids": [
+            "CVE-2023-25914",
+            "CVE-2023-25915",
+            "CVE-2025-41450",
+            "CVE-2026-103406"
+          ],
+          "selection_reason": "官方确认存在主动利用的漏洞清单，提示相关设备需优先排查。",
+          "feed_url": "https://www.cisa.gov/cybersecurity-advisories/all.xml",
+          "feed_title": "CISA Advisories",
+          "source_tier": "t1",
+          "source_kind": "official",
+          "source_label": "官方通告",
+          "source_key": "cisa.gov",
+          "story_id": "cve:cve-2023-25914,cve-2023-25915,cve-2025-41450,cve-2026-103406",
+          "related_urls": [
+            "https://www.cisa.gov/news-events/alerts/2026/11/24/cisa-adds-three-known-exploited-vulnerabilities-catalog",
+            "https://defend.network/briefings/n-able-mail-assure-azure-apim-kev-exploit-2026-11-24.html",
+            "https://www.cisa.gov/news-events/alerts/2026/11/23/cisa-adds-two-known-exploited-vulnerabilities-catalog"
+          ],
+          "related_count": 3,
+          "score": 8,
+          "score_dimensions": {
+            "relevance": 9.0,
+            "exploitability": 9.0,
+            "impact_scope": 8.0,
+            "technical_depth": 5.0,
+            "actionability": 9.0
+          },
+          "dimension_score": 7.8,
+          "final_score": 8.54,
+          "score_breakdown": {
+            "source_bonus": 1.0,
+            "kind_bonus": 0.5,
+            "freshness_bonus": 0.1,
+            "cn_visibility_bonus": 0.0,
+            "raw_adjustment": 1.6,
+            "applied_adjustment": 0.74
+          }
+        },
+        {
+          "title_zh": "已停更的 Idunno AntiCsrf 库曝未修补漏洞 CVE-2026-131914 遭在野利用",
+          "title_orig": "Hackers Exploit Unpatched Flaw in Defunct Idunno AntiCsrf Library",
+          "summary": "据安全媒体报道，已停止维护的 Idunno AntiCsrf 库被曝存在未修补的安全漏洞 CVE-2026-131914，攻击者只需通过发送包含特制数据的单个 Web 请求，即可触发该漏洞并实现远程代码执行。目前该漏洞已遭黑客在野利用，这意味着仍在使用该废弃组件的相关应用程序正面临严重且直接的远程代码执行安全风险，而原文目前并未披露具体的漏洞原理、受影响版本范围以及修复缓解状态。",
+          "tags": [
+            "远程代码执行",
+            "未修补漏洞",
+            "在野利用"
+          ],
+          "url": "https://www.securityweek.com/hackers-exploit-unpatched-flaw-in-defunct-idunno-anticsrf-library/",
+          "source": "securityweek.com",
+          "category": "Synthesis",
+          "published": "2026-11-25T09:05:13+00:00",
+          "cve_ids": [
+            "CVE-2026-131914"
+          ],
+          "selection_reason": "已停更组件曝在野RCE漏洞，单请求即可触发。",
+          "feed_url": "https://www.securityweek.com/feed/",
+          "feed_title": "SecurityWeek",
+          "source_tier": "t2",
+          "source_kind": "media",
+          "source_label": "安全媒体",
+          "source_key": "securityweek.com",
+          "story_id": "cve:cve-2026-131914",
+          "related_urls": [
+            "https://www.cyberkendra.com/2026/11/cve-2026-131914-idunno-anticsrf-rce-exploited.html"
+          ],
+          "related_count": 1,
+          "score": 8,
+          "score_dimensions": {
+            "relevance": 9.0,
+            "exploitability": 9.0,
+            "impact_scope": 8.0,
+            "technical_depth": 7.0,
+            "actionability": 9.0
+          },
+          "dimension_score": 8.3,
+          "final_score": 8.4,
+          "score_breakdown": {
+            "source_bonus": 0.0,
+            "kind_bonus": 0.0,
+            "freshness_bonus": 0.1,
+            "cn_visibility_bonus": 0.0,
+            "raw_adjustment": 0.1,
+            "applied_adjustment": 0.1
+          }
+        },
+        {
+          "title_zh": "DLSS 5 Swapper官网安装包遭供应链攻击被替换为恶意版本",
+          "title_orig": "【原创】面向游戏玩家的供应链攻击：DLSS 5 Swapper 官网安装包被替换",
+          "summary": "针对面向游戏玩家的工具 DLSS 5 Swapper 近期发生了一起官网安装包被替换的供应链攻击事件，其官网页面虽然仍保留着正常安装包的 SHA-256 校验值，但实际向用户下发的同名安装文件却具有完全不同的哈希值。技术分析显示，该被篡改安装包中的 Electron 主程序入口已被替换为高度混淆的恶意 JavaScript 代码，这可能导致下载安装该工具的游戏玩家面临安全风险，不过原文并未披露受影响的具体版本、恶意代码的具体行为以及目前的修复状态。",
+          "tags": [
+            "供应链攻击",
+            "恶意软件",
+            "Electron"
+          ],
+          "url": "https://mp.weixin.qq.com/s?__biz=MzI2MDc2MDA4OA==&mid=2247521528&idx=1&sn=6633daf792ad9501abfb9865bf28cec1",
+          "source": "mp.weixin.qq.com",
+          "category": "Synthesis",
+          "published": "2026-11-25T04:06:00+00:00",
+          "cve_ids": [],
+          "selection_reason": "揭示官网下载文件与页面哈希不一致的供应链投毒手法。",
+          "feed_url": "https://wechat2rss.xlab.app/feed/b93962f981247c0091dad08df5b7a6864ab888e9.xml",
+          "feed_title": "奇安信威胁情报中心",
+          "source_tier": "t2",
+          "source_kind": "cn_expert",
+          "source_label": "中文公众号",
+          "source_key": "https://wechat2rss.xlab.app/feed/b93962f981247c0091dad08df5b7a6864ab888e9.xml",
+          "story_id": "url:mp.weixin.qq.com/s?__biz=MzI2MDc2MDA4OA%3D%3D&mid=2247521528&idx=1&sn=6633daf792ad9501abfb9865bf28cec1",
+          "related_urls": [],
+          "related_count": 0,
+          "score": 8,
+          "score_dimensions": {
+            "relevance": 8.0,
+            "exploitability": 7.0,
+            "impact_scope": 7.0,
+            "technical_depth": 8.0,
+            "actionability": 8.0
+          },
+          "dimension_score": 7.6,
+          "final_score": 8.2,
+          "score_breakdown": {
+            "source_bonus": 0.0,
+            "kind_bonus": 0.3,
+            "freshness_bonus": 0.0,
+            "cn_visibility_bonus": 0.3,
+            "raw_adjustment": 0.6,
+            "applied_adjustment": 0.6
+          }
+        },
+        {
+          "title_zh": "深入剖析代理式攻击框架中的意图标识符泄露现象及其防御应用",
+          "title_orig": "Inside Agentic Offensive Frameworks: Intent IDs",
+          "summary": "当前，诸如 ARTEX 和 Cairn 等代理式攻击框架在运行过程中产生的意图标识符（iNNNN），正不断泄露并记录在受害者的系统日志当中，引起了安全研究人员的关注。相关技术分析深入拆解了这些计数器在底层代码中的具体工作机制，详细探讨了防御者如何利用它们来研判攻击者的活动节奏并消除不同攻击活动之间的冲突，同时也明确指出了该检测信号在何种情况下会失效的边界条件。",
+          "tags": [
+            "代理式攻击",
+            "日志检测",
+            "红蓝对抗"
+          ],
+          "url": "https://www.wiz.io/blog/agentic-offensive-frameworks-intent-ids-artex-cairn",
+          "source": "wiz.io",
+          "category": "OfficialAdvisories",
+          "published": "2026-11-25T14:27:03+00:00",
+          "cve_ids": [],
+          "selection_reason": "揭示新型代理式攻击框架的日志特征，为防御者提供实用的检测与分",
+          "feed_url": "https://www.wiz.io/feed/rss.xml",
+          "feed_title": "Wiz Blog",
+          "source_tier": "t1",
+          "source_kind": "expert",
+          "source_label": "研究团队",
+          "source_key": "wiz.io",
+          "story_id": "url:wiz.io/blog/agentic-offensive-frameworks-intent-ids-artex-cairn",
+          "related_urls": [],
+          "related_count": 0,
+          "score": 8,
+          "score_dimensions": {
+            "relevance": 8.0,
+            "exploitability": 6.0,
+            "impact_scope": 7.0,
+            "technical_depth": 8.0,
+            "actionability": 8.0
+          },
+          "dimension_score": 7.4,
+          "final_score": 8.14,
+          "score_breakdown": {
+            "source_bonus": 1.0,
+            "kind_bonus": 0.2,
+            "freshness_bonus": 0.1,
+            "cn_visibility_bonus": 0.0,
+            "raw_adjustment": 1.3,
+            "applied_adjustment": 0.74
+          }
+        }
+      ],
+      "raw_count": 120,
+      "selected_count": 15,
+      "selection_stats": {
+        "total": 15,
+        "chinese": 6,
+        "direct": 15,
+        "wechat": 4,
+        "tier_t2": 11,
+        "kind_cn_expert": 6,
+        "tier_t1": 4,
+        "kind_expert": 6,
+        "kind_official": 2,
+        "kind_media": 1
+      },
+      "clustering_stats": {
+        "deterministic_merged": 1,
+        "llm_merged": 1,
+        "merged_total": 2
+      },
+      "generated_at": "2026-11-26T04:31:50.659948Z",
+      "delivered_filter_stats": {
+        "url": 0,
+        "story": 1,
+        "total": 1
+      }
+    },
+    "ai_security": {
+      "display_name": "AI 安全",
+      "items": [
+        {
+          "title_zh": "微软官方AI智能体开发包agent-framework在PyPI遭投毒，恶意版本窃取云凭据并申请新令牌",
+          "title_orig": "微软官方Agent框架被投毒31分钟，偷密钥已经过时，攻击者开始「造」密钥",
+          "summary": "微软官方AI智能体开发包agent-framework在PyPI上被投毒31分钟，攻击者不再局限于偷密钥，而是通过两个恶意版本以Python启动钩子形式窃取六类云凭据，并主动申请全新Azure托管身份令牌与CI联合令牌。本文针对这一供应链安全事件，详细复盘了从投毒到主动制造密钥的完整攻击链条，同时结合《Agent身份治理与数字信任体系建设研究》的内容，为相关团队提供了具体的治理映射与可落地的行动清单。",
+          "tags": [
+            "供应链投毒",
+            "身份治理",
+            "云凭据窃取"
+          ],
+          "url": "https://mp.weixin.qq.com/s?__biz=MjM5Njc3NjM4MA==&mid=2651143387&idx=1&sn=bca8222f27fbbe159f9d28089fe80429",
+          "source": "mp.weixin.qq.com",
+          "category": "Synthesis",
+          "published": "2026-11-25T03:24:00+00:00",
+          "cve_ids": [],
+          "selection_reason": "揭示PyPI投毒新手法，攻击者主动申请云托管身份令牌。",
+          "feed_url": "https://wechat2rss.xlab.app/feed/10f1ba549b70cdb4216f7ade606d30a813305aa1.xml",
+          "feed_title": "安全牛",
+          "source_tier": "t2",
+          "source_kind": "cn_expert",
+          "source_label": "中文公众号",
+          "source_key": "https://wechat2rss.xlab.app/feed/10f1ba549b70cdb4216f7ade606d30a813305aa1.xml",
+          "story_id": "url:mp.weixin.qq.com/s?__biz=MjM5Njc3NjM4MA%3D%3D&mid=2651143387&idx=1&sn=bca8222f27fbbe159f9d28089fe80429",
+          "related_urls": [],
+          "related_count": 0,
+          "score": 10,
+          "score_dimensions": {
+            "agent_model_relevance": 10.0,
+            "actionability": 9.0,
+            "security_relevance": 10.0,
+            "practical_risk": 10.0,
+            "technical_depth": 9.0
+          },
+          "dimension_score": 9.65,
+          "final_score": 10.0,
+          "score_breakdown": {
+            "source_bonus": 0.0,
+            "kind_bonus": 0.3,
+            "freshness_bonus": 0.0,
+            "cn_visibility_bonus": 0.3,
+            "raw_adjustment": 0.6,
+            "applied_adjustment": 0.6
+          }
+        },
+        {
+          "title_zh": "Wiz Research 披露 ARTEX 等智能体攻击框架的云入侵实战案例与检测方法",
+          "title_orig": "Agentic Attacks: In The Wild",
+          "summary": "Wiz Research 指出，像 ARTEX 这样的智能体攻击框架正在推动云环境入侵事件激增，为此该团队分享了来自野外的真实攻击案例，其中包括通过攻击者泄露日志所还原的某次攻击的攻防双视角细节。同时，该研究还更新了“黑色十月”事件的相关进展，并详细介绍了能够有效捕获此类具有高噪声特征、以机器速度执行的自动化攻击的具体检测机制与应对方案，为云安全防御提供参考。",
+          "tags": [
+            "云安全",
+            "AI攻击框架",
+            "威胁检测"
+          ],
+          "url": "https://www.wiz.io/blog/agentic-attacks-artex-offensive-ai-frameworks",
+          "source": "wiz.io",
+          "category": "AISecurityLabs",
+          "published": "2026-11-23T14:46:19+00:00",
+          "cve_ids": [],
+          "selection_reason": "揭示智能体攻击框架的实战手法与云环境检测思路",
+          "feed_url": "https://www.wiz.io/feed/rss.xml",
+          "feed_title": "Wiz Blog",
+          "source_tier": "t1",
+          "source_kind": "expert",
+          "source_label": "研究团队",
+          "source_key": "wiz.io",
+          "story_id": "url:wiz.io/blog/agentic-attacks-artex-offensive-ai-frameworks",
+          "related_urls": [],
+          "related_count": 0,
+          "score": 9,
+          "score_dimensions": {
+            "agent_model_relevance": 10.0,
+            "actionability": 9.0,
+            "security_relevance": 9.0,
+            "practical_risk": 9.0,
+            "technical_depth": 9.0
+          },
+          "dimension_score": 9.15,
+          "final_score": 9.89,
+          "score_breakdown": {
+            "source_bonus": 1.0,
+            "kind_bonus": 0.2,
+            "freshness_bonus": 0.0,
+            "cn_visibility_bonus": 0.0,
+            "raw_adjustment": 1.2,
+            "applied_adjustment": 0.74
+          }
+        },
+        {
+          "title_zh": "LiteLLM 1.107.0遭遇供应链攻击：官方流水线构建并签名了受感染版本",
+          "title_orig": "LiteLLM 1.107.0 Supply Chain Attack: How to Secure AI Gateways Beyond Code Signatures",
+          "summary": "2026年10月21日，LiteLLM在1.107.0版本遭遇供应链攻击，其官方发布流水线从一个由攻击者控制的仿冒分支构建、签名并发布了该版本，尽管GitHub上的v1.107.0源码标签本身是干净的，但受感染的镜像依然携带了有效签名。原文未披露具体的恶意载荷及实际影响，目前维护者已发布事件根因分析并迁移至无密钥签名，安全团队可据此对环境开展排查，并关注如何在代码签名之外保护AI网关安全。",
+          "tags": [
+            "供应链攻击",
+            "LiteLLM",
+            "代码签名"
+          ],
+          "url": "https://blog.qualys.com/category/product-tech",
+          "source": "blog.qualys.com",
+          "category": "OfficialAdvisories",
+          "published": "2026-11-23T15:27:20+00:00",
+          "cve_ids": [],
+          "selection_reason": "揭示CI/CD发布流水线被仿冒分支投毒及有效签名风险。",
+          "feed_url": "https://blog.qualys.com/feed",
+          "feed_title": "Qualys Security Blog",
+          "source_tier": "t2",
+          "source_kind": "expert",
+          "source_label": "安全厂商",
+          "source_key": "blog.qualys.com",
+          "story_id": "url:blog.qualys.com/category/product-tech",
+          "related_urls": [],
+          "related_count": 0,
+          "score": 10,
+          "score_dimensions": {
+            "agent_model_relevance": 9.0,
+            "actionability": 10.0,
+            "security_relevance": 10.0,
+            "practical_risk": 10.0,
+            "technical_depth": 9.0
+          },
+          "dimension_score": 9.6,
+          "final_score": 9.8,
+          "score_breakdown": {
+            "source_bonus": 0.0,
+            "kind_bonus": 0.2,
+            "freshness_bonus": 0.0,
+            "cn_visibility_bonus": 0.0,
+            "raw_adjustment": 0.2,
+            "applied_adjustment": 0.2
+          }
+        },
+        {
+          "title_zh": "微软 Entra Agent ID 凭据注入与钓鱼攻击链分析及防御检测",
+          "title_orig": "Microsoft Entra Agent ID 凭据注入与钓鱼攻击链分析及检测",
+          "summary": "微软 Entra Agent ID 是基于服务主体对象模型为 AI 代理设计的独立身份体系，M365 公告称 11 月后普通用户默认可创建代理蓝图，将原本需管理员权限的攻击面扩大至全员。文章通过完整攻击链演示了攻击者如何在租户内建立蓝图并配置凭据以脱离实时认证限制、权限如何流转，以及防御方在各环节的检测方法，对云身份安全与红蓝对抗具有重要参考价值。",
+          "tags": [
+            "云身份安全",
+            "红蓝对抗",
+            "AI安全"
+          ],
+          "url": "https://xz.aliyun.com/news/93443",
+          "source": "xz.aliyun.com",
+          "category": "Chinese",
+          "published": "2026-11-23T12:36:34+00:00",
+          "cve_ids": [],
+          "selection_reason": "解析微软AI代理身份体系的权限扩大风险及完整攻击检测链。",
+          "feed_url": "https://xz.aliyun.com/feed",
+          "feed_title": "先知社区",
+          "source_tier": "t2",
+          "source_kind": "cn_expert",
+          "source_label": "中文安全",
+          "source_key": "xz.aliyun.com",
+          "story_id": "url:xz.aliyun.com/news/93443",
+          "related_urls": [],
+          "related_count": 0,
+          "score": 9,
+          "score_dimensions": {
+            "agent_model_relevance": 10.0,
+            "actionability": 9.0,
+            "security_relevance": 9.0,
+            "practical_risk": 9.0,
+            "technical_depth": 9.0
+          },
+          "dimension_score": 9.15,
+          "final_score": 9.75,
+          "score_breakdown": {
+            "source_bonus": 0.0,
+            "kind_bonus": 0.3,
+            "freshness_bonus": 0.0,
+            "cn_visibility_bonus": 0.3,
+            "raw_adjustment": 0.6,
+            "applied_adjustment": 0.6
+          }
+        },
+        {
+          "title_zh": "蓝队分析WAF对AI Agent任务链攻击的检测错位并提出会话级评分方案",
+          "title_orig": "蓝队防御 AI Agent 任务链攻击的 WAF 检测错位分析与会话级评分方案",
+          "summary": "文章结合蓝队值守中态势感知与阿里云WAF未触发告警却发生账号夜间跨七个租户导出三千余条订单的真实应急案例，剖析了传统WAF仅针对单条请求进行检测的机制错位问题。该内容适用于红蓝对抗与企业蓝队日常防御场景，重点探讨了单条参数合法但整体构成连续任务链的攻击特征，为安全从业者排查隐蔽数据泄露提供了会话级评分的防御思路。",
+          "tags": [
+            "蓝队防御",
+            "WAF检测",
+            "任务链攻击"
+          ],
+          "url": "https://xz.aliyun.com/news/93415",
+          "source": "xz.aliyun.com",
+          "category": "Chinese",
+          "published": "2026-11-24T05:45:21+00:00",
+          "cve_ids": [],
+          "selection_reason": "揭示传统WAF单请求检测盲区，提供任务链攻击防御思路",
+          "feed_url": "https://xz.aliyun.com/feed",
+          "feed_title": "先知社区",
+          "source_tier": "t2",
+          "source_kind": "cn_expert",
+          "source_label": "中文安全",
+          "source_key": "xz.aliyun.com",
+          "story_id": "url:xz.aliyun.com/news/93415",
+          "related_urls": [],
+          "related_count": 0,
+          "score": 9,
+          "score_dimensions": {
+            "agent_model_relevance": 9.0,
+            "actionability": 9.0,
+            "security_relevance": 9.0,
+            "practical_risk": 9.0,
+            "technical_depth": 9.0
+          },
+          "dimension_score": 9.0,
+          "final_score": 9.6,
+          "score_breakdown": {
+            "source_bonus": 0.0,
+            "kind_bonus": 0.3,
+            "freshness_bonus": 0.0,
+            "cn_visibility_bonus": 0.3,
+            "raw_adjustment": 0.6,
+            "applied_adjustment": 0.6
+          }
+        },
+        {
+          "title_zh": "Unit 42 披露攻击者部署自主 AI 代理自动化执行多平台入侵的攻击趋势与战术",
+          "title_orig": "Recent Trends and Tactics of Agentic AI Attacks",
+          "summary": "在最新发布的《代理式 AI 攻击的最新趋势与战术》一文中，Unit 42 安全研究团队指出，他们追踪到多起新型网络攻击活动，发现攻击者已开始部署自主 AI 代理，借此以自动化方式执行跨多个平台的网络入侵行为。研究显示，这些自主 AI 代理在执行入侵任务时会调用标准工具，同时在操作过程中会留下与传统攻击不同的独特操作痕迹，这为安全人员识别相关威胁提供了重要的检测依据。",
+          "tags": [
+            "AI安全",
+            "自主代理",
+            "威胁情报"
+          ],
+          "url": "https://unit42.paloaltonetworks.com/autonomous-ai-agent-threat-campaigns/",
+          "source": "unit42.paloaltonetworks.com",
+          "category": "AISecurityLabs",
+          "published": "2026-11-24T15:00:19+00:00",
+          "cve_ids": [],
+          "selection_reason": "揭示自主AI代理用于自动化多平台入侵的新型攻击趋势。",
+          "feed_url": "https://unit42.paloaltonetworks.com/feed/",
+          "feed_title": "Unit 42",
+          "source_tier": "t1",
+          "source_kind": "official",
+          "source_label": "官网",
+          "source_key": "unit42.paloaltonetworks.com",
+          "story_id": "url:unit42.paloaltonetworks.com/autonomous-ai-agent-threat-campaigns",
+          "related_urls": [],
+          "related_count": 0,
+          "score": 9,
+          "score_dimensions": {
+            "agent_model_relevance": 10.0,
+            "actionability": 8.0,
+            "security_relevance": 9.0,
+            "practical_risk": 9.0,
+            "technical_depth": 8.0
+          },
+          "dimension_score": 8.8,
+          "final_score": 9.54,
+          "score_breakdown": {
+            "source_bonus": 1.0,
+            "kind_bonus": 0.5,
+            "freshness_bonus": 0.0,
+            "cn_visibility_bonus": 0.0,
+            "raw_adjustment": 1.5,
+            "applied_adjustment": 0.74
+          }
+        },
+        {
+          "title_zh": "代理攻击框架ARTEX和Cairn的Intent IDs泄露到受害者日志",
+          "title_orig": "Inside Agentic Offensive Frameworks: Intent IDs",
+          "summary": "针对ARTEX和Cairn等代理攻击框架，这篇技术分析指出其使用的Intent IDs（格式为iNNNN）正持续泄露至受害者日志中，并从代码层面深入剖析了这类计数器的具体工作机制与生成逻辑。此外，文章还详细探讨了防御人员如何利用这些泄露的日志标识来掌握攻击者的行动节奏、区分并消除不同攻击活动之间的冲突，同时也明确指出了该检测信号在哪些特定情况下会彻底失效，从而帮助防御者更准确地理解与运用这一信号。",
+          "tags": [
+            "代理攻击",
+            "日志检测",
+            "威胁狩猎"
+          ],
+          "url": "https://www.wiz.io/blog/agentic-offensive-frameworks-intent-ids-artex-cairn",
+          "source": "wiz.io",
+          "category": "AISecurityLabs",
+          "published": "2026-11-25T14:27:03+00:00",
+          "cve_ids": [],
+          "selection_reason": "揭示代理攻击框架的日志痕迹与防御检测思路",
+          "feed_url": "https://www.wiz.io/feed/rss.xml",
+          "feed_title": "Wiz Blog",
+          "source_tier": "t1",
+          "source_kind": "expert",
+          "source_label": "研究团队",
+          "source_key": "wiz.io",
+          "story_id": "url:wiz.io/blog/agentic-offensive-frameworks-intent-ids-artex-cairn",
+          "related_urls": [],
+          "related_count": 0,
+          "score": 9,
+          "score_dimensions": {
+            "agent_model_relevance": 9.0,
+            "actionability": 9.0,
+            "security_relevance": 9.0,
+            "practical_risk": 8.0,
+            "technical_depth": 9.0
+          },
+          "dimension_score": 8.8,
+          "final_score": 9.54,
+          "score_breakdown": {
+            "source_bonus": 1.0,
+            "kind_bonus": 0.2,
+            "freshness_bonus": 0.1,
+            "cn_visibility_bonus": 0.0,
+            "raw_adjustment": 1.3,
+            "applied_adjustment": 0.74
+          }
+        },
+        {
+          "title_zh": "自部署 Ollama 流式响应包长侧信道攻击实测与五类缓解方案评估",
+          "title_orig": "自部署 Ollama 流式响应包长侧信道攻击实测与缓解方案评估",
+          "summary": "针对自部署 Ollama 场景，研究人员利用流式响应的包长侧信道特征，在 TLS 加密流量下通过真实抓包与随机森林分类实测了 10 类中文主题的推断准确率。文章进一步对关闭流式、反代缓冲、随机填充、定长填充和时序抖动五类缓解方案进行了准确率衰减与延迟代价的逐项实测，为大模型私有化部署提供了可落地的隐私防护参考。",
+          "tags": [
+            "侧信道攻击",
+            "大模型安全",
+            "Ollama"
+          ],
+          "url": "https://xz.aliyun.com/news/93435",
+          "source": "xz.aliyun.com",
+          "category": "Chinese",
+          "published": "2026-11-23T01:48:03+00:00",
+          "cve_ids": [],
+          "selection_reason": "实测自部署大模型流式响应侧信道风险并评估五类缓解方案",
+          "feed_url": "https://xz.aliyun.com/feed",
+          "feed_title": "先知社区",
+          "source_tier": "t2",
+          "source_kind": "cn_expert",
+          "source_label": "中文安全",
+          "source_key": "xz.aliyun.com",
+          "story_id": "url:xz.aliyun.com/news/93435",
+          "related_urls": [],
+          "related_count": 0,
+          "score": 9,
+          "score_dimensions": {
+            "agent_model_relevance": 9.0,
+            "actionability": 9.0,
+            "security_relevance": 9.0,
+            "practical_risk": 8.0,
+            "technical_depth": 9.0
+          },
+          "dimension_score": 8.8,
+          "final_score": 9.4,
+          "score_breakdown": {
+            "source_bonus": 0.0,
+            "kind_bonus": 0.3,
+            "freshness_bonus": 0.0,
+            "cn_visibility_bonus": 0.3,
+            "raw_adjustment": 0.6,
+            "applied_adjustment": 0.6
+          }
+        },
+        {
+          "title_zh": "威胁行为者滥用人工智能渗透测试框架 ARTEX 加速网络侦察与攻击",
+          "title_orig": "What defenders need to know about ARTEX, the agentic AI framework threat actors abuse",
+          "summary": "人工智能驱动的渗透测试框架 ARTEX 近期被多个威胁行为者滥用，用于加速其现有的网络攻击工作流程，这一现象引起了安全防御人员的关注。具体而言，包括 Storm-0940、Storm-3358、Onyx Sleet、Pearl Sleet、Crystal Typhoon 以及 Salt Typhoon 在内的多个威胁组织，利用该代理式人工智能框架来加速网络侦察、凭证攻击和 Web 应用程序漏洞利用等既有攻击活动，原文未披露具体技术细节。",
+          "tags": [
+            "人工智能安全",
+            "渗透测试框架",
+            "威胁情报"
+          ],
+          "url": "https://www.microsoft.com/en-us/security/blog/2026/11/25/what-defenders-need-to-know-artex-agentic-ai-framework-threat-actors-abuse/",
+          "source": "microsoft.com",
+          "category": "AISecurityLabs",
+          "published": "2026-11-25T18:09:06+00:00",
+          "cve_ids": [],
+          "selection_reason": "揭示代理式AI渗透框架被用于加速侦察与攻击的新趋势",
+          "feed_url": "https://www.microsoft.com/en-us/security/blog/feed/",
+          "feed_title": "Microsoft Security Blog",
+          "source_tier": "t1",
+          "source_kind": "official",
+          "source_label": "官网",
+          "source_key": "microsoft.com",
+          "story_id": "url:aikido.dev/blog/artex-ai-pentesting-defenders",
+          "related_urls": [
+            "https://www.aikido.dev/blog/artex-ai-pentesting-defenders"
+          ],
+          "related_count": 1,
+          "score": 8,
+          "score_dimensions": {
+            "agent_model_relevance": 8.0,
+            "actionability": 8.0,
+            "security_relevance": 8.0,
+            "practical_risk": 8.0,
+            "technical_depth": 7.0
+          },
+          "dimension_score": 7.75,
+          "final_score": 8.49,
+          "score_breakdown": {
+            "source_bonus": 1.0,
+            "kind_bonus": 0.5,
+            "freshness_bonus": 0.3,
+            "cn_visibility_bonus": 0.0,
+            "raw_adjustment": 1.8,
+            "applied_adjustment": 0.74
+          }
+        },
+        {
+          "title_zh": "Evo 代理开发安全与依赖防火墙集成至 NVIDIA OpenShell 以保护 Claude Code",
+          "title_orig": "Evo Agentic Development Security and Evo Dependency Firewall Inside NVIDIA OpenShell",
+          "summary": "Evo 代理开发安全（Evo ADS）与 Evo 依赖防火墙已应用于 NVIDIA OpenShell 环境，专门用于保障 Claude Code 在代理开发过程中的运行安全与操作合规。该方案在技术上完整覆盖了从筛查代理技能与代码内容，到严格控制软件包安装的全流程安全防护，适用于需要管控 AI 编码代理依赖引入及代码执行风险的各类开发场景，为安全从业者提供了代理开发环境下的依赖与行为防护实践参考。",
+          "tags": [
+            "AI安全",
+            "依赖防火墙",
+            "开发安全"
+          ],
+          "url": "https://snyk.io/blog/secure-ai-coding-agents-nvidia-openshell/",
+          "source": "snyk.io",
+          "category": "AISecurityLabs",
+          "published": "2026-11-24T04:00:00+00:00",
+          "cve_ids": [],
+          "selection_reason": "展示 AI 编程代理筛查代码与管控依赖安装的安全实践。",
+          "feed_url": "https://snyk.io/blog/feed/",
+          "feed_title": "Snyk Blog",
+          "source_tier": "t2",
+          "source_kind": "expert",
+          "source_label": "应用安全",
+          "source_key": "snyk.io",
+          "story_id": "url:snyk.io/blog/secure-ai-coding-agents-nvidia-openshell",
+          "related_urls": [],
+          "related_count": 0,
+          "score": 8,
+          "score_dimensions": {
+            "agent_model_relevance": 9.0,
+            "actionability": 8.0,
+            "security_relevance": 8.0,
+            "practical_risk": 8.0,
+            "technical_depth": 8.0
+          },
+          "dimension_score": 8.15,
+          "final_score": 8.35,
+          "score_breakdown": {
+            "source_bonus": 0.0,
+            "kind_bonus": 0.2,
+            "freshness_bonus": 0.0,
+            "cn_visibility_bonus": 0.0,
+            "raw_adjustment": 0.2,
+            "applied_adjustment": 0.2
+          }
+        }
+      ],
+      "raw_count": 55,
+      "selected_count": 10,
+      "selection_stats": {
+        "total": 10,
+        "chinese": 4,
+        "direct": 10,
+        "wechat": 1,
+        "tier_t2": 6,
+        "kind_cn_expert": 4,
+        "tier_t1": 4,
+        "kind_expert": 4,
+        "kind_official": 2
+      },
+      "clustering_stats": {
+        "deterministic_merged": 1,
+        "llm_merged": 0,
+        "merged_total": 1
+      },
+      "generated_at": "2026-11-26T04:34:39.891857Z",
+      "delivered_filter_stats": {
+        "url": 0,
+        "story": 0,
+        "total": 0
+      }
+    },
+    "ai": {
+      "display_name": "AI 前沿",
+      "items": [
+        {
+          "title_zh": "Google DeepMind 推出 Gemini 4 Neon 模型，获多位开发者实测认可",
+          "title_orig": "RT Latent.Space: 🆕 Gemini 4 Neon marks @GoogleDeepMind's full return as a Frontier Lab https://latent.space/p/ainews-gemini-4-neon-marks-gdm-s-full...",
+          "summary": "Latent.Space 分享的最新动态显示，Gemini 4 Neon 的正式发布标志着 Google DeepMind 全面回归前沿实验室行列，这一突破迅速获得了众多一线开发者的积极实测与广泛采用。",
+          "tags": [
+            "Gemini 4",
+            "Google",
+            "AI模型"
+          ],
+          "url": "https://x.com/swyx/status/2125463016179470687",
+          "source": "x.com",
+          "category": "XSignals",
+          "published": "2026-11-25T05:33:42+00:00",
+          "cve_ids": [],
+          "selection_reason": "新模型获多位知名开发者实测认可，展现强劲编程与工程能力。",
+          "feed_url": "http://127.0.0.1:1200/twitter/user/swyx",
+          "feed_title": "X / swyx",
+          "source_tier": "t2",
+          "source_kind": "expert_x",
+          "source_label": "专家 X",
+          "source_key": "x:swyx",
+          "story_id": "url:x.com/swyx/status/2125463016179470687",
+          "related_urls": [
+            "https://latent.space/p/ainews-gemini-4-neon-marks-gdm-s-full-return-as-a-frontier-lab/"
+          ],
+          "related_count": 1,
+          "score": 9,
+          "score_dimensions": {
+            "entity_importance": 10.0,
+            "developer_relevance": 9.0,
+            "relevance": 10.0,
+            "ecosystem_impact": 9.0,
+            "novelty": 9.0
+          },
+          "dimension_score": 9.4,
+          "final_score": 9.8,
+          "score_breakdown": {
+            "source_bonus": 0.0,
+            "kind_bonus": 0.3,
+            "freshness_bonus": 0.1,
+            "cn_visibility_bonus": 0.0,
+            "raw_adjustment": 0.4,
+            "applied_adjustment": 0.4
+          }
+        },
+        {
+          "title_zh": "OpenAI发布GPT-6系列模型预印本，展示湿实验验证的固有蛋白质设计能力",
+          "title_orig": "We’re sharing a new preprint showing wet lab validation of intrinsic protein design capabilities of the GPT-6 family of models. Our models can design...",
+          "summary": "OpenAI发布了一项最新的预印本研究，详细展示了GPT-6系列模型在湿实验验证中所表现出的固有蛋白质设计能力，进一步凸显了通用人工智能模型在前沿科研中的实际应用价值。该系列模型无需依赖或调用专门的生物学模型来生成结果，仅凭借自身的推理能力与代码编写即可独立设计出全新的蛋白质形状与序列，为生命科学及生物计算领域提供了全新的技术路径。",
+          "tags": [
+            "OpenAI",
+            "GPT-6",
+            "蛋白质设计"
+          ],
+          "url": "https://x.com/OpenAI/status/2125334383490105601",
+          "source": "x.com",
+          "category": "XSignals",
+          "published": "2026-11-24T21:02:58+00:00",
+          "cve_ids": [],
+          "selection_reason": "GPT-6通过湿实验验证了无需专用生物模型的蛋白质设计能力。",
+          "feed_url": "http://127.0.0.1:1200/twitter/user/OpenAI",
+          "feed_title": "X / OpenAI",
+          "source_tier": "t1_5",
+          "source_kind": "official_x",
+          "source_label": "官方 X",
+          "source_key": "x:openai",
+          "story_id": "url:x.com/openai/status/2125334383490105601",
+          "related_urls": [
+            "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities"
+          ],
+          "related_count": 1,
+          "score": 9,
+          "score_dimensions": {
+            "entity_importance": 9.0,
+            "developer_relevance": 8.0,
+            "relevance": 9.0,
+            "ecosystem_impact": 9.0,
+            "novelty": 9.0
+          },
+          "dimension_score": 8.8,
+          "final_score": 9.54,
+          "score_breakdown": {
+            "source_bonus": 0.5,
+            "kind_bonus": 0.4,
+            "freshness_bonus": 0.0,
+            "cn_visibility_bonus": 0.0,
+            "raw_adjustment": 0.9,
+            "applied_adjustment": 0.74
+          }
+        },
+        {
+          "title_zh": "OpenAI 与思科联合推出开源 Linux 运行时 Shirudo，用于在打补丁期间保护运行系统",
+          "title_orig": "OpenAI and Cisco introduce Shirudo",
+          "summary": "OpenAI 与思科（Cisco）近日联合推出了名为 Shirudo 的开源 Linux 运行时，正式向外界公布了这一专门针对 Linux 操作系统环境打造的开源运行时项目。该项目主要旨在帮助相关运维与开发团队在推出和部署系统补丁的整个过程中，能够持续保护正在运行中的系统不受影响，这对于需要在打补丁期间维持运行系统安全的团队而言，无疑是一个非常值得关注的重要开源工具。",
+          "tags": [
+            "开源项目",
+            "系统安全",
+            "运行时"
+          ],
+          "url": "https://openai.com/index/introducing-shirudo",
+          "source": "openai.com",
+          "category": "Labs",
+          "published": "2026-11-23T21:20:00+00:00",
+          "cve_ids": [],
+          "selection_reason": "OpenAI 与思科联合开源，助力团队在打补丁期间保护运行系",
+          "feed_url": "https://openai.com/news/rss.xml",
+          "feed_title": "OpenAI Blog",
+          "source_tier": "t1",
+          "source_kind": "official",
+          "source_label": "官网",
+          "source_key": "openai.com",
+          "story_id": "url:openai.com/index/introducing-shirudo",
+          "related_urls": [],
+          "related_count": 0,
+          "score": 8,
+          "score_dimensions": {
+            "entity_importance": 9.0,
+            "developer_relevance": 8.0,
+            "relevance": 8.0,
+            "ecosystem_impact": 8.0,
+            "novelty": 8.0
+          },
+          "dimension_score": 8.2,
+          "final_score": 8.94,
+          "score_breakdown": {
+            "source_bonus": 1.0,
+            "kind_bonus": 0.5,
+            "freshness_bonus": 0.0,
+            "cn_visibility_bonus": 0.0,
+            "raw_adjustment": 1.5,
+            "applied_adjustment": 0.74
+          }
+        },
+        {
+          "title_zh": "OpenAI 发布 111 页数学证明，攻克 57 年未解矩阵乘法指数难题",
+          "title_orig": "现在看到 AI 解决这种数学问题已经感觉没啥波澜了",
+          "summary": "OpenAI 近日发布了一份长达 111 页的数学证明，成功解决了困扰学界长达 57 年的矩阵乘法指数难题，正式证明两个 n×n 矩阵相乘的真实计算步数指数 ω 精确为 9/4，大幅突破了传统教科书方法所需的 n³ 步数限制。该难题在 ProofAtlas 全球 500 大未解数学难题榜单中高居第 31 位，在算法领域的重要性仅次于著名的 P=NP 问题，这项由人工智能完成的重大突破对基础数学与算法设计研究具有深远影响。",
+          "tags": [
+            "OpenAI",
+            "数学证明",
+            "矩阵乘法"
+          ],
+          "url": "https://x.com/dotey/status/2125459098544275798",
+          "source": "x.com",
+          "category": "XSignals",
+          "published": "2026-11-25T05:18:32+00:00",
+          "cve_ids": [],
+          "selection_reason": "AI 攻克排名第 31 的顶级未解数学难题，意义重大。",
+          "feed_url": "http://127.0.0.1:1200/twitter/user/dotey",
+          "feed_title": "X / dotey",
+          "source_tier": "t2",
+          "source_kind": "expert_x",
+          "source_label": "专家 X",
+          "source_key": "x:dotey",
+          "story_id": "url:x.com/dotey/status/2125459098544275798",
+          "related_urls": [],
+          "related_count": 0,
+          "score": 8,
+          "score_dimensions": {
+            "entity_importance": 9.0,
+            "developer_relevance": 7.0,
+            "relevance": 9.0,
+            "ecosystem_impact": 8.0,
+            "novelty": 9.0
+          },
+          "dimension_score": 8.45,
+          "final_score": 8.85,
+          "score_breakdown": {
+            "source_bonus": 0.0,
+            "kind_bonus": 0.3,
+            "freshness_bonus": 0.1,
+            "cn_visibility_bonus": 0.0,
+            "raw_adjustment": 0.4,
+            "applied_adjustment": 0.4
+          }
+        },
+        {
+          "title_zh": "中国人工智能实验室 Z.ai 发布 GLM-5.4 模型，首次采用循环 Transformer 架构",
+          "title_orig": "GLM-5.4: Toward Generalized Coding with Our First Loop Transformer",
+          "summary": "中国人工智能实验室 Z.ai 正式发布了面向通用编程的 GLM-5.4 模型，这也是该实验室首次采用循环 Transformer 架构的模型。与传统 Transformer 每次前向传播每层仅运行一次不同，循环架构通过让一组权重共享的层进行多次迭代来持续优化隐藏状态，这一架构创新为关注大模型底层技术与通用编程能力的开发者提供了新的参考。",
+          "tags": [
+            "大模型",
+            "循环架构",
+            "通用编程"
+          ],
+          "url": "https://simonwillison.net/2026/Nov/23/glm-54/",
+          "source": "simonwillison.net",
+          "category": "Commentary",
+          "published": "2026-11-23T23:40:49+00:00",
+          "cve_ids": [],
+          "selection_reason": "首次采用循环 Transformer 架构，面向通用编程场景",
+          "feed_url": "https://simonwillison.net/atom/everything/",
+          "feed_title": "Simon Willison",
+          "source_tier": "t2",
+          "source_kind": "expert",
+          "source_label": "专家博客",
+          "source_key": "simonwillison.net",
+          "story_id": "url:simonwillison.net/2026/nov/23/glm-54",
+          "related_urls": [],
+          "related_count": 0,
+          "score": 9,
+          "score_dimensions": {
+            "entity_importance": 8.0,
+            "developer_relevance": 9.0,
+            "relevance": 9.0,
+            "ecosystem_impact": 8.0,
+            "novelty": 9.0
+          },
+          "dimension_score": 8.65,
+          "final_score": 8.85,
+          "score_breakdown": {
+            "source_bonus": 0.0,
+            "kind_bonus": 0.2,
+            "freshness_bonus": 0.0,
+            "cn_visibility_bonus": 0.0,
+            "raw_adjustment": 0.2,
+            "applied_adjustment": 0.2
+          }
+        },
+        {
+          "title_zh": "Anthropic研究员发布新研究，回归神经元基础以探索AI模型内部机制",
+          "title_orig": "New Anthropic Fellows research: Returning to the neuron basis for interpretability Understanding what’s happening inside an AI model helps to make it...",
+          "summary": "Anthropic研究员近日发布了一项新研究，提出回归“神经元”这一构成模型的基本单元来探索人工智能模型的可解释性，尽管过去几年研究者曾因多种原因逐渐放弃了这一思路。理解人工智能模型内部的运作机制有助于提升其安全性，这项研究为致力于AI安全与模型可解释性探索的科研人员提供了值得关注的新动向。",
+          "tags": [
+            "AI安全",
+            "可解释性",
+            "神经元"
+          ],
+          "url": "https://x.com/AnthropicAI/status/2125365268381929637",
+          "source": "x.com",
+          "category": "XSignals",
+          "published": "2026-11-24T23:05:42+00:00",
+          "cve_ids": [],
+          "selection_reason": "Anthropic重新探索神经元可解释性，助力提升AI安全性",
+          "feed_url": "http://127.0.0.1:1200/twitter/user/AnthropicAI",
+          "feed_title": "X / Anthropic",
+          "source_tier": "t1_5",
+          "source_kind": "official_x",
+          "source_label": "官方 X",
+          "source_key": "x:anthropicai",
+          "story_id": "url:x.com/anthropicai/status/2125341904644763678",
+          "related_urls": [
+            "https://x.com/AnthropicAI/status/2125341904644763678"
+          ],
+          "related_count": 1,
+          "score": 8,
+          "score_dimensions": {
+            "entity_importance": 9.0,
+            "developer_relevance": 7.0,
+            "relevance": 9.0,
+            "ecosystem_impact": 7.0,
+            "novelty": 8.0
+          },
+          "dimension_score": 8.05,
+          "final_score": 8.79,
+          "score_breakdown": {
+            "source_bonus": 0.5,
+            "kind_bonus": 0.4,
+            "freshness_bonus": 0.0,
+            "cn_visibility_bonus": 0.0,
+            "raw_adjustment": 0.9,
+            "applied_adjustment": 0.74
+          }
+        },
+        {
+          "title_zh": "Anthropic披露将Claude消息API从Python迁移至Rust的工程实践",
+          "title_orig": "Our new engineering blog shares how we migrated the Claude Messages API from Python to Rust. We share how we used the existing Python service to verif...",
+          "summary": "Anthropic在最新发布的工程博客中分享了技术团队将Claude Messages API从Python迁移至Rust的具体实践，重点说明了如何利用现有的Python服务来对迁移过程进行严格验证。在此次迁移中，Anthropic部署了多个智能体团队来持续追踪并修复新旧两个版本之间存在的各种差异，这一利用现有服务与智能体协同验证的做法，为开发者和工程团队处理系统迁移提供了参考。",
+          "tags": [
+            "Rust迁移",
+            "Claude",
+            "工程实践"
+          ],
+          "url": "https://x.com/ClaudeDevs/status/2125628717263372512",
+          "source": "x.com",
+          "category": "XSignals",
+          "published": "2026-11-25T16:32:33+00:00",
+          "cve_ids": [],
+          "selection_reason": "展示AI智能体辅助Python服务迁移至Rust的工程实践。",
+          "feed_url": "http://127.0.0.1:1200/twitter/user/ClaudeDevs",
+          "feed_title": "X / Claude Developers",
+          "source_tier": "t1_5",
+          "source_kind": "official_x",
+          "source_label": "官方 X",
+          "source_key": "x:claudedevs",
+          "story_id": "url:x.com/anthropicai/status/2125627317263466739",
+          "related_urls": [
+            "https://x.com/AnthropicAI/status/2125627317263466739"
+          ],
+          "related_count": 1,
+          "score": 8,
+          "score_dimensions": {
+            "entity_importance": 9.0,
+            "developer_relevance": 9.0,
+            "relevance": 8.0,
+            "ecosystem_impact": 7.0,
+            "novelty": 7.0
+          },
+          "dimension_score": 8.0,
+          "final_score": 8.74,
+          "score_breakdown": {
+            "source_bonus": 0.5,
+            "kind_bonus": 0.4,
+            "freshness_bonus": 0.1,
+            "cn_visibility_bonus": 0.0,
+            "raw_adjustment": 1.0,
+            "applied_adjustment": 0.74
+          }
+        },
+        {
+          "title_zh": "英伟达恢复创始人职务，OpenAI联合微软公布预训练损失曲线并提议共享训练上限",
+          "title_orig": "[AINews] Jensen Is Back! and OpenAI Shows Its Pretraining Curve, joined by Microsoft",
+          "summary": "2026年11月23日，英伟达正式宣布恢复其创始人黄仁勋的职务，与此同时，OpenAI在微软的共同参与下公开了内部预训练损失曲线，并提议制定共享训练上限。这一消息集中反映了人工智能领域核心企业在领导层调整与模型训练透明度方面的最新动向，对关注大模型研发进展与行业规范的开发者和从业者具有重要参考意义。",
+          "tags": [
+            "英伟达",
+            "人工智能",
+            "大模型训练"
+          ],
+          "url": "https://latent.space/p/ainews-jensen-is-back-and-openai-shows-its-pretraining-curve-joined-by-microsoft/",
+          "source": "latent.space",
+          "category": "Commentary",
+          "published": "2026-11-24T04:14:16+00:00",
+          "cve_ids": [],
+          "selection_reason": "涉及英伟达创始人回归及大模型训练透明度新动向。",
+          "feed_url": "https://www.latent.space/feed",
+          "feed_title": "Latent Space",
+          "source_tier": "t2",
+          "source_kind": "expert",
+          "source_label": "专家播客",
+          "source_key": "latent.space",
+          "story_id": "url:latent.space/p/ainews-jensen-is-back-and-openai-shows-its-pretraining-curve-joined-by-microsoft",
+          "related_urls": [],
+          "related_count": 0,
+          "score": 8,
+          "score_dimensions": {
+            "entity_importance": 9.0,
+            "developer_relevance": 7.0,
+            "relevance": 8.0,
+            "ecosystem_impact": 9.0,
+            "novelty": 8.0
+          },
+          "dimension_score": 8.15,
+          "final_score": 8.35,
+          "score_breakdown": {
+            "source_bonus": 0.0,
+            "kind_bonus": 0.2,
+            "freshness_bonus": 0.0,
+            "cn_visibility_bonus": 0.0,
+            "raw_adjustment": 0.2,
+            "applied_adjustment": 0.2
+          }
+        },
+        {
+          "title_zh": "Anthropic首席执行官达里奥·阿莫代伊驳斥将人类控制权让渡给AI的指控",
+          "title_orig": "Anthropic’s Dario Amodei calls accusations of surrendering human control to AI ‘absurd’",
+          "summary": "Anthropic首席执行官达里奥·阿莫代伊近日公开反驳了来自竞争对手的指控，否认自己支持将人类的自主控制权让渡给人工智能，并称相关说法十分荒谬。这一表态正值领先的人工智能公司日益加速将自身研究与模型开发流程自动化之际，凸显了行业内部围绕人工智能发展中人类自主权问题的分歧与竞争。",
+          "tags": [
+            "Anthropi",
+            "人工智能",
+            "AI控制权"
+          ],
+          "url": "https://techcrunch.com/2026/11/25/anthropics-dario-amodei-calls-accusations-of-surrendering-human-control-to-ai-absurd/",
+          "source": "techcrunch.com",
+          "category": "Media",
+          "published": "2026-11-25T19:44:24+00:00",
+          "cve_ids": [],
+          "selection_reason": "聚焦AI巨头对人类控制权争议的回应及研发自动化趋势。",
+          "feed_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
+          "feed_title": "TechCrunch AI",
+          "source_tier": "t2",
+          "source_kind": "media",
+          "source_label": "科技媒体",
+          "source_key": "techcrunch.com",
+          "story_id": "url:techcrunch.com/2026/11/25/anthropics-dario-amodei-calls-accusations-of-surrendering-human-control-to-ai-absurd",
+          "related_urls": [
+            "https://x.com/dotey/status/2125718634190508388"
+          ],
+          "related_count": 1,
+          "score": 8,
+          "score_dimensions": {
+            "entity_importance": 9.0,
+            "developer_relevance": 6.0,
+            "relevance": 9.0,
+            "ecosystem_impact": 8.0,
+            "novelty": 8.0
+          },
+          "dimension_score": 8.0,
+          "final_score": 8.3,
+          "score_breakdown": {
+            "source_bonus": 0.0,
+            "kind_bonus": 0.0,
+            "freshness_bonus": 0.3,
+            "cn_visibility_bonus": 0.0,
+            "raw_adjustment": 0.3,
+            "applied_adjustment": 0.3
+          }
+        },
+        {
+          "title_zh": "亚马逊称黑客的AI智能体在极少人工干预下发现并利用了零日漏洞",
+          "title_orig": "Amazon says hackers' AI agents found and exploited 0-day with little human input",
+          "summary": "亚马逊表示，黑客部署的人工智能智能体在几乎没有人类操作介入的情况下，自主发现并利用了零日漏洞，展示了自动化攻击的新动向。该消息指出，Cairn人工智能框架正被证明对网络防御者和攻击者双方都大有裨益，这反映出人工智能工具在网络安全攻防两端的应用价值，对负责系统防护的防御人员和面临威胁的机构具有重要影响。",
+          "tags": [
+            "人工智能",
+            "网络安全",
+            "零日漏洞"
+          ],
+          "url": "https://arstechnica.com/security/2026/11/amazon-says-hackers-ai-agents-found-and-exploited-0-day-with-little-human-input/",
+          "source": "arstechnica.com",
+          "category": "Media",
+          "published": "2026-11-24T12:30:05+00:00",
+          "cve_ids": [],
+          "selection_reason": "AI智能体自主利用零日漏洞，展现网络攻防新态势。",
+          "feed_url": "https://arstechnica.com/ai/feed/",
+          "feed_title": "Ars Technica AI",
+          "source_tier": "t2",
+          "source_kind": "media",
+          "source_label": "科技媒体",
+          "source_key": "arstechnica.com",
+          "story_id": "url:arstechnica.com/security/2026/11/amazon-says-hackers-ai-agents-found-and-exploited-0-day-with-little-human-input",
+          "related_urls": [],
+          "related_count": 0,
+          "score": 8,
+          "score_dimensions": {
+            "entity_importance": 8.0,
+            "developer_relevance": 8.0,
+            "relevance": 8.0,
+            "ecosystem_impact": 8.0,
+            "novelty": 8.0
+          },
+          "dimension_score": 8.0,
+          "final_score": 8.0,
+          "score_breakdown": {
+            "source_bonus": 0.0,
+            "kind_bonus": 0.0,
+            "freshness_bonus": 0.0,
+            "cn_visibility_bonus": 0.0,
+            "raw_adjustment": 0.0,
+            "applied_adjustment": 0.0
+          }
+        },
+        {
+          "title_zh": "英伟达收紧AI数据中心兜底政策，新兴云厂商面临建设延期与融资压力",
+          "title_orig": "AI data centers are becoming harder to build, and neoclouds are feeling it",
+          "summary": "英伟达明确表示，只有在人工智能数据中心接近可运行状态时才会提供兜底支持，而与此同时，新兴云服务商正面临建设延期和债务成本上升的困境。这一表态向开发商传递出明确信号，即土地、电力和已建成的实体建筑比融资演示文稿更为重要，而阿尼塔·维尔马-拉利安也一直在出售这类具备实质条件的资产。",
+          "tags": [
+            "AI数据中心",
+            "英伟达",
+            "新兴云厂商"
+          ],
+          "url": "https://techcrunch.com/podcast/ai-data-centers-are-becoming-harder-to-build-and-neoclouds-are-feeling-it/",
+          "source": "techcrunch.com",
+          "category": "Media",
+          "published": "2026-11-25T15:41:43+00:00",
+          "cve_ids": [],
+          "selection_reason": "揭示AI数据中心建设门槛提高，新兴云厂商面临融资与交付压力。",
+          "feed_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
+          "feed_title": "TechCrunch AI",
+          "source_tier": "t2",
+          "source_kind": "media",
+          "source_label": "科技媒体",
+          "source_key": "techcrunch.com",
+          "story_id": "url:techcrunch.com/podcast/ai-data-centers-are-becoming-harder-to-build-and-neoclouds-are-feeling-it",
+          "related_urls": [],
+          "related_count": 0,
+          "score": 7,
+          "score_dimensions": {
+            "entity_importance": 8.0,
+            "developer_relevance": 5.0,
+            "relevance": 8.0,
+            "ecosystem_impact": 8.0,
+            "novelty": 7.0
+          },
+          "dimension_score": 7.15,
+          "final_score": 7.25,
+          "score_breakdown": {
+            "source_bonus": 0.0,
+            "kind_bonus": 0.0,
+            "freshness_bonus": 0.1,
+            "cn_visibility_bonus": 0.0,
+            "raw_adjustment": 0.1,
+            "applied_adjustment": 0.1
+          }
+        },
+        {
+          "title_zh": "数学证明产出速度远超人类阅读能力，涵盖埃尔德什问题与矩阵乘法及傅里叶变换新界限",
+          "title_orig": "[AINews] Math Proofs Are Landing Faster Than We Can Read Them",
+          "summary": "2026年11月25日发布的最新评论文章指出，当前数学证明的产出速度已经超过了人们的阅读速度，研究范围涵盖了埃尔德什问题以及矩阵乘法和傅里叶变换的新界限。这一趋势反映出数学证明在多个基础方向正不断涌现新进展，对于关注AI领域动态以及基础数学和算法理论边界的科研人员具有重要参考价值。",
+          "tags": [
+            "数学证明",
+            "矩阵乘法",
+            "傅里叶变换"
+          ],
+          "url": "https://latent.space/p/ainews-math-proofs-are-landing-faster-than-we-can-read-them/",
+          "source": "latent.space",
+          "category": "Commentary",
+          "published": "2026-11-25T22:23:41+00:00",
+          "cve_ids": [],
+          "selection_reason": "数学证明产出加速，涵盖矩阵乘法与傅里叶变换等重要理论新界限。",
+          "feed_url": "https://www.latent.space/feed",
+          "feed_title": "Latent Space",
+          "source_tier": "t2",
+          "source_kind": "expert",
+          "source_label": "专家播客",
+          "source_key": "latent.space",
+          "story_id": "url:latent.space/p/ainews-math-proofs-are-landing-faster-than-we-can-read-them",
+          "related_urls": [],
+          "related_count": 0,
+          "score": 7,
+          "score_dimensions": {
+            "entity_importance": 6.0,
+            "developer_relevance": 5.0,
+            "relevance": 8.0,
+            "ecosystem_impact": 7.0,
+            "novelty": 7.0
+          },
+          "dimension_score": 6.6,
+          "final_score": 7.1,
+          "score_breakdown": {
+            "source_bonus": 0.0,
+            "kind_bonus": 0.2,
+            "freshness_bonus": 0.3,
+            "cn_visibility_bonus": 0.0,
+            "raw_adjustment": 0.5,
+            "applied_adjustment": 0.5
+          }
+        },
+        {
+          "title_zh": "九章云极在深圳举办2026物理AI行业峰会，发布物理AI工厂与生态开放计划",
+          "title_orig": "算力唤醒真实世界：九章云极发布物理AI工厂与生态开放计划",
+          "summary": "11月25日，以“算力唤醒真实世界”为主题的2026物理AI行业峰会暨九章云极智算生态大会在深圳隆重举行，九章云极在本次大会上正式发布了物理AI工厂与生态开放计划。此次峰会与全新发布的计划紧密围绕物理AI前沿领域及智算生态建设展开，不仅展现了算力赋能真实世界的行业趋势，也为高度关注算力发展与物理AI行业应用的产业链各方提供了全新的生态开放与合作动态。",
+          "tags": [
+            "九章云极",
+            "物理AI",
+            "智算生态"
+          ],
+          "url": "https://www.qbitai.com/2026/11/512582.html",
+          "source": "qbitai.com",
+          "category": "Chinese",
+          "published": "2026-11-25T14:21:20+00:00",
+          "cve_ids": [],
+          "selection_reason": "九章云极发布物理AI工厂与生态开放计划，展现智算生态新动向。",
+          "feed_url": "https://www.qbitai.com/feed",
+          "feed_title": "量子位官网",
+          "source_tier": "t2",
+          "source_kind": "cn_expert",
+          "source_label": "中文AI媒体",
+          "source_key": "qbitai.com",
+          "story_id": "url:qbitai.com/2026/11/512582.html",
+          "related_urls": [],
+          "related_count": 0,
+          "score": 6,
+          "score_dimensions": {
+            "entity_importance": 6.0,
+            "developer_relevance": 5.0,
+            "relevance": 7.0,
+            "ecosystem_impact": 6.0,
+            "novelty": 6.0
+          },
+          "dimension_score": 6.0,
+          "final_score": 6.7,
+          "score_breakdown": {
+            "source_bonus": 0.0,
+            "kind_bonus": 0.3,
+            "freshness_bonus": 0.1,
+            "cn_visibility_bonus": 0.3,
+            "raw_adjustment": 0.7,
+            "applied_adjustment": 0.7
+          }
+        },
+        {
+          "title_zh": "OpenAI测试私密推理功能：模型运行时隔离客户数据且内部人员不可见",
+          "title_orig": "OpenAI测试“私密推理”：模型运行时隔离客户数据内部人员也无法查看- AI 人工智能 - cnBeta.COM",
+          "summary": "OpenAI目前正在测试一项名为“私密推理”的新功能，该功能旨在人工智能模型运行期间，实现对客户数据的完全隔离，确保即便是公司内部人员也无法查看或接触到相关敏感信息。这一技术举措直接回应了企业和个人用户长期以来对人工智能隐私保护的普遍担忧，有望显著提升高敏感度行业及广大用户群体对AI服务数据安全性的信任与信心。",
+          "tags": [
+            "OpenAI",
+            "隐私保护",
+            "人工智能"
+          ],
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5vSm5iTllxVENDX0Q2WGkya3J0M2wwRjFPYUFjOTZYdlNJeFRRdnM3NlRGN2ZZZ1FqMVB4QXk1dUJBLVdrTFVINnNmRTlSYXlZU2g0Y1RQa1JsRXRxU2dWLQ?oc=5",
+          "source": "news.google.com",
+          "category": "Chinese",
+          "published": "2026-11-26T04:13:00+00:00",
+          "cve_ids": [],
+          "selection_reason": "AI巨头强化数据隐私隔离，关系企业与个人用户数据安全。",
+          "feed_url": "https://news.google.com/rss/search?q=(%22%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%22+OR+%22%E5%A4%A7%E6%A8%A1%E5%9E%8B%22+OR+%22Claude%22+OR+%22OpenAI%22+OR+%22DeepSeek%22+OR+%22%E6%99%BA%E8%83%BD%E4%BD%93%22)&hl=zh-CN&gl=CN&ceid=CN:zh-Hans",
+          "feed_title": "Google News 中文 AI",
+          "source_tier": "t2",
+          "source_kind": "google_news",
+          "source_label": "Google News",
+          "source_key": "news.google.com",
+          "story_id": "title:10e7ae6b5b88",
+          "related_urls": [],
+          "related_count": 0,
+          "score": 7,
+          "score_dimensions": {
+            "entity_importance": 8.0,
+            "developer_relevance": 7.0,
+            "relevance": 8.0,
+            "ecosystem_impact": 7.0,
+            "novelty": 7.0
+          },
+          "dimension_score": 7.4,
+          "final_score": 6.66,
+          "score_breakdown": {
+            "source_bonus": 0.0,
+            "kind_bonus": -1.6,
+            "freshness_bonus": 0.3,
+            "cn_visibility_bonus": 0.0,
+            "raw_adjustment": -1.3,
+            "applied_adjustment": -0.74
+          }
+        },
+        {
+          "title_zh": "八部门印发服务贸易“十五五”规划，稳妥有序推动云计算与大模型等AI服务出海",
+          "title_orig": "八部门：稳妥有序推动云计算、大模型等AI服务出海 八部门印发服务贸易“十五五”规划：人工智能服务出海有了官方路线图 - Sohu",
+          "summary": "八部门联合印发服务贸易“十五五”规划，明确提出要稳妥有序地推动云计算、大模型等人工智能服务出海。这一规划的发布标志着人工智能服务出海正式拥有了官方路线图，不仅为国内云计算与大模型相关企业拓展海外市场提供了明确的政策指引，也对服务贸易的国际化发展具有重要意义，值得业界高度关注。",
+          "tags": [
+            "人工智能",
+            "服务贸易",
+            "AI出海"
+          ],
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOZ3JiZTJSRUZHNW9VSFZoM0NTSUF6ODNkeWZUdnpjeW9OLXp2eUt3b1VTXzk5bV9qVzRhUkFNeXZVbkZoMURIdzZGSjVpbnE1WUE0ZmpnSjlMZTluNEJnbFRnREtjbk9fZXFRR1BiMFlpU0hsekU0dVhiazhwc2RUQWQyOV82WFpM?oc=5",
+          "source": "news.google.com",
+          "category": "Chinese",
+          "published": "2026-11-26T04:28:47+00:00",
+          "cve_ids": [],
+          "selection_reason": "八部门印发规划，为云计算和大模型等AI服务出海提供官方路线图",
+          "feed_url": "https://news.google.com/rss/search?q=(%22%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%22+OR+%22%E5%A4%A7%E6%A8%A1%E5%9E%8B%22+OR+%22Claude%22+OR+%22OpenAI%22+OR+%22DeepSeek%22+OR+%22%E6%99%BA%E8%83%BD%E4%BD%93%22)&hl=zh-CN&gl=CN&ceid=CN:zh-Hans",
+          "feed_title": "Google News 中文 AI",
+          "source_tier": "t2",
+          "source_kind": "google_news",
+          "source_label": "Google News",
+          "source_key": "news.google.com",
+          "story_id": "title:f7b762ef0ad9",
+          "related_urls": [
+            "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOSmlKLTVNSENGcGxVRkhFdV9vTTBiS25MOTNja00tbjJqZ3Z1UTBuSVdvdFRBN1FPLTVQa0pNU0xjZjhmcXhubnZkeWNCYnk1R1pjMVlFSlRHX2NlSW5KS0pPWVF6QUVsZUQ3N3psWnJ3WGxmR3F3OFdZWXFJOHJqbDFVb2wyTzh4?oc=5"
+          ],
+          "related_count": 1,
+          "score": 7,
+          "score_dimensions": {
+            "entity_importance": 8.0,
+            "developer_relevance": 5.0,
+            "relevance": 8.0,
+            "ecosystem_impact": 8.0,
+            "novelty": 7.0
+          },
+          "dimension_score": 7.15,
+          "final_score": 6.41,
+          "score_breakdown": {
+            "source_bonus": 0.0,
+            "kind_bonus": -1.6,
+            "freshness_bonus": 0.3,
+            "cn_visibility_bonus": 0.0,
+            "raw_adjustment": -1.3,
+            "applied_adjustment": -0.74
+          }
+        }
+      ],
+      "raw_count": 80,
+      "selected_count": 15,
+      "selection_stats": {
+        "total": 15,
+        "aggregator": 7,
+        "tier_t2": 11,
+        "kind_expert_x": 2,
+        "tier_t1_5": 3,
+        "kind_official_x": 3,
+        "direct": 8,
+        "tier_t1": 1,
+        "kind_official": 1,
+        "chinese": 4,
+        "kind_expert": 3,
+        "kind_media": 3,
+        "kind_cn_expert": 1,
+        "google_news": 2,
+        "kind_google_news": 2
+      },
+      "clustering_stats": {
+        "deterministic_merged": 3,
+        "llm_merged": 1,
+        "merged_total": 4
+      },
+      "generated_at": "2026-11-26T04:38:29.810572Z",
+      "delivered_filter_stats": {
+        "url": 0,
+        "story": 0,
+        "total": 0
+      }
+    },
+    "finance": {
+      "display_name": "金融科技",
+      "items": [
+        {
+          "title_zh": "巴塞尔委员会发布2026年全球系统重要性银行评估的更多细节，涵盖全球分母与银行指标",
+          "title_orig": "Basel Committee publishes more details on the 2026 assessment of global systemically important banks",
+          "summary": "巴塞尔委员会发布了关于2026年全球系统重要性银行评估的更多详细信息，其中进一步披露了全球分母以及各个银行的具体评估指标。此次信息发布配合了金融稳定委员会最新更新的全球系统重要性银行名单，有助于全球银行业及监管机构更清晰地掌握评估依据与各银行的具体指标表现。",
+          "tags": [
+            "巴塞尔委员会",
+            "银行监管",
+            "金融稳定"
+          ],
+          "url": "https://www.bis.org/media-releases/20261125-basel-committee-publishes-more-details-2026-assessment-global-systemically-important-banks",
+          "source": "bis.org",
+          "category": "Official Institutions",
+          "published": "2026-11-25T00:00:00+00:00",
+          "cve_ids": [],
+          "selection_reason": "官方机构发布2026年全球系统重要性银行评估关键指标细节。",
+          "feed_url": "https://www.bis.org/doclist/all_pressrels.rss",
+          "feed_title": "BIS Press Releases",
+          "source_tier": "t1",
+          "source_kind": "official",
+          "source_label": "国际金融机构",
+          "source_key": "bis.org",
+          "story_id": "url:bis.org/media-releases/20261118-basel-committee-discusses-risks-and-vulnerabilities-faced-global-banking-system",
+          "related_urls": [
+            "https://www.bis.org/media-releases/20261118-basel-committee-discusses-risks-and-vulnerabilities-faced-global-banking-system"
+          ],
+          "related_count": 1,
+          "score": 9,
+          "score_dimensions": {
+            "technology_depth": 6.0,
+            "actionability": 8.0,
+            "market_or_regulatory_impact": 9.0,
+            "institution_importance": 10.0,
+            "relevance": 9.0
+          },
+          "dimension_score": 8.55,
+          "final_score": 9.29,
+          "score_breakdown": {
+            "source_bonus": 1.0,
+            "kind_bonus": 0.5,
+            "freshness_bonus": 0.0,
+            "cn_visibility_bonus": 0.0,
+            "raw_adjustment": 1.5,
+            "applied_adjustment": 0.74
+          }
+        },
+        {
+          "title_zh": "纽约梅隆银行与微软完成人工智能代理协商美国国库券交易价格的试点项目",
+          "title_orig": "BNY and Microsoft Let AI Agents Haggle Over Treasurys",
+          "summary": "全球金融服务公司纽约梅隆银行与微软在11月17日宣布，双方已联合完成一项试点，将人工智能代理分别部署在美国国库券交易的买卖双方，并由代理自主协商交易价格。纽约梅隆银行目前托管或管理的资产规模达63.4万亿美元，此次合作展示了人工智能代理在大型金融机构资产交易谈判中的应用潜力。",
+          "tags": [
+            "人工智能代理",
+            "金融科技",
+            "微软"
+          ],
+          "url": "https://www.pymnts.com/news/artificial-intelligence/2026/bny-and-microsoft-let-ai-agents-haggle-over-treasurys/",
+          "source": "pymnts.com",
+          "category": "Editorial Lens",
+          "published": "2026-11-25T20:46:14+00:00",
+          "cve_ids": [],
+          "selection_reason": "大型金融机构与科技巨头合作试点AI代理自主议价交易。",
+          "feed_url": "https://www.pymnts.com/feed/",
+          "feed_title": "PYMNTS",
+          "source_tier": "t2",
+          "source_kind": "media",
+          "source_label": "金融媒体",
+          "source_key": "pymnts.com",
+          "story_id": "url:pymnts.com/news/artificial-intelligence/2026/bny-and-microsoft-let-ai-agents-haggle-over-treasurys",
+          "related_urls": [],
+          "related_count": 0,
+          "score": 9,
+          "score_dimensions": {
+            "technology_depth": 9.0,
+            "actionability": 8.0,
+            "market_or_regulatory_impact": 8.0,
+            "institution_importance": 10.0,
+            "relevance": 9.0
+          },
+          "dimension_score": 8.95,
+          "final_score": 9.25,
+          "score_breakdown": {
+            "source_bonus": 0.0,
+            "kind_bonus": 0.0,
+            "freshness_bonus": 0.3,
+            "cn_visibility_bonus": 0.0,
+            "raw_adjustment": 0.3,
+            "applied_adjustment": 0.3
+          }
+        },
+        {
+          "title_zh": "华为与CMA在2026新加坡金融科技节联合推出面向央行的国家支付解决方案",
+          "title_orig": "Huawei and CMA Target Central Banks With National Payment Solution",
+          "summary": "华为与CMA Small Systems AB在2026年新加坡金融科技节上正式联合推出了国家支付解决方案，双方通过整合各自的核心能力，旨在全面支持国家支付系统的现代化建设。在该合作中，身为华为全球金融伙伴融海计划成员的CMA负责提供国家支付系统软件，而华为则提供信息与通信技术基础设施，该方案主要面向各国中央银行推出。",
+          "tags": [
+            "华为",
+            "国家支付",
+            "金融科技"
+          ],
+          "url": "https://fintechnews.sg/142402/payments/huawei-cma-national-payment-solution/",
+          "source": "fintechnews.sg",
+          "category": "Editorial Lens",
+          "published": "2026-11-26T04:12:15+00:00",
+          "cve_ids": [],
+          "selection_reason": "华为联合伙伴推出央行级支付方案，展现金融科技基础设施布局。",
+          "feed_url": "https://fintechnews.sg/feed/",
+          "feed_title": "Fintech News Singapore",
+          "source_tier": "t2",
+          "source_kind": "media",
+          "source_label": "行业媒体",
+          "source_key": "fintechnews.sg",
+          "story_id": "url:fintechnews.sg/142402/payments/huawei-cma-national-payment-solution",
+          "related_urls": [],
+          "related_count": 0,
+          "score": 8,
+          "score_dimensions": {
+            "technology_depth": 8.0,
+            "actionability": 7.0,
+            "market_or_regulatory_impact": 8.0,
+            "institution_importance": 8.0,
+            "relevance": 9.0
+          },
+          "dimension_score": 8.15,
+          "final_score": 8.45,
+          "score_breakdown": {
+            "source_bonus": 0.0,
+            "kind_bonus": 0.0,
+            "freshness_bonus": 0.3,
+            "cn_visibility_bonus": 0.0,
+            "raw_adjustment": 0.3,
+            "applied_adjustment": 0.3
+          }
+        },
+        {
+          "title_zh": "Cap One银行推进支付系统现代化，依托实时与云端技术基础设施跟进技术发展",
+          "title_orig": "Cap One pursues payments modernization",
+          "summary": "Cap One的一位高级支付高管表示，该银行正在积极推进支付系统现代化，通过在实时支付和基于云的支付通道领域进行持续投资，使其能够跟上技术发展的步伐。这一举措体现了传统银行通过升级底层支付基础设施来适应技术进步的趋势，对关注金融科技基础设施演进及银行业数字化转型的从业者具有重要参考价值。",
+          "tags": [
+            "支付现代化",
+            "金融科技",
+            "云计算"
+          ],
+          "url": "https://www.paymentsdive.com/news/cap-one-pursues-payments-modernization/875673/",
+          "source": "paymentsdive.com",
+          "category": "Editorial Lens",
+          "published": "2026-11-24T22:34:00+00:00",
+          "cve_ids": [],
+          "selection_reason": "展示传统银行如何通过实时与云端技术推进支付系统现代化。",
+          "feed_url": "https://www.paymentsdive.com/feeds/news/",
+          "feed_title": "Payments Dive",
+          "source_tier": "t2",
+          "source_kind": "media",
+          "source_label": "金融媒体",
+          "source_key": "paymentsdive.com",
+          "story_id": "url:paymentsdive.com/news/cap-one-pursues-payments-modernization/875673",
+          "related_urls": [],
+          "related_count": 0,
+          "score": 8,
+          "score_dimensions": {
+            "technology_depth": 8.0,
+            "actionability": 8.0,
+            "market_or_regulatory_impact": 7.0,
+            "institution_importance": 8.0,
+            "relevance": 9.0
+          },
+          "dimension_score": 8.05,
+          "final_score": 8.05,
+          "score_breakdown": {
+            "source_bonus": 0.0,
+            "kind_bonus": 0.0,
+            "freshness_bonus": 0.0,
+            "cn_visibility_bonus": 0.0,
+            "raw_adjustment": 0.0,
+            "applied_adjustment": 0.0
+          }
+        },
+        {
+          "title_zh": "伊利诺伊州总检察长上诉力挺《交换费禁止法》，反击联邦阻止该法案生效的举措",
+          "title_orig": "Illinois fights for interchange law",
+          "summary": "伊利诺伊州总检察长于周一正式向上诉法院提交了一份法律简报，明确强调联邦层面试图阻止《伊利诺伊州交换费禁止法》实施的举措是无效的。此次提交简报标志着伊利诺伊州正通过司法途径全力捍卫该法案的合法地位，这一州与联邦之间的法律博弈将直接决定《伊利诺伊州交换费禁止法》未来的效力。",
+          "tags": [
+            "伊利诺伊州",
+            "交换费",
+            "法律诉讼"
+          ],
+          "url": "https://www.paymentsdive.com/news/illinois-fights-for-interchange-law/875779/",
+          "source": "paymentsdive.com",
+          "category": "Editorial Lens",
+          "published": "2026-11-25T16:03:00+00:00",
+          "cve_ids": [],
+          "selection_reason": "州总检察长上诉捍卫交换费禁止法，反击联邦阻止举措。",
+          "feed_url": "https://www.paymentsdive.com/feeds/news/",
+          "feed_title": "Payments Dive",
+          "source_tier": "t2",
+          "source_kind": "media",
+          "source_label": "金融媒体",
+          "source_key": "paymentsdive.com",
+          "story_id": "url:paymentsdive.com/news/illinois-fights-for-interchange-law/875779",
+          "related_urls": [],
+          "related_count": 0,
+          "score": 8,
+          "score_dimensions": {
+            "technology_depth": 4.0,
+            "actionability": 8.0,
+            "market_or_regulatory_impact": 9.0,
+            "institution_importance": 8.0,
+            "relevance": 9.0
+          },
+          "dimension_score": 7.65,
+          "final_score": 7.75,
+          "score_breakdown": {
+            "source_bonus": 0.0,
+            "kind_bonus": 0.0,
+            "freshness_bonus": 0.1,
+            "cn_visibility_bonus": 0.0,
+            "raw_adjustment": 0.1,
+            "applied_adjustment": 0.1
+          }
+        },
+        {
+          "title_zh": "汇丰RedCoin用户突破10万，客户对稳定币兴趣转化为日常应用",
+          "title_orig": "汇丰RedCoin用户突破10万 客户对稳定币兴趣转化为日常应用 - 星島頭條",
+          "summary": "汇丰旗下的RedCoin用户数量目前已正式突破10万大关，展现出良好的市场接受度，这一最新进展表明客户对稳定币的兴趣正在逐步转化为实际场景中的日常应用。对于持续关注稳定币普及趋势以及传统金融机构在数字资产领域落地应用情况的金融科技从业者与广大客户而言，该动态具有重要的参考价值。",
+          "tags": [
+            "汇丰",
+            "RedCoin",
+            "稳定币"
+          ],
+          "url": "https://news.google.com/rss/articles/CBMi-gJBVV95cUxPcW9Bcm1UcndVdnBBalNqN3FLRmU5dnFOM2hobE1IOXpDQmZzZDJLTVprbDdxcUtNSi1mTV8yLWpTbktXWWx6QXV4ZUpyZjFZNVQ2aEFsMk5pTXB2bU5XbEVjU1ZRUUt0ZjNrUEFGWGNYbGxPbGFrUnJjOEpjSlg3eGFFWUpOMFdrTUNVODBxUWRwSE5iYWpEeV9ubWdIVl8yNDZHN2UyLXFxUGJUMzFwYVBDNmY4a2l1aFpSSWRPSmlMdm9XbjlhbFNFWjVnQXNhYnJSSTZnUG9qb01KRVI2Z3BMMmpaQTdpMHFyQ1NCeGJBVG9ORjQyeHEwTHVua0lMcmtpb3Zzb1FwY01GNVlaVEdTRlZFWGlUTEZ4TEdFUXV1X3l3WTBIdVFaUFRGTG9jb3NKdG9QRzBZby1nUGdNMnQtdjF5Rk90Umg5OUI5aS1iQlZjeWZkMnZVelFBeFpFRWRZVlZtVjVidl8yb2twdk1YdTZ4allHMHc?oc=5",
+          "source": "news.google.com",
+          "category": "Chinese Fintech",
+          "published": "2026-11-26T03:44:15+00:00",
+          "cve_ids": [],
+          "selection_reason": "汇丰RedCoin用户破10万，体现稳定币向日常应用转化。",
+          "feed_url": "https://news.google.com/rss/search?q=(%22金融科技%22+OR+%22数字人民币%22+OR+%22支付宝%22+OR+%22微信支付%22+OR+%22稳定币%22+OR+%22跨境支付%22)&hl=zh-CN&gl=CN&ceid=CN:zh-Hans",
+          "feed_title": "Google News 中文金融科技",
+          "source_tier": "t2",
+          "source_kind": "google_news",
+          "source_label": "Google News",
+          "source_key": "news.google.com",
+          "story_id": "title:7d7c3889b8eb",
+          "related_urls": [],
+          "related_count": 0,
+          "score": 8,
+          "score_dimensions": {
+            "technology_depth": 7.0,
+            "actionability": 7.0,
+            "market_or_regulatory_impact": 8.0,
+            "institution_importance": 9.0,
+            "relevance": 9.0
+          },
+          "dimension_score": 8.2,
+          "final_score": 7.5,
+          "score_breakdown": {
+            "source_bonus": 0.0,
+            "kind_bonus": -1.0,
+            "freshness_bonus": 0.3,
+            "cn_visibility_bonus": 0.0,
+            "raw_adjustment": -0.7,
+            "applied_adjustment": -0.7
+          }
+        },
+        {
+          "title_zh": "Meta在英国推出AI购物助手Muse，英国监管机构FCA在上线当天发出警告",
+          "title_orig": "Meta推出AI购物助手，英国监管机构FCA发出警告",
+          "summary": "Meta在英国市场正式推出了名为Muse的AI智能体购物助手，该产品能够帮助用户处理在线购物、办理退款以及续保等日常事务，但在其上线当天便遭到了英国监管机构FCA的警告。这一事件表明AI智能体在直接介入消费与金融服务领域时正面临严格的合规审视，对于关注AI商业化落地及跨境金融科技监管动向的从业者具有重要参考价值。",
+          "tags": [
+            "人工智能",
+            "金融监管",
+            "购物助手"
+          ],
+          "url": "https://www.weiyangx.com/488547.html",
+          "source": "weiyangx.com",
+          "category": "Chinese Fintech",
+          "published": "2026-11-26T00:29:20+00:00",
+          "cve_ids": [],
+          "selection_reason": "AI购物助手上线即遭英国监管警告，凸显AI服务合规挑战。",
+          "feed_url": "https://www.weiyangx.com/feed",
+          "feed_title": "未央网",
+          "source_tier": "t2",
+          "source_kind": "cn_media",
+          "source_label": "中文金融科技媒体",
+          "source_key": "weiyangx.com",
+          "story_id": "url:weiyangx.com/488547.html",
+          "related_urls": [],
+          "related_count": 0,
+          "score": 7,
+          "score_dimensions": {
+            "technology_depth": 6.0,
+            "actionability": 6.0,
+            "market_or_regulatory_impact": 8.0,
+            "institution_importance": 8.0,
+            "relevance": 7.0
+          },
+          "dimension_score": 7.15,
+          "final_score": 7.45,
+          "score_breakdown": {
+            "source_bonus": 0.0,
+            "kind_bonus": 0.0,
+            "freshness_bonus": 0.3,
+            "cn_visibility_bonus": 0.0,
+            "raw_adjustment": 0.3,
+            "applied_adjustment": 0.3
+          }
+        },
+        {
+          "title_zh": "人工智能估值、财政失衡及地缘经济紧张局势风险正拖累金融稳定前景",
+          "title_orig": "Risks from AI valuations, fiscal imbalances and geoeconomic tensions weigh on financial stability outlook",
+          "summary": "官方机构发布最新信息指出，当前人工智能领域的估值风险、财政失衡问题以及地缘经济紧张局势，正在对整体金融稳定前景构成显著压力。这一评估提示市场参与者与政策制定者需高度警惕科技资产价格波动与宏观经济不确定性的叠加影响，对于金融市场的风险管理及未来相关政策的协调具有重要参考意义。",
+          "tags": [
+            "人工智能",
+            "金融稳定",
+            "宏观经济"
+          ],
+          "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261118~83c5c60158.en.html",
+          "source": "ecb.europa.eu",
+          "category": "Official Institutions",
+          "published": "2026-11-18T09:00:00+00:00",
+          "cve_ids": [],
+          "selection_reason": "官方机构警示AI估值与宏观风险对金融稳定的影响。",
+          "feed_url": "https://www.ecb.europa.eu/rss/press.html",
+          "feed_title": "European Central Bank Releases",
+          "source_tier": "t1",
+          "source_kind": "official",
+          "source_label": "监管机构",
+          "source_key": "ecb.europa.eu",
+          "story_id": "url:ecb.europa.eu/press/pr/date/2026/html/ecb.pr261118~83c5c60158.en.html",
+          "related_urls": [],
+          "related_count": 0,
+          "score": 6,
+          "score_dimensions": {
+            "technology_depth": 4.0,
+            "actionability": 5.0,
+            "market_or_regulatory_impact": 7.0,
+            "institution_importance": 8.0,
+            "relevance": 7.0
+          },
+          "dimension_score": 6.45,
+          "final_score": 7.19,
+          "score_breakdown": {
+            "source_bonus": 1.0,
+            "kind_bonus": 0.5,
+            "freshness_bonus": 0.0,
+            "cn_visibility_bonus": 0.0,
+            "raw_adjustment": 1.5,
+            "applied_adjustment": 0.74
+          }
+        },
+        {
+          "title_zh": "加州监管机构因未评估还款能力对先买后付平台 Afterpay 处以 268 万美元罚款",
+          "title_orig": "California hits BNPL lender Afterpay with $2.7m penalty",
+          "summary": "加州金融保护与创新部近日对先买后付贷款机构 Afterpay 处以 268 万美元罚款，原因是该公司在向新客户发放贷款时，非法未对借款人的还款能力进行承保评估。这一处罚直接针对先买后付服务商在吸纳新客户过程中的放贷合规问题，表明监管部门要求相关机构在发放贷款前必须严格履行还款能力审核义务，从而影响此类平台及新客户的借贷流程。",
+          "tags": [
+            "先买后付",
+            "金融监管",
+            "消费信贷"
+          ],
+          "url": "https://www.finextra.com/newsarticle/48817/california-hits-bnpl-lender-afterpay-with-27m-penalty?utm_medium=rssfinextra&utm_source=finextrafeed",
+          "source": "finextra.com",
+          "category": "Editorial Lens",
+          "published": "2026-11-26T00:01:00+00:00",
+          "cve_ids": [],
+          "selection_reason": "先买后付平台因未评估新客户还款能力遭重罚，凸显放贷合规要求。",
+          "feed_url": "https://www.finextra.com/rss/headlines.aspx",
+          "feed_title": "Finextra Headlines",
+          "source_tier": "t2",
+          "source_kind": "media",
+          "source_label": "金融媒体",
+          "source_key": "finextra.com",
+          "story_id": "url:finextra.com/newsarticle/48817/california-hits-bnpl-lender-afterpay-with-27m-penalty",
+          "related_urls": [
+            "https://www.paymentsdive.com/news/california-fines-afterpay-27m/875775/"
+          ],
+          "related_count": 1,
+          "score": 8,
+          "score_dimensions": {
+            "technology_depth": 4.0,
+            "actionability": 7.0,
+            "market_or_regulatory_impact": 8.0,
+            "institution_importance": 7.0,
+            "relevance": 8.0
+          },
+          "dimension_score": 6.85,
+          "final_score": 7.15,
+          "score_breakdown": {
+            "source_bonus": 0.0,
+            "kind_bonus": 0.0,
+            "freshness_bonus": 0.3,
+            "cn_visibility_bonus": 0.0,
+            "raw_adjustment": 0.3,
+            "applied_adjustment": 0.3
+          }
+        },
+        {
+          "title_zh": "Stripe在SaaS平台峰会上分享：AI助力定制软件与嵌入式金融开辟新增长路径",
+          "title_orig": "Custom software, specialized workflows, and other new growth paths from SaaS Platform Summit",
+          "summary": "在Stripe举办的SaaS平台峰会上，多位行业创始人与运营者共同探讨了定制软件、专业化工作流以及嵌入式金融等核心议题，并分享了这些创新方案如何帮助企业开辟全新的收入来源。长期以来SaaS平台主要针对特定垂直行业进行产品开发，而如今人工智能技术的发展让为单一商户量身定制软件变得切实可行，这为SaaS平台及其服务的商户带来了全新的业务增长路径。",
+          "tags": [
+            "定制软件",
+            "人工智能",
+            "嵌入式金融"
+          ],
+          "url": "https://stripe.com/blog/custom-software-specialized-workflows-and-other-new-growth-paths-from-saas-platform-summit",
+          "source": "stripe.com",
+          "category": "Official Institutions",
+          "published": "2026-11-23T00:00:00+00:00",
+          "cve_ids": [],
+          "selection_reason": "揭示AI如何推动SaaS从垂直行业转向单商户定制及新收入模式",
+          "feed_url": "https://stripe.com/blog/feed.rss",
+          "feed_title": "Stripe Blog",
+          "source_tier": "t1",
+          "source_kind": "official",
+          "source_label": "官网",
+          "source_key": "stripe.com",
+          "story_id": "url:stripe.com/blog/custom-software-specialized-workflows-and-other-new-growth-paths-from-saas-platform-summit",
+          "related_urls": [],
+          "related_count": 0,
+          "score": 6,
+          "score_dimensions": {
+            "technology_depth": 5.0,
+            "actionability": 6.0,
+            "market_or_regulatory_impact": 5.0,
+            "institution_importance": 8.0,
+            "relevance": 7.0
+          },
+          "dimension_score": 6.35,
+          "final_score": 7.09,
+          "score_breakdown": {
+            "source_bonus": 1.0,
+            "kind_bonus": 0.5,
+            "freshness_bonus": 0.0,
+            "cn_visibility_bonus": 0.0,
+            "raw_adjustment": 1.5,
+            "applied_adjustment": 0.74
+          }
+        }
+      ],
+      "raw_count": 30,
+      "selected_count": 10,
+      "selection_stats": {
+        "total": 10,
+        "direct": 9,
+        "tier_t1": 3,
+        "kind_official": 3,
+        "tier_t2": 7,
+        "kind_media": 5,
+        "google_news": 1,
+        "aggregator": 1,
+        "chinese": 2,
+        "kind_google_news": 1,
+        "kind_cn_media": 1
+      },
+      "clustering_stats": {
+        "deterministic_merged": 2,
+        "llm_merged": 0,
+        "merged_total": 2
+      },
+      "generated_at": "2026-11-26T04:40:08.854194Z",
+      "delivered_filter_stats": {
+        "url": 0,
+        "story": 0,
+        "total": 0
+      }
+    }
+  }
+}
