@@ -1,0 +1,700 @@
+{
+  "board": "security",
+  "display_name": "安全",
+  "date": "2026-12-04",
+  "generated_at": "2026-12-03T21:57:08.527092Z",
+  "raw_count": 120,
+  "selected_count": 15,
+  "selection_stats": {
+    "total": 15,
+    "chinese": 6,
+    "direct": 14,
+    "wechat": 5,
+    "tier_t2": 13,
+    "kind_cn_expert": 6,
+    "kind_media": 4,
+    "tier_t1": 2,
+    "kind_official": 2,
+    "kind_expert": 2,
+    "aggregator": 1,
+    "kind_expert_x": 1
+  },
+  "clustering_stats": {
+    "deterministic_merged": 0,
+    "llm_merged": 0,
+    "merged_total": 0
+  },
+  "delivered_filter_stats": {
+    "url": 0,
+    "story": 1,
+    "total": 1
+  },
+  "candidate_share_stats": {},
+  "items": [
+    {
+      "title_zh": "Django GeoDjango任意文件写入漏洞（CVE-2026-124827）已修复",
+      "title_orig": "【风险提示-已复现】天融信关于Django GeoDjango任意文件写入漏洞Django4Shell（CVE-2026-124827）的风险提示",
+      "summary": "近日，阿尔法实验室监测到Django官方于2026年12月2日发布安全更新，修复了GeoDjango模块RasterField中的任意文件写入漏洞Django4Shell（CVE-2026-124827），目前天融信已针对该漏洞完成复现并发布风险提示。该漏洞的利用需要攻击者使用staff级账号登录后提交构造数据，具体受影响版本原文暂未披露，攻击者利用成功后可向服务器任意可写路径写入自选内容的文件，若写入Python启动文件还可进一步导致远程代码执行。",
+      "tags": [
+        "Django",
+        "文件写入",
+        "RCE"
+      ],
+      "url": "https://mp.weixin.qq.com/s?__biz=Mzg3MDAzMDQxNw==&mid=2247497155&idx=1&sn=2676ec6c02a7a56104db4954ba426b5a",
+      "source": "mp.weixin.qq.com",
+      "category": "Synthesis",
+      "published": "2026-12-03T05:21:00+00:00",
+      "cve_ids": [
+        "CVE-2026-124827"
+      ],
+      "selection_reason": "披露GeoDjango高危写入漏洞利用条件及RCE风险，官方",
+      "feed_url": "https://wechat2rss.xlab.app/feed/a9cfdddef757b0ebac0428f629869b69028c43fa.xml",
+      "feed_title": "天融信阿尔法实验室",
+      "source_tier": "t2",
+      "source_kind": "cn_expert",
+      "source_label": "中文公众号",
+      "source_key": "https://wechat2rss.xlab.app/feed/a9cfdddef757b0ebac0428f629869b69028c43fa.xml",
+      "story_id": "cve:cve-2026-124827",
+      "related_urls": [
+        "https://mp.weixin.qq.com/s?__biz=Mzk0MjE3ODkxNg==&mid=2247494361&idx=1&sn=f7d8df242b64375db12f7fa74fd4259b",
+        "https://mp.weixin.qq.com/s?__biz=Mzg2NjgzNjA5NQ==&mid=2247526594&idx=1&sn=e668dbabdba987955d447465b0c46b78",
+        "https://mp.weixin.qq.com/s?__biz=MzU5NDgxODU1MQ==&mid=2247508324&idx=1&sn=aaef14c6feb651f9a7e6281d2e4b4861"
+      ],
+      "related_count": 3,
+      "score": 8,
+      "score_dimensions": {
+        "relevance": 10.0,
+        "actionability": 9.0,
+        "exploitability": 8.0,
+        "impact_scope": 9.0,
+        "technical_depth": 9.0
+      },
+      "dimension_score": 9.05,
+      "final_score": 9.75,
+      "score_breakdown": {
+        "source_bonus": 0.0,
+        "kind_bonus": 0.3,
+        "freshness_bonus": 0.1,
+        "cn_visibility_bonus": 0.3,
+        "raw_adjustment": 0.7,
+        "applied_adjustment": 0.7
+      }
+    },
+    {
+      "title_zh": "Linux 内核 Netfilter 存在 21 年之久的高危漏洞，攻击者可构造 IPv6 数据包绕过防火墙",
+      "title_orig": "Critical 21-Year-Old Linux Kernel Flaw Lets Attackers Bypass Firewalls with Crafted IPv6 Packets",
+      "summary": "Linux 内核的 Netfilter 连接跟踪组件中存在一个已有二十一年历史的严重漏洞，该漏洞编号为 CVE-2026-139281，红帽公司对其给出了九点一分（满分十分）的高危评级，且远程攻击者在利用该漏洞时完全不需要任何身份凭据或用户交互操作。不过该漏洞仅在分片 IPv6 流量能够到达存在缺陷的内核时才会触发，一旦触发，攻击者就能发送经过精心构造的恶意 IPv6 流量直接绕过状态防火墙规则，从而访问那些原本应该被防火墙规则严格拦截的网络服务。",
+      "tags": [
+        "Linux内核",
+        "防火墙绕过",
+        "高危漏洞"
+      ],
+      "url": "https://thehackernews.com/2026/12/critical-21-year-old-linux-kernel-flaw.html",
+      "source": "thehackernews.com",
+      "category": "OfficialAdvisories",
+      "published": "2026-12-03T18:23:43+00:00",
+      "cve_ids": [
+        "CVE-2026-139281"
+      ],
+      "selection_reason": "涉及底层网络组件，可绕过状态防火墙且无需交互。",
+      "feed_url": "https://feeds.feedburner.com/TheHackersNews",
+      "feed_title": "The Hacker News",
+      "source_tier": "t2",
+      "source_kind": "media",
+      "source_label": "安全媒体",
+      "source_key": "thehackernews.com",
+      "story_id": "cve:cve-2026-139281",
+      "related_urls": [
+        "https://www.bleepingcomputer.com/news/security/critical-21-year-old-linux-flaw-lets-hackers-bypass-firewall-rules/"
+      ],
+      "related_count": 1,
+      "score": 8,
+      "score_dimensions": {
+        "relevance": 10.0,
+        "actionability": 8.0,
+        "exploitability": 8.0,
+        "impact_scope": 10.0,
+        "technical_depth": 8.0
+      },
+      "dimension_score": 8.9,
+      "final_score": 9.2,
+      "score_breakdown": {
+        "source_bonus": 0.0,
+        "kind_bonus": 0.0,
+        "freshness_bonus": 0.3,
+        "cn_visibility_bonus": 0.0,
+        "raw_adjustment": 0.3,
+        "applied_adjustment": 0.3
+      }
+    },
+    {
+      "title_zh": "vBulletin曝未认证命令执行漏洞CVE-2026-137330，公开利用代码已现",
+      "title_orig": "vBulletin2Shell: Public Exploit for CVE-2026-137330 Lets Unauthenticated Attackers Take Over Forums",
+      "summary": "被称为vBulletin2Shell的CVE-2026-137330是一个操作系统命令执行漏洞，目前网络上已经出现了针对该漏洞的公开利用代码，未认证的访客仅需发送单个POST请求即可在未打补丁的自托管vBulletin论坛上成功触发。攻击者利用此漏洞能够直接运行操作系统命令并完全接管受影响的论坛系统，由于风险极高，目前官方已为6.2.2至6.2.4版本发布了安全修复补丁，而使用更早版本的用户则必须尽快进行版本升级以保障安全。",
+      "tags": [
+        "漏洞预警",
+        "命令执行",
+        "论坛安全"
+      ],
+      "url": "https://www.cyberkendra.com/2026/12/vbulletin2shell-cve-2026-137330-rce.html",
+      "source": "cyberkendra.com",
+      "category": "Synthesis",
+      "published": "2026-12-03T02:41:52+00:00",
+      "cve_ids": [
+        "CVE-2026-137330"
+      ],
+      "selection_reason": "存在公开利用代码且无需认证即可远程执行命令，危害高。",
+      "feed_url": "https://www.cyberkendra.com/feeds/posts/default",
+      "feed_title": "Cyber Kendra",
+      "source_tier": "t2",
+      "source_kind": "media",
+      "source_label": "安全媒体",
+      "source_key": "cyberkendra.com",
+      "story_id": "cve:cve-2026-137330",
+      "related_urls": [],
+      "related_count": 0,
+      "score": 8,
+      "score_dimensions": {
+        "relevance": 10.0,
+        "actionability": 9.0,
+        "exploitability": 10.0,
+        "impact_scope": 8.0,
+        "technical_depth": 8.0
+      },
+      "dimension_score": 9.0,
+      "final_score": 9.1,
+      "score_breakdown": {
+        "source_bonus": 0.0,
+        "kind_bonus": 0.0,
+        "freshness_bonus": 0.1,
+        "cn_visibility_bonus": 0.0,
+        "raw_adjustment": 0.1,
+        "applied_adjustment": 0.1
+      }
+    },
+    {
+      "title_zh": "CISA将Acronis Backup权限验证漏洞CVE-2026-87887列入已知被利用漏洞目录",
+      "title_orig": "CISA Adds One Known Exploited Vulnerability to Catalog",
+      "summary": "CISA基于存在活跃利用的证据，正式将Acronis Backup中存在的权限验证不当漏洞CVE-2026-87887列入其已知被利用漏洞（KEV）目录，并在相关通报中提及了约束性操作指令（BOD）26-04的优先级要求。原文明确指出，此类权限验证不当漏洞常被恶意网络行为者用作攻击向量，并对联邦企业构成重大安全风险，但目前原文并未披露该漏洞的具体触发条件、受影响的产品版本、实际影响详情以及相关的修复状态。",
+      "tags": [
+        "CISA",
+        "KEV",
+        "权限绕过"
+      ],
+      "url": "https://www.cisa.gov/news-events/alerts/2026/12/03/cisa-adds-one-known-exploited-vulnerability-catalog",
+      "source": "cisa.gov",
+      "category": "OfficialAdvisories",
+      "published": "2026-12-03T12:00:00+00:00",
+      "cve_ids": [
+        "CVE-2026-87887"
+      ],
+      "selection_reason": "官方确认存在活跃利用，需关注相关备份组件风险。",
+      "feed_url": "https://www.cisa.gov/cybersecurity-advisories/all.xml",
+      "feed_title": "CISA Advisories",
+      "source_tier": "t1",
+      "source_kind": "official",
+      "source_label": "官方通告",
+      "source_key": "cisa.gov",
+      "story_id": "cve:cve-2026-87887",
+      "related_urls": [
+        "https://www.cisa.gov/news-events/alerts/2026/11/30/cisa-adds-two-known-exploited-vulnerabilities-catalog"
+      ],
+      "related_count": 1,
+      "score": 8,
+      "score_dimensions": {
+        "relevance": 9.0,
+        "actionability": 9.0,
+        "exploitability": 9.0,
+        "impact_scope": 8.0,
+        "technical_depth": 6.0
+      },
+      "dimension_score": 8.05,
+      "final_score": 8.79,
+      "score_breakdown": {
+        "source_bonus": 1.0,
+        "kind_bonus": 0.5,
+        "freshness_bonus": 0.3,
+        "cn_visibility_bonus": 0.0,
+        "raw_adjustment": 1.8,
+        "applied_adjustment": 0.74
+      }
+    },
+    {
+      "title_zh": "Rapid7 披露 Zimbra 协作套件日历伪造与存储型 XSS 等九个漏洞",
+      "title_orig": "Untrusted Email to Browser Authority: Calendar Forgery and Stored XSS in Zimbra (Part 2)",
+      "summary": "Rapid7 在对 Zimbra 协作套件（ZCS）的安全评估中累计报告了超过 80 个漏洞，本次发布的第二部分报告披露了其中涉及日历伪造和存储型跨站脚本（XSS）的九个漏洞，攻击者可借此从不可信邮件获取浏览器权限。原文未披露这九个漏洞的具体触发条件、受影响版本范围、详细实际影响以及当前的修复或缓解状态，仅说明因各漏洞的补丁与披露时间表不同而分四部分发布。",
+      "tags": [
+        "邮件安全",
+        "跨站脚本",
+        "漏洞披露"
+      ],
+      "url": "https://www.rapid7.com/blog/post/ve-calendar-forgery-and-stored-xss-in-zimbra-part-2",
+      "source": "rapid7.com",
+      "category": "OfficialAdvisories",
+      "published": "2026-12-02T10:18:44+00:00",
+      "cve_ids": [],
+      "selection_reason": "涉及企业级邮件系统的日历伪造与存储型XSS漏洞研究",
+      "feed_url": "https://blog.rapid7.com/rss/",
+      "feed_title": "Rapid7 Blog",
+      "source_tier": "t2",
+      "source_kind": "expert",
+      "source_label": "安全厂商",
+      "source_key": "rapid7.com",
+      "story_id": "url:rapid7.com/blog/post/ve-calendar-forgery-and-stored-xss-in-zimbra-part-2",
+      "related_urls": [],
+      "related_count": 0,
+      "score": 9,
+      "score_dimensions": {
+        "relevance": 9.0,
+        "actionability": 8.0,
+        "exploitability": 8.0,
+        "impact_scope": 8.0,
+        "technical_depth": 9.0
+      },
+      "dimension_score": 8.5,
+      "final_score": 8.7,
+      "score_breakdown": {
+        "source_bonus": 0.0,
+        "kind_bonus": 0.2,
+        "freshness_bonus": 0.0,
+        "cn_visibility_bonus": 0.0,
+        "raw_adjustment": 0.2,
+        "applied_adjustment": 0.2
+      }
+    },
+    {
+      "title_zh": "APT-C-08（蔓灵花）近期利用远程 RDP 开展攻击活动分析",
+      "title_orig": "APT-C-08（蔓灵花）近期使用远程 RDP 攻击活动分析",
+      "summary": "拥有南亚政府背景的APT组织APT-C-08（蔓灵花）长期攻击南亚周边国家的政府、军工及高校等目标，同时也是针对我国境内目标较为活跃的境外APT组织之一。近期安全分析捕获了该组织的最新攻击活动，其通过远程RDP方式登录目标服务器，随后建立持久化任务以及FTP连接，并进一步释放远控后门和代理隧道，相关重点机构需对此类攻击保持高度关注。",
+      "tags": [
+        "APT-C-08",
+        "蔓灵花",
+        "RDP攻击"
+      ],
+      "url": "https://mp.weixin.qq.com/s?__biz=MzUyMjk4NzExMA==&mid=2247509139&idx=1&sn=63d5493241a02c8b1db293406ec3ae49",
+      "source": "mp.weixin.qq.com",
+      "category": "Synthesis",
+      "published": "2026-12-02T09:30:00+00:00",
+      "cve_ids": [],
+      "selection_reason": "披露针对境内活跃APT组织的RDP横向与持久化手法",
+      "feed_url": "https://wechat2rss.xlab.app/feed/920f171e3dae0c8eeb4c97b366b229ba19807732.xml",
+      "feed_title": "360威胁情报中心",
+      "source_tier": "t2",
+      "source_kind": "cn_expert",
+      "source_label": "中文公众号",
+      "source_key": "https://wechat2rss.xlab.app/feed/920f171e3dae0c8eeb4c97b366b229ba19807732.xml",
+      "story_id": "url:mp.weixin.qq.com/s?__biz=MzUyMjk4NzExMA%3D%3D&mid=2247509139&idx=1&sn=63d5493241a02c8b1db293406ec3ae49",
+      "related_urls": [],
+      "related_count": 0,
+      "score": 8,
+      "score_dimensions": {
+        "relevance": 9.0,
+        "actionability": 8.0,
+        "exploitability": 7.0,
+        "impact_scope": 8.0,
+        "technical_depth": 8.0
+      },
+      "dimension_score": 8.05,
+      "final_score": 8.65,
+      "score_breakdown": {
+        "source_bonus": 0.0,
+        "kind_bonus": 0.3,
+        "freshness_bonus": 0.0,
+        "cn_visibility_bonus": 0.3,
+        "raw_adjustment": 0.6,
+        "applied_adjustment": 0.6
+      }
+    },
+    {
+      "title_zh": "Django修复可导致远程代码执行的Django4Shell漏洞且PoC已公开",
+      "title_orig": "Django Patches ‘Django4Shell’ Flaw Leading to RCE",
+      "summary": "Django官方修复了名为Django4Shell的漏洞，该漏洞可导致远程代码执行，目前其概念验证利用细节已公开，但原文未披露具体漏洞原理、触发条件及受影响的具体版本。由于漏洞利用细节已对外公开且实际影响涉及远程代码执行，官方敦促相关用户立即安装补丁以防范潜在攻击，原文未提及具体修复版本号及临时缓解措施。",
+      "tags": [
+        "Django",
+        "远程代码执行",
+        "PoC公开"
+      ],
+      "url": "https://www.securityweek.com/django-patches-django4shell-flaw-leading-to-rce/",
+      "source": "securityweek.com",
+      "category": "Synthesis",
+      "published": "2026-12-03T12:13:50+00:00",
+      "cve_ids": [],
+      "selection_reason": "Django高危RCE漏洞PoC已公开，需关注并及时修复。",
+      "feed_url": "https://www.securityweek.com/feed/",
+      "feed_title": "SecurityWeek",
+      "source_tier": "t2",
+      "source_kind": "media",
+      "source_label": "安全媒体",
+      "source_key": "securityweek.com",
+      "story_id": "url:securityweek.com/django-patches-django4shell-flaw-leading-to-rce",
+      "related_urls": [],
+      "related_count": 0,
+      "score": 8,
+      "score_dimensions": {
+        "relevance": 9.0,
+        "actionability": 9.0,
+        "exploitability": 9.0,
+        "impact_scope": 9.0,
+        "technical_depth": 6.0
+      },
+      "dimension_score": 8.25,
+      "final_score": 8.55,
+      "score_breakdown": {
+        "source_bonus": 0.0,
+        "kind_bonus": 0.0,
+        "freshness_bonus": 0.3,
+        "cn_visibility_bonus": 0.0,
+        "raw_adjustment": 0.3,
+        "applied_adjustment": 0.3
+      }
+    },
+    {
+      "title_zh": "微软分析SoftwareOK攻击链：篡改安装程序部署Python远控及原生后门",
+      "title_orig": "Unpacking the SoftwareOK attack chain: A Python RAT and native backdoor",
+      "summary": "微软安全博客近日发布文章称，微软安全团队对SoftwareOK相关攻击链展开了深入调查，发现攻击者通过恶意篡改Q-Dir和DesktopOK两款软件的安装程序来投递恶意载荷，借此针对Windows设备发起隐蔽攻击。这些被篡改的安装包一旦在目标系统中运行，便会在Windows设备上部署基于Python的远程访问木马及原生后门程序，从而使攻击者能够建立并长期维持对受感染设备的持久化远程访问权限，提醒相关用户务必提高警惕并防范此类风险。",
+      "tags": [
+        "恶意软件",
+        "后门木马",
+        "攻击链分析"
+      ],
+      "url": "https://www.microsoft.com/en-us/security/blog/2026/12/02/unpacking-the-softwareok-attack-chain-a-python-rat-and-native-backdoor/",
+      "source": "microsoft.com",
+      "category": "Synthesis",
+      "published": "2026-12-03T02:34:26+00:00",
+      "cve_ids": [],
+      "selection_reason": "揭示篡改常见工具安装包部署Python与原生后门的攻击手法",
+      "feed_url": "https://www.microsoft.com/security/blog/feed/",
+      "feed_title": "Microsoft Security Blog",
+      "source_tier": "t1",
+      "source_kind": "official",
+      "source_label": "官网",
+      "source_key": "microsoft.com",
+      "story_id": "url:microsoft.com/en-us/security/blog/2026/12/02/unpacking-the-softwareok-attack-chain-a-python-rat-and-native-backdoor",
+      "related_urls": [],
+      "related_count": 0,
+      "score": 8,
+      "score_dimensions": {
+        "relevance": 9.0,
+        "actionability": 7.0,
+        "exploitability": 7.0,
+        "impact_scope": 7.0,
+        "technical_depth": 8.0
+      },
+      "dimension_score": 7.75,
+      "final_score": 8.49,
+      "score_breakdown": {
+        "source_bonus": 1.0,
+        "kind_bonus": 0.5,
+        "freshness_bonus": 0.1,
+        "cn_visibility_bonus": 0.0,
+        "raw_adjustment": 1.6,
+        "applied_adjustment": 0.74
+      }
+    },
+    {
+      "title_zh": "微软365 Copilot曝ReLeak零点击攻击，可绕过提示词注入防护窃取邮件机密",
+      "title_orig": "Zero-Click attacks in Microsoft 365 Copilot enabled data theft",
+      "summary": "微软旗下 Microsoft 365 Copilot 存在名为 ReLeak 的三种零点击攻击，攻击者可借此绕过系统的提示词注入防护机制，并在无需目标用户进行任何交互的条件下触发攻击，从而实现从内部电子邮件中提取机密信息的目的。该安全问题直接影响 Microsoft 365 Copilot 组件并导致内部敏感数据面临泄露风险，但关于漏洞的详细技术原理、具体受影响的版本范围以及官方当前的修复或缓解状态，原文均未披露。",
+      "tags": [
+        "零点击攻击",
+        "提示词注入",
+        "数据泄露"
+      ],
+      "url": "https://www.bleepingcomputer.com/news/security/zero-click-attacks-in-microsoft-365-copilot-enabled-data-theft/",
+      "source": "bleepingcomputer.com",
+      "category": "OfficialAdvisories",
+      "published": "2026-12-03T13:30:00+00:00",
+      "cve_ids": [],
+      "selection_reason": "揭示AI办公助手提示词注入防护绕过及零点击窃密风险。",
+      "feed_url": "https://www.bleepingcomputer.com/feed/",
+      "feed_title": "BleepingComputer",
+      "source_tier": "t2",
+      "source_kind": "media",
+      "source_label": "安全媒体",
+      "source_key": "bleepingcomputer.com",
+      "story_id": "url:bleepingcomputer.com/news/security/zero-click-attacks-in-microsoft-365-copilot-enabled-data-theft",
+      "related_urls": [],
+      "related_count": 0,
+      "score": 8,
+      "score_dimensions": {
+        "relevance": 9.0,
+        "actionability": 7.0,
+        "exploitability": 8.0,
+        "impact_scope": 8.0,
+        "technical_depth": 8.0
+      },
+      "dimension_score": 8.15,
+      "final_score": 8.45,
+      "score_breakdown": {
+        "source_bonus": 0.0,
+        "kind_bonus": 0.0,
+        "freshness_bonus": 0.3,
+        "cn_visibility_bonus": 0.0,
+        "raw_adjustment": 0.3,
+        "applied_adjustment": 0.3
+      }
+    },
+    {
+      "title_zh": "OpenVPN发布2.7.10版本修复畸形UDP数据包致服务端崩溃漏洞",
+      "title_orig": "‼️ OpenVPN fixed a bug that let malformed UDP packets crash an OpenVPN server, sent from a machine on the same network or by some connected VPN user...",
+      "summary": "OpenVPN 修复了一处拒绝服务漏洞，同一网络中的机器或部分已连接的 VPN 用户可通过发送畸形 UDP 数据包导致 OpenVPN 服务端崩溃，但原文未披露具体受影响的旧版本范围及漏洞底层原理。官方已在 2.7.10 版本中修复该问题，同时阻止了过大证书导致使用 mbedTLS 的构建出现停滞的情况，且 OpenVPN 表示目前尚未发现相关漏洞利用行为。",
+      "tags": [
+        "VPN安全",
+        "拒绝服务",
+        "漏洞修复"
+      ],
+      "url": "https://x.com/IntCyberDigest/status/2128568450737910028",
+      "source": "x.com",
+      "category": "XSignals",
+      "published": "2026-12-03T19:14:00+00:00",
+      "cve_ids": [],
+      "selection_reason": "涉及主流VPN服务端拒绝服务漏洞及官方修复版本",
+      "feed_url": "http://127.0.0.1:1200/twitter/user/IntCyberDigest",
+      "feed_title": "X / International Cyber Digest",
+      "source_tier": "t2",
+      "source_kind": "expert_x",
+      "source_label": "安全专家 X",
+      "source_key": "x:intcyberdigest",
+      "story_id": "url:x.com/intcyberdigest/status/2128568450737910028",
+      "related_urls": [],
+      "related_count": 0,
+      "score": 8,
+      "score_dimensions": {
+        "relevance": 9.0,
+        "actionability": 8.0,
+        "exploitability": 7.0,
+        "impact_scope": 8.0,
+        "technical_depth": 7.0
+      },
+      "dimension_score": 7.8,
+      "final_score": 8.3,
+      "score_breakdown": {
+        "source_bonus": 0.0,
+        "kind_bonus": 0.2,
+        "freshness_bonus": 0.3,
+        "cn_visibility_bonus": 0.0,
+        "raw_adjustment": 0.5,
+        "applied_adjustment": 0.5
+      }
+    },
+    {
+      "title_zh": "TSecBench第三届腾讯云智能攻防挑战赛总决赛复盘：AI自主攻防发展现状观察与思考",
+      "title_orig": "AI 自主攻防走到哪一步了？来自 CyberKing 决赛的观察与思考",
+      "summary": "本文围绕CyberKing决赛暨TSecBench第三届腾讯云智能攻防挑战赛总决赛展开深度复盘，重点探讨当前AI自主攻防技术的实际发展阶段与演进现状，原文未披露具体的赛题技术细节、参赛模型架构及攻防对抗场景。该复盘内容适用于关注人工智能与网络安全交叉领域的从业者参考，有助于安全研究人员结合实战竞赛视角评估AI在自动化攻防对抗中的应用潜力与局限性。",
+      "tags": [
+        "AI安全",
+        "智能攻防",
+        "攻防竞赛"
+      ],
+      "url": "https://mp.weixin.qq.com/s?__biz=MzU3ODAyMjg4OQ==&mid=2247498209&idx=1&sn=485bd31ee70853a11384b5987c83378b",
+      "source": "mp.weixin.qq.com",
+      "category": "Synthesis",
+      "published": "2026-12-03T04:46:00+00:00",
+      "cve_ids": [],
+      "selection_reason": "结合智能攻防竞赛复盘，呈现AI自主攻防发展现状。",
+      "feed_url": "https://wechat2rss.xlab.app/feed/d762fbf5f8f256afb63bcfe9a362184072338819.xml",
+      "feed_title": "云鼎实验室",
+      "source_tier": "t2",
+      "source_kind": "cn_expert",
+      "source_label": "中文公众号",
+      "source_key": "https://wechat2rss.xlab.app/feed/d762fbf5f8f256afb63bcfe9a362184072338819.xml",
+      "story_id": "url:mp.weixin.qq.com/s?__biz=MzU3ODAyMjg4OQ%3D%3D&mid=2247498209&idx=1&sn=485bd31ee70853a11384b5987c83378b",
+      "related_urls": [],
+      "related_count": 0,
+      "score": 8,
+      "score_dimensions": {
+        "relevance": 9.0,
+        "actionability": 7.0,
+        "exploitability": 6.0,
+        "impact_scope": 7.0,
+        "technical_depth": 8.0
+      },
+      "dimension_score": 7.55,
+      "final_score": 8.25,
+      "score_breakdown": {
+        "source_bonus": 0.0,
+        "kind_bonus": 0.3,
+        "freshness_bonus": 0.1,
+        "cn_visibility_bonus": 0.3,
+        "raw_adjustment": 0.7,
+        "applied_adjustment": 0.7
+      }
+    },
+    {
+      "title_zh": "N-able N-central 存在未签名升级包权限提升漏洞（CVE-2026-125958）",
+      "title_orig": "CVE-2026-125958: N-able N-central Privilege Escalation via Unsigned Upgrade Packages",
+      "summary": "Rapid7 Intelligence 今年早些时候对 N-able N-central 进行了研究，并于八月下旬向 N-able 披露了权限提升漏洞（CVE-2026-125958），该漏洞通过未签名升级包实现提权，属于包含三个漏洞的未授权远程代码执行利用链的一部分。该利用链可使远程未授权攻击者在底层操作系统上以 root 权限执行任意代码，N-able 与 Rapid7 此前已披露其中前两个漏洞，但原文未披露该漏洞的具体触发条件、受影响版本及当前修复或缓解状态。",
+      "tags": [
+        "权限提升",
+        "CVE漏洞",
+        "RCE利用链"
+      ],
+      "url": "https://www.rapid7.com/blog/post/ve-cve-2026-125958-n-able-n-central-privilege-escalation-via-unsigned-upgrade-packages",
+      "source": "rapid7.com",
+      "category": "OfficialAdvisories",
+      "published": "2026-11-30T14:00:00+00:00",
+      "cve_ids": [
+        "CVE-2026-125958"
+      ],
+      "selection_reason": "披露可导致底层系统root权限RCE的高危利用链漏洞。",
+      "feed_url": "https://blog.rapid7.com/rss/",
+      "feed_title": "Rapid7 Blog",
+      "source_tier": "t2",
+      "source_kind": "expert",
+      "source_label": "安全厂商",
+      "source_key": "rapid7.com",
+      "story_id": "cve:cve-2026-125958",
+      "related_urls": [],
+      "related_count": 0,
+      "score": 8,
+      "score_dimensions": {
+        "relevance": 9.0,
+        "actionability": 8.0,
+        "exploitability": 8.0,
+        "impact_scope": 7.0,
+        "technical_depth": 8.0
+      },
+      "dimension_score": 8.05,
+      "final_score": 8.25,
+      "score_breakdown": {
+        "source_bonus": 0.0,
+        "kind_bonus": 0.2,
+        "freshness_bonus": 0.0,
+        "cn_visibility_bonus": 0.0,
+        "raw_adjustment": 0.2,
+        "applied_adjustment": 0.2
+      }
+    },
+    {
+      "title_zh": "AI发现潜伏18年的服务器固件漏洞，可绕过安全启动且补丁落地仍需数月",
+      "title_orig": "AI挖出潜伏18年的服务器固件漏洞：可绕过安全启动，补丁落地仍需数月",
+      "summary": "AI近期挖出一个潜伏18年的服务器固件漏洞，攻击者可在服务器还没有进入操作系统前，就通过网络把代码塞进固件中，甚至能让一台开着安全启动的机器加载未经签名的内容，从而直接绕过安全启动。目前，原文并未披露该漏洞的具体技术原理、受影响的服务器厂商及具体版本，仅提及相关补丁的落地仍需数月时间，且尚未提供任何临时缓解措施。",
+      "tags": [
+        "固件漏洞",
+        "安全启动",
+        "AI安全"
+      ],
+      "url": "https://mp.weixin.qq.com/s?__biz=MzkzMDE5MDI5Mg==&mid=2247512286&idx=1&sn=9430c668626d24174ae310a2b1a8d4cf",
+      "source": "mp.weixin.qq.com",
+      "category": "Synthesis",
+      "published": "2026-12-02T03:04:00+00:00",
+      "cve_ids": [],
+      "selection_reason": "AI挖掘底层固件漏洞，可绕过安全启动且修复周期长。",
+      "feed_url": "https://wechat2rss.xlab.app/feed/b15a925f83a4b108b957f8dd0e8030b6caa7da5e.xml",
+      "feed_title": "数说安全",
+      "source_tier": "t2",
+      "source_kind": "cn_expert",
+      "source_label": "中文公众号",
+      "source_key": "https://wechat2rss.xlab.app/feed/b15a925f83a4b108b957f8dd0e8030b6caa7da5e.xml",
+      "story_id": "url:mp.weixin.qq.com/s?__biz=MzkzMDE5MDI5Mg%3D%3D&mid=2247512286&idx=1&sn=9430c668626d24174ae310a2b1a8d4cf",
+      "related_urls": [],
+      "related_count": 0,
+      "score": 7,
+      "score_dimensions": {
+        "relevance": 8.0,
+        "actionability": 6.0,
+        "exploitability": 7.0,
+        "impact_scope": 8.0,
+        "technical_depth": 6.0
+      },
+      "dimension_score": 7.1,
+      "final_score": 7.7,
+      "score_breakdown": {
+        "source_bonus": 0.0,
+        "kind_bonus": 0.3,
+        "freshness_bonus": 0.0,
+        "cn_visibility_bonus": 0.3,
+        "raw_adjustment": 0.6,
+        "applied_adjustment": 0.6
+      }
+    },
+    {
+      "title_zh": "CISA将MONAI Label零日漏洞列入KEV目录，AI Agent实现11分钟全自动获取root权限",
+      "title_orig": "AI黑客11分钟打穿服务器，全程没人按过一次回车",
+      "summary": "CISA已将MONAI Label组件的一个零日漏洞正式列入已知被利用漏洞（KEV）目录，该漏洞在无人类指挥且全程无人按下回车键的情况下，被一个AI Agent在短短11分钟内完成了从发现漏洞到打穿服务器并获取root权限的完整攻击过程。不过，针对这一被列入KEV目录的零日漏洞，其具体的漏洞类型、底层触发原理、受影响的软件版本范围，以及目前官方是否已经发布修复补丁或临时缓解措施等关键细节，在当前所提供的原文信息中均尚未进行披露。",
+      "tags": [
+        "零日漏洞",
+        "AI安全",
+        "KEV"
+      ],
+      "url": "https://mp.weixin.qq.com/s?__biz=MzA5ODA0NDE2MA==&mid=2649791025&idx=1&sn=50612e9616e7ae6e3bbdb52d26ced248",
+      "source": "mp.weixin.qq.com",
+      "category": "Synthesis",
+      "published": "2026-12-02T00:30:00+00:00",
+      "cve_ids": [],
+      "selection_reason": "展示AI Agent全自动利用零日漏洞的实战能力及KEV预警",
+      "feed_url": "https://wechat2rss.xlab.app/feed/7fc9f5344f14228ba49208282d844349f8afdee7.xml",
+      "feed_title": "安全客",
+      "source_tier": "t2",
+      "source_kind": "cn_expert",
+      "source_label": "中文公众号",
+      "source_key": "https://wechat2rss.xlab.app/feed/7fc9f5344f14228ba49208282d844349f8afdee7.xml",
+      "story_id": "url:mp.weixin.qq.com/s?__biz=MzA5ODA0NDE2MA%3D%3D&mid=2649791025&idx=1&sn=50612e9616e7ae6e3bbdb52d26ced248",
+      "related_urls": [
+        "https://www.anquanke.com/post/id/316609"
+      ],
+      "related_count": 1,
+      "score": 7,
+      "score_dimensions": {
+        "relevance": 8.0,
+        "actionability": 6.0,
+        "exploitability": 8.0,
+        "impact_scope": 7.0,
+        "technical_depth": 6.0
+      },
+      "dimension_score": 7.1,
+      "final_score": 7.7,
+      "score_breakdown": {
+        "source_bonus": 0.0,
+        "kind_bonus": 0.3,
+        "freshness_bonus": 0.0,
+        "cn_visibility_bonus": 0.3,
+        "raw_adjustment": 0.6,
+        "applied_adjustment": 0.6
+      }
+    },
+    {
+      "title_zh": "新型 Android 远程访问木马 TZRat 滥用 scrcpy 实现静默屏幕直播",
+      "title_orig": "新型 Android 恶意软件 TZRat 可静默直播受害者屏幕",
+      "summary": "研究人员新发现一款名为 TZRat 的新型 Android 远程访问木马（RAT），该恶意软件伪装成 Google Chrome 浏览器进行传播，且从未出现在 Google Play 商店中，目前其具体分发渠道尚不清楚。该木马被认为是首个滥用合法工具 scrcpy 来共享设备屏幕的 Android 恶意软件，能够在不触发系统共享提示、也不在设备状态栏显示指示器的情况下，静默直播受害者屏幕上显示的一切内容。",
+      "tags": [
+        "Android",
+        "恶意软件",
+        "木马"
+      ],
+      "url": "https://hackernews.cc/post/64984",
+      "source": "hackernews.cc",
+      "category": "Synthesis",
+      "published": "2026-12-03T07:09:00+00:00",
+      "cve_ids": [],
+      "selection_reason": "首个滥用合法工具scrcpy实现静默录屏的木马，具备较高隐蔽",
+      "feed_url": "http://hackernews.cc/feed",
+      "feed_title": "HackerNews",
+      "source_tier": "t2",
+      "source_kind": "cn_expert",
+      "source_label": "中文安全媒体",
+      "source_key": "hackernews.cc",
+      "story_id": "url:hackernews.cc/post/64984",
+      "related_urls": [],
+      "related_count": 0,
+      "score": 7,
+      "score_dimensions": {
+        "relevance": 8.0,
+        "actionability": 6.0,
+        "exploitability": 7.0,
+        "impact_scope": 6.0,
+        "technical_depth": 7.0
+      },
+      "dimension_score": 6.95,
+      "final_score": 7.65,
+      "score_breakdown": {
+        "source_bonus": 0.0,
+        "kind_bonus": 0.3,
+        "freshness_bonus": 0.1,
+        "cn_visibility_bonus": 0.3,
+        "raw_adjustment": 0.7,
+        "applied_adjustment": 0.7
+      }
+    }
+  ]
+}
