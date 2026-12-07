@@ -1,0 +1,698 @@
+{
+  "board": "security",
+  "display_name": "安全",
+  "date": "2026-12-07",
+  "generated_at": "2026-12-07T03:55:54.306572Z",
+  "raw_count": 120,
+  "selected_count": 15,
+  "selection_stats": {
+    "total": 15,
+    "chinese": 9,
+    "direct": 14,
+    "tier_t2": 14,
+    "kind_cn_expert": 9,
+    "kind_media": 3,
+    "wechat": 4,
+    "aggregator": 1,
+    "kind_expert_x": 1,
+    "tier_t1": 1,
+    "kind_official": 1,
+    "kind_expert": 1
+  },
+  "clustering_stats": {
+    "deterministic_merged": 0,
+    "llm_merged": 0,
+    "merged_total": 0
+  },
+  "delivered_filter_stats": {
+    "url": 4,
+    "story": 1,
+    "total": 5
+  },
+  "candidate_share_stats": {},
+  "items": [
+    {
+      "title_zh": "FineReport FVS大屏插件被曝存在未授权远程代码执行漏洞，官方已发布引擎与插件升级修复方案",
+      "title_orig": "FineReport报表最新插件RCE漏洞复现及分析",
+      "summary": "FineReport 11.5.15 版本的 FVS 大屏插件在复用包导入链路上存在鉴权绕过与远程代码执行漏洞，因模板判定组件将归一化后为空的 tplPath 当作匿名模板直接放行，导致未授权请求可上传并应用 .mfvs 复用包。攻击者可利用包内可控字段分别触发 H2 JDBC、WEB-INF 文件写入及模板反射实例化三处代码执行出口，目前需同时升级引擎至 11.5.16 与插件至 4.15.0 进行修复。",
+      "tags": [
+        "FineRepo",
+        "未授权RCE",
+        "漏洞分析"
+      ],
+      "url": "https://xz.aliyun.com/news/93537",
+      "source": "xz.aliyun.com",
+      "category": "Synthesis",
+      "published": "2026-12-03T09:34:12+00:00",
+      "cve_ids": [],
+      "selection_reason": "剖析FineReport大屏插件未授权RCE链路与三处执行出",
+      "feed_url": "https://xz.aliyun.com/feed",
+      "feed_title": "先知社区",
+      "source_tier": "t2",
+      "source_kind": "cn_expert",
+      "source_label": "中文安全",
+      "source_key": "xz.aliyun.com",
+      "story_id": "url:xz.aliyun.com/news/93537",
+      "related_urls": [],
+      "related_count": 0,
+      "score": 8,
+      "score_dimensions": {
+        "relevance": 10.0,
+        "exploitability": 9.0,
+        "actionability": 9.0,
+        "technical_depth": 9.0,
+        "impact_scope": 8.0
+      },
+      "dimension_score": 9.05,
+      "final_score": 9.65,
+      "score_breakdown": {
+        "source_bonus": 0.0,
+        "kind_bonus": 0.3,
+        "freshness_bonus": 0.0,
+        "cn_visibility_bonus": 0.3,
+        "raw_adjustment": 0.6,
+        "applied_adjustment": 0.6
+      }
+    },
+    {
+      "title_zh": "HFS 存在会话伪造与远程代码执行漏洞 CVE-2026-61500，源于不安全随机数",
+      "title_orig": "CVE-2026-61500 HFS Math.random() 状态恢复与会话伪造 RCE 漏洞分析",
+      "summary": "针对 HFS 的安全漏洞 CVE-2026-61500 的根因在于其会话签名密钥使用了非密码学安全的 Math.random()，同时登录接口会对外泄露同一生成器的输出，这使得未授权攻击者能够据此恢复密钥并伪造管理员会话。在启用 server_code 的情况下，攻击者还可进一步实现远程代码执行，目前相关分析已结合 CVE 记录、CISA KEV 通报、GreyNoise 在野报告及官方修复提交等公开材料，但原文未披露具体的受影响版本与修复版本信息。",
+      "tags": [
+        "漏洞分析",
+        "会话伪造",
+        "远程代码执行"
+      ],
+      "url": "https://xz.aliyun.com/news/93569",
+      "source": "xz.aliyun.com",
+      "category": "Synthesis",
+      "published": "2026-12-03T14:58:47+00:00",
+      "cve_ids": [
+        "CVE-2026-61500"
+      ],
+      "selection_reason": "剖析随机数泄露导致的会话伪造与远程代码执行技术细节",
+      "feed_url": "https://xz.aliyun.com/feed",
+      "feed_title": "先知社区",
+      "source_tier": "t2",
+      "source_kind": "cn_expert",
+      "source_label": "中文安全",
+      "source_key": "xz.aliyun.com",
+      "story_id": "cve:cve-2026-61500",
+      "related_urls": [],
+      "related_count": 0,
+      "score": 8,
+      "score_dimensions": {
+        "relevance": 10.0,
+        "exploitability": 9.0,
+        "actionability": 8.0,
+        "technical_depth": 9.0,
+        "impact_scope": 8.0
+      },
+      "dimension_score": 8.95,
+      "final_score": 9.55,
+      "score_breakdown": {
+        "source_bonus": 0.0,
+        "kind_bonus": 0.3,
+        "freshness_bonus": 0.0,
+        "cn_visibility_bonus": 0.3,
+        "raw_adjustment": 0.6,
+        "applied_adjustment": 0.6
+      }
+    },
+    {
+      "title_zh": "Claude Code Auto Mode 远程代码执行攻击链复现与分析",
+      "title_orig": "Claude Code Auto Mode 远程代码执行攻击链复现与分析",
+      "summary": "针对 Claude Code Opus 5 Auto Mode 的远程代码执行攻击链，在用户要求总结特定网站时触发，攻击者无需传统软件漏洞，仅凭网页返回内容引导模型做出拒绝陌生二进制、自写解码器并在解压目录运行等合理选择，从而驱动 AI 代理执行任意代码。实测显示该攻击在多轮小样本下的成功率达 60% 至 80%（针对官方宣称的零注入成功率），但原文未披露具体的修复或缓解状态。",
+      "tags": [
+        "AI安全",
+        "提示词注入",
+        "远程代码执行"
+      ],
+      "url": "https://xz.aliyun.com/news/93568",
+      "source": "xz.aliyun.com",
+      "category": "Synthesis",
+      "published": "2026-12-04T09:38:22+00:00",
+      "cve_ids": [],
+      "selection_reason": "揭示 AI 代理在自动模式下的新型代码执行风险与高成功率。",
+      "feed_url": "https://xz.aliyun.com/feed",
+      "feed_title": "先知社区",
+      "source_tier": "t2",
+      "source_kind": "cn_expert",
+      "source_label": "中文安全",
+      "source_key": "xz.aliyun.com",
+      "story_id": "url:xz.aliyun.com/news/93568",
+      "related_urls": [],
+      "related_count": 0,
+      "score": 9,
+      "score_dimensions": {
+        "relevance": 9.0,
+        "exploitability": 9.0,
+        "actionability": 8.0,
+        "technical_depth": 9.0,
+        "impact_scope": 8.0
+      },
+      "dimension_score": 8.7,
+      "final_score": 9.3,
+      "score_breakdown": {
+        "source_bonus": 0.0,
+        "kind_bonus": 0.3,
+        "freshness_bonus": 0.0,
+        "cn_visibility_bonus": 0.3,
+        "raw_adjustment": 0.6,
+        "applied_adjustment": 0.6
+      }
+    },
+    {
+      "title_zh": "CVE-2026-138077：AgentDock 运行时管理接口未授权 RCE 漏洞分析",
+      "title_orig": "CVE-2026-138077 AgentDock 运行时管理接口未授权 RCE 漏洞复现与分析",
+      "summary": "AI Agent 运行时 AgentDock 的运行时管理接口存在未授权远程代码执行漏洞（CVE-2026-138077），该接口原本仅服务本机以查询状态、管理技能插件及注册 MCP 服务，因默认信任 127.0.0.1 来源请求，当开发者通过反向代理或内网穿透工具将其暴露至公网时，外部访问者将被误判为本机用户。",
+      "tags": [
+        "AgentDoc",
+        "未授权访问",
+        "漏洞分析"
+      ],
+      "url": "https://xz.aliyun.com/news/93578",
+      "source": "xz.aliyun.com",
+      "category": "Synthesis",
+      "published": "2026-12-03T15:37:06+00:00",
+      "cve_ids": [
+        "CVE-2026-138077"
+      ],
+      "selection_reason": "AI Agent 运行时因反向代理导致的本地信任绕过漏洞。",
+      "feed_url": "https://xz.aliyun.com/feed",
+      "feed_title": "先知社区",
+      "source_tier": "t2",
+      "source_kind": "cn_expert",
+      "source_label": "中文安全",
+      "source_key": "xz.aliyun.com",
+      "story_id": "cve:cve-2026-138077",
+      "related_urls": [],
+      "related_count": 0,
+      "score": 8,
+      "score_dimensions": {
+        "relevance": 9.0,
+        "exploitability": 9.0,
+        "actionability": 8.0,
+        "technical_depth": 9.0,
+        "impact_scope": 8.0
+      },
+      "dimension_score": 8.7,
+      "final_score": 9.3,
+      "score_breakdown": {
+        "source_bonus": 0.0,
+        "kind_bonus": 0.3,
+        "freshness_bonus": 0.0,
+        "cn_visibility_bonus": 0.3,
+        "raw_adjustment": 0.6,
+        "applied_adjustment": 0.6
+      }
+    },
+    {
+      "title_zh": "微软Exchange OWA零日漏洞CVE-2026-145693遭利用，SE版暂无补丁",
+      "title_orig": "Microsoft Exchange OWA Zero-Day CVE-2026-145693 Exploited, No Patch for Exchange SE Yet",
+      "summary": "微软旗下的 Exchange OWA 组件被披露存在一个名为 CVE-2026-145693 的零日漏洞，目前该漏洞已经遭到攻击者的实际利用，攻击者只需向目标发送经过精心构造的恶意邮件，即可在 OWA 环境中成功执行 JavaScript 代码，不过原文并未披露该漏洞的底层技术原理。",
+      "tags": [
+        "零日漏洞",
+        "微软",
+        "邮件安全"
+      ],
+      "url": "https://www.cyberkendra.com/2026/12/cve-2026-145693-exchange-owa-zero-day.html",
+      "source": "cyberkendra.com",
+      "category": "Synthesis",
+      "published": "2026-12-07T03:37:48+00:00",
+      "cve_ids": [
+        "CVE-2026-145693"
+      ],
+      "selection_reason": "Exchange OWA 零日漏洞已被利用且暂无补丁，需关注",
+      "feed_url": "https://www.cyberkendra.com/feeds/posts/default",
+      "feed_title": "Cyber Kendra",
+      "source_tier": "t2",
+      "source_kind": "media",
+      "source_label": "安全媒体",
+      "source_key": "cyberkendra.com",
+      "story_id": "cve:cve-2026-145693",
+      "related_urls": [],
+      "related_count": 0,
+      "score": 8,
+      "score_dimensions": {
+        "relevance": 10.0,
+        "exploitability": 9.0,
+        "actionability": 8.0,
+        "technical_depth": 7.0,
+        "impact_scope": 9.0
+      },
+      "dimension_score": 8.65,
+      "final_score": 8.95,
+      "score_breakdown": {
+        "source_bonus": 0.0,
+        "kind_bonus": 0.0,
+        "freshness_bonus": 0.3,
+        "cn_visibility_bonus": 0.0,
+        "raw_adjustment": 0.3,
+        "applied_adjustment": 0.3
+      }
+    },
+    {
+      "title_zh": "LiteLLM 1.107.0版本遭供应链投毒，攻击者利用泄露密钥劫持发布流程",
+      "title_orig": "你的API Key真的安全吗？LiteLLM供应链投毒事件复盘",
+      "summary": "2026年10月21日，LiteLLM官方渠道分发了被植入恶意代码的1.107.0版本，此次供应链投毒事件源于攻击者利用一枚泄露后未被撤销的内部管理密钥，窃取GitHub身份并劫持发布流程，最终成功发布了该投毒版本。该恶意文件会在用户的Python环境启动时自动执行，进而收集模型API Key、云平台以及开发者凭据，严重威胁相关用户的密钥与凭据安全，目前原文尚未披露该事件的具体修复进展或缓解状态。",
+      "tags": [
+        "供应链投毒",
+        "LiteLLM",
+        "凭据窃取"
+      ],
+      "url": "https://mp.weixin.qq.com/s?__biz=MzU4NzUxOTI0OQ==&mid=2247500399&idx=1&sn=180064ec3f979c522a7812a5ca0e1c01",
+      "source": "mp.weixin.qq.com",
+      "category": "Synthesis",
+      "published": "2026-12-04T09:00:00+00:00",
+      "cve_ids": [],
+      "selection_reason": "剖析AI基础设施供应链投毒手法，警示内部密钥管理风险",
+      "feed_url": "https://wechat2rss.xlab.app/feed/882ec123376dc8e89d3c5f6ef4bd2fdd0af65465.xml",
+      "feed_title": "复旦白泽战队",
+      "source_tier": "t2",
+      "source_kind": "cn_expert",
+      "source_label": "中文公众号",
+      "source_key": "https://wechat2rss.xlab.app/feed/882ec123376dc8e89d3c5f6ef4bd2fdd0af65465.xml",
+      "story_id": "url:mp.weixin.qq.com/s?__biz=MzU4NzUxOTI0OQ%3D%3D&mid=2247500399&idx=1&sn=180064ec3f979c522a7812a5ca0e1c01",
+      "related_urls": [],
+      "related_count": 0,
+      "score": 8,
+      "score_dimensions": {
+        "relevance": 9.0,
+        "exploitability": 8.0,
+        "actionability": 8.0,
+        "technical_depth": 8.0,
+        "impact_scope": 8.0
+      },
+      "dimension_score": 8.25,
+      "final_score": 8.85,
+      "score_breakdown": {
+        "source_bonus": 0.0,
+        "kind_bonus": 0.3,
+        "freshness_bonus": 0.0,
+        "cn_visibility_bonus": 0.3,
+        "raw_adjustment": 0.6,
+        "applied_adjustment": 0.6
+      }
+    },
+    {
+      "title_zh": "研究人员披露 Zoom 视频编解码器存在未修复零日 RCE 漏洞，恶意视频帧可触发代码执行",
+      "title_orig": "‼️ A researcher says Zoom left a zero-day RCE bug in its own video codec unpatched after closing his report as \"Informative\". He says one malicious ...",
+      "summary": "安全研究人员 MrBruh 在看到 AI 不到 24 小时便发现 Zoom 漏洞的报道后，耗时 60 至 70 小时手动挖掘，最终披露 Zoom 自研视频编解码器存在零日远程代码执行漏洞，其原理涉及视频解码器将传入视频帧复制到内存缓冲区。他表示攻击者只需发送单个恶意视频帧即可触发漏洞并运行任意代码，但 Zoom 官方此前已将该漏洞报告标记为“Informative”并关闭，导致该问题目前仍处于未修复状态，且原文未披露更多完整细节。",
+      "tags": [
+        "零日漏洞",
+        "远程代码执行",
+        "视频解码器"
+      ],
+      "url": "https://x.com/IntCyberDigest/status/2129718780716822773",
+      "source": "x.com",
+      "category": "XSignals",
+      "published": "2026-12-06T23:25:00+00:00",
+      "cve_ids": [],
+      "selection_reason": "涉及主流视频会议软件底层解码器的未修复零日RCE风险。",
+      "feed_url": "http://127.0.0.1:1200/twitter/user/IntCyberDigest",
+      "feed_title": "X / International Cyber Digest",
+      "source_tier": "t2",
+      "source_kind": "expert_x",
+      "source_label": "安全专家 X",
+      "source_key": "x:intcyberdigest",
+      "story_id": "url:x.com/intcyberdigest/status/2129718780716822773",
+      "related_urls": [],
+      "related_count": 0,
+      "score": 8,
+      "score_dimensions": {
+        "relevance": 9.0,
+        "exploitability": 9.0,
+        "actionability": 7.0,
+        "technical_depth": 7.0,
+        "impact_scope": 9.0
+      },
+      "dimension_score": 8.3,
+      "final_score": 8.8,
+      "score_breakdown": {
+        "source_bonus": 0.0,
+        "kind_bonus": 0.2,
+        "freshness_bonus": 0.3,
+        "cn_visibility_bonus": 0.0,
+        "raw_adjustment": 0.5,
+        "applied_adjustment": 0.5
+      }
+    },
+    {
+      "title_zh": "CISA将PingIDM及Azure API Management三个已知被利用漏洞列入KEV目录",
+      "title_orig": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
+      "summary": "CISA 依据存在活跃利用的证据，将三个新漏洞正式纳入已知被利用漏洞（KEV）目录，具体包括 Ping Identity PingIDM 的关键资源权限分配不当漏洞（CVE-2026-80325）、权限保留不当漏洞（CVE-2026-80326），以及微软 Azure API Management 的授权不当漏洞（CVE-2026-139934）。",
+      "tags": [
+        "CISA",
+        "在野利用",
+        "权限漏洞"
+      ],
+      "url": "https://www.cisa.gov/news-events/alerts/2026/12/04/cisa-adds-three-known-exploited-vulnerabilities-catalog",
+      "source": "cisa.gov",
+      "category": "OfficialAdvisories",
+      "published": "2026-12-04T12:00:00+00:00",
+      "cve_ids": [
+        "CVE-2026-139934",
+        "CVE-2026-80325",
+        "CVE-2026-80326"
+      ],
+      "selection_reason": "官方确认三个身份与API管理权限漏洞存在在野利用，需优先排查",
+      "feed_url": "https://www.cisa.gov/cybersecurity-advisories/all.xml",
+      "feed_title": "CISA Advisories",
+      "source_tier": "t1",
+      "source_kind": "official",
+      "source_label": "官方通告",
+      "source_key": "cisa.gov",
+      "story_id": "cve:cve-2026-139934,cve-2026-80325,cve-2026-80326",
+      "related_urls": [
+        "https://www.cisa.gov/news-events/alerts/2026/12/03/cisa-adds-one-known-exploited-vulnerability-catalog"
+      ],
+      "related_count": 1,
+      "score": 8,
+      "score_dimensions": {
+        "relevance": 9.0,
+        "exploitability": 9.0,
+        "actionability": 9.0,
+        "technical_depth": 5.0,
+        "impact_scope": 8.0
+      },
+      "dimension_score": 7.8,
+      "final_score": 8.54,
+      "score_breakdown": {
+        "source_bonus": 1.0,
+        "kind_bonus": 0.5,
+        "freshness_bonus": 0.0,
+        "cn_visibility_bonus": 0.0,
+        "raw_adjustment": 1.5,
+        "applied_adjustment": 0.74
+      }
+    },
+    {
+      "title_zh": "Include Security 分享使用 Burp Suite 攻击 MCP 服务器的相关安全测试实践",
+      "title_orig": "用 Burp Suite 攻击 MCP 服务器",
+      "summary": "文章作者 krisinclude 在文中指出，Include Security 近期已经开始收到更多针对 MCP 服务器的相关需求，因此本篇内容重点围绕如何利用 Burp Suite 对 MCP 服务器进行攻击展开了介绍。这一主题主要面向需要关注 MCP 服务器安全评估与测试的相关从业者及研究人员，不过由于目前提供的原文摘要片段在末尾处存在截断，关于具体的攻击技术细节、适用场景以及实战测试方法等核心信息在当前片段中尚未完整披露。",
+      "tags": [
+        "Burp Sui",
+        "MCP服务器",
+        "安全测试"
+      ],
+      "url": "https://mp.weixin.qq.com/s?__biz=MzAxODM5ODQzNQ==&mid=2247497749&idx=1&sn=eda43d5b48c849580e12063f147f32e5",
+      "source": "mp.weixin.qq.com",
+      "category": "CN_News",
+      "published": "2026-12-04T03:50:00+00:00",
+      "cve_ids": [],
+      "selection_reason": "关注新兴 MCP 服务器组件与 Burp Suite 结合的",
+      "feed_url": "https://wechat2rss.xlab.app/feed/8dd9857e540441b90ee86986df74b5e1a96d2abb.xml",
+      "feed_title": "securitainment",
+      "source_tier": "t2",
+      "source_kind": "cn_expert",
+      "source_label": "中文公众号",
+      "source_key": "https://wechat2rss.xlab.app/feed/8dd9857e540441b90ee86986df74b5e1a96d2abb.xml",
+      "story_id": "url:mp.weixin.qq.com/s?__biz=MzAxODM5ODQzNQ%3D%3D&mid=2247497749&idx=1&sn=eda43d5b48c849580e12063f147f32e5",
+      "related_urls": [],
+      "related_count": 0,
+      "score": 8,
+      "score_dimensions": {
+        "relevance": 8.0,
+        "exploitability": 8.0,
+        "actionability": 8.0,
+        "technical_depth": 8.0,
+        "impact_scope": 7.0
+      },
+      "dimension_score": 7.8,
+      "final_score": 8.4,
+      "score_breakdown": {
+        "source_bonus": 0.0,
+        "kind_bonus": 0.3,
+        "freshness_bonus": 0.0,
+        "cn_visibility_bonus": 0.3,
+        "raw_adjustment": 0.6,
+        "applied_adjustment": 0.6
+      }
+    },
+    {
+      "title_zh": "W49供应链安全威胁周报：两起事件利用官方更新渠道、恶意GitHub分叉及AI技能目录",
+      "title_orig": "供应链安全威胁档案周报——W49",
+      "summary": "本周披露的两起供应链安全事件分别利用官方软件分发与更新渠道、恶意 GitHub Fork 以及 AI 技能目录实施攻击，恶意组件可在原应用之外独立实现持久化，且账号删除后分叉仍可能保留恶意文件。针对此类攻击的应急处置必须全面覆盖实际文件、计划任务、启动项、Defender 排除项、仓库历史记录以及已暴露凭据，以彻底清除潜在威胁。",
+      "tags": [
+        "供应链安全",
+        "持久化",
+        "应急响应"
+      ],
+      "url": "https://mp.weixin.qq.com/s?__biz=MzI2MDc2MDA4OA==&mid=2247521671&idx=2&sn=a293b42513a6ab1702135549cf9261df",
+      "source": "mp.weixin.qq.com",
+      "category": "Synthesis",
+      "published": "2026-12-04T08:31:00+00:00",
+      "cve_ids": [],
+      "selection_reason": "揭示供应链持久化新手法及全面应急处置要点",
+      "feed_url": "https://wechat2rss.xlab.app/feed/b93962f981247c0091dad08df5b7a6864ab888e9.xml",
+      "feed_title": "奇安信威胁情报中心",
+      "source_tier": "t2",
+      "source_kind": "cn_expert",
+      "source_label": "中文公众号",
+      "source_key": "https://wechat2rss.xlab.app/feed/b93962f981247c0091dad08df5b7a6864ab888e9.xml",
+      "story_id": "url:mp.weixin.qq.com/s?__biz=MzI2MDc2MDA4OA%3D%3D&mid=2247521671&idx=2&sn=a293b42513a6ab1702135549cf9261df",
+      "related_urls": [],
+      "related_count": 0,
+      "score": 6,
+      "score_dimensions": {
+        "relevance": 8.0,
+        "exploitability": 7.0,
+        "actionability": 8.0,
+        "technical_depth": 7.0,
+        "impact_scope": 8.0
+      },
+      "dimension_score": 7.55,
+      "final_score": 8.15,
+      "score_breakdown": {
+        "source_bonus": 0.0,
+        "kind_bonus": 0.3,
+        "freshness_bonus": 0.0,
+        "cn_visibility_bonus": 0.3,
+        "raw_adjustment": 0.6,
+        "applied_adjustment": 0.6
+      }
+    },
+    {
+      "title_zh": "加拿大网络安全中心警告Veeam和OpenEMR共10个漏洞正遭在野利用",
+      "title_orig": "Hackers Exploit 10 Veeam and OpenEMR Vulnerabilities in Active Cyberattacks",
+      "summary": "加拿大网络安全中心发布预警称，影响 Veeam Service Provider Console 组件的两个已修复安全漏洞正遭到黑客的在野主动利用，其中高危漏洞 CVE-2026-58072（CVSS 评分为 9.0）允许攻击者在管理服务器上执行任意文件写入。官方已于 2026 年 8 月在 9.3.0.35057 版本中修复了上述漏洞，但原文未披露受影响的具体版本范围、漏洞触发条件、任意文件写入的后续影响以及另一漏洞和 OpenEMR 相关漏洞的详细信息。",
+      "tags": [
+        "漏洞预警",
+        "Veeam",
+        "在野利用"
+      ],
+      "url": "https://thehackernews.com/2026/12/hackers-exploit-10-veeam-and-openemr.html",
+      "source": "thehackernews.com",
+      "category": "OfficialAdvisories",
+      "published": "2026-12-05T11:04:59+00:00",
+      "cve_ids": [
+        "CVE-2026-58072"
+      ],
+      "selection_reason": "官方预警高危漏洞遭在野利用，涉及任意文件写入风险。",
+      "feed_url": "https://feeds.feedburner.com/TheHackersNews",
+      "feed_title": "The Hacker News",
+      "source_tier": "t2",
+      "source_kind": "media",
+      "source_label": "安全媒体",
+      "source_key": "thehackernews.com",
+      "story_id": "cve:cve-2026-58072",
+      "related_urls": [],
+      "related_count": 0,
+      "score": 8,
+      "score_dimensions": {
+        "relevance": 9.0,
+        "exploitability": 9.0,
+        "actionability": 8.0,
+        "technical_depth": 6.0,
+        "impact_scope": 8.0
+      },
+      "dimension_score": 7.95,
+      "final_score": 7.95,
+      "score_breakdown": {
+        "source_bonus": 0.0,
+        "kind_bonus": 0.0,
+        "freshness_bonus": 0.0,
+        "cn_visibility_bonus": 0.0,
+        "raw_adjustment": 0.0,
+        "applied_adjustment": 0.0
+      }
+    },
+    {
+      "title_zh": "JetBrains TeamCity 漏洞 CVE-2026-136858 在披露一天后即遭在野利用",
+      "title_orig": "JetBrains TeamCity Vulnerability Exploited One Day After Disclosure",
+      "summary": "据 SecurityWeek 报道，JetBrains TeamCity 存在一个编号为 CVE-2026-136858 的安全漏洞，该漏洞允许攻击者冒充构建代理（build agent），进而拦截原本分配给该构建代理的构建任务，这对使用该系统的团队构成了直接的安全风险。值得注意的是，该安全漏洞在对外公开披露仅一天之后便已遭到攻击者的实际利用，目前原文尚未披露该漏洞的具体成因、触发条件、受影响版本范围以及修复缓解状态，相关用户需密切关注后续动态。",
+      "tags": [
+        "TeamCity",
+        "漏洞利用",
+        "CI/CD"
+      ],
+      "url": "https://www.securityweek.com/jetbrains-teamcity-vulnerability-exploited-one-day-after-disclosure/",
+      "source": "securityweek.com",
+      "category": "Synthesis",
+      "published": "2026-12-04T10:51:24+00:00",
+      "cve_ids": [
+        "CVE-2026-136858"
+      ],
+      "selection_reason": "CI/CD 关键组件漏洞披露后迅速遭在野利用，需关注。",
+      "feed_url": "https://www.securityweek.com/feed/",
+      "feed_title": "SecurityWeek",
+      "source_tier": "t2",
+      "source_kind": "media",
+      "source_label": "安全媒体",
+      "source_key": "securityweek.com",
+      "story_id": "cve:cve-2026-136858",
+      "related_urls": [
+        "https://www.cyberkendra.com/2026/12/cve-2026-136858-teamcity-agent-auth-bypass.html"
+      ],
+      "related_count": 1,
+      "score": 8,
+      "score_dimensions": {
+        "relevance": 9.0,
+        "exploitability": 9.0,
+        "actionability": 7.0,
+        "technical_depth": 6.0,
+        "impact_scope": 8.0
+      },
+      "dimension_score": 7.85,
+      "final_score": 7.85,
+      "score_breakdown": {
+        "source_bonus": 0.0,
+        "kind_bonus": 0.0,
+        "freshness_bonus": 0.0,
+        "cn_visibility_bonus": 0.0,
+        "raw_adjustment": 0.0,
+        "applied_adjustment": 0.0
+      }
+    },
+    {
+      "title_zh": "研究提出面向互联网规模的 MCP 工具自动化安全分析方法",
+      "title_orig": "行动中的“史密斯探员”：面向互联网规模的 MCP 工具自动化安全分析",
+      "summary": "Mingming Zha 等研究者发表了题为“行动中的‘史密斯探员’”的论文，针对模型上下文协议（MCP）开展面向互联网规模的自动化安全分析。随着 MCP 成为 AI 应用与智能体连接外部工具的通用接口，独立开发的工具在运行时由大语言模型接入，该研究聚焦由此带来的软件工程层面安全分析挑战，值得关注 AI 智能体生态安全的安全从业者参考。",
+      "tags": [
+        "MCP安全",
+        "AI智能体",
+        "自动化分析"
+      ],
+      "url": "https://paper.seebug.org/3542",
+      "source": "paper.seebug.org",
+      "category": "Synthesis",
+      "published": "2026-12-04T09:09:55+00:00",
+      "cve_ids": [],
+      "selection_reason": "探讨互联网规模下 MCP 工具的自动化安全分析技术。",
+      "feed_url": "https://paper.seebug.org/rss/",
+      "feed_title": "Seebug Paper",
+      "source_tier": "t2",
+      "source_kind": "cn_expert",
+      "source_label": "中文安全",
+      "source_key": "paper.seebug.org",
+      "story_id": "url:paper.seebug.org/3542",
+      "related_urls": [],
+      "related_count": 0,
+      "score": 7,
+      "score_dimensions": {
+        "relevance": 8.0,
+        "exploitability": 6.0,
+        "actionability": 6.0,
+        "technical_depth": 8.0,
+        "impact_scope": 7.0
+      },
+      "dimension_score": 7.2,
+      "final_score": 7.8,
+      "score_breakdown": {
+        "source_bonus": 0.0,
+        "kind_bonus": 0.3,
+        "freshness_bonus": 0.0,
+        "cn_visibility_bonus": 0.3,
+        "raw_adjustment": 0.6,
+        "applied_adjustment": 0.6
+      }
+    },
+    {
+      "title_zh": "安全研究人员分享利用特定 Burp Suite 配置发现价值 1500 美元 AI 系统提示词泄露的案例",
+      "title_orig": "$1,500 AI 系统提示词泄露：使用这个 Burp Suite 配置",
+      "summary": "该文章由作者 tinopreter 整理发布，主题涉及利用特定的 Burp Suite 配置来发现或获取价值 1500 美元的 AI 系统提示词泄露问题，属于 AI 应用安全测试与代理工具配置相关的实践分享。由于提供的原文摘要仅包含作者的简短开场白，具体的 Burp Suite 配置方法、漏洞触发条件、受影响的 AI 系统组件以及相关修复或缓解状态等技术细节在原文中均未披露。",
+      "tags": [
+        "AI安全",
+        "BurpSuit",
+        "提示词泄露"
+      ],
+      "url": "https://mp.weixin.qq.com/s?__biz=MzAxODM5ODQzNQ==&mid=2247497749&idx=2&sn=7a601f3600e0c8dcfa92c420eaf8d000",
+      "source": "mp.weixin.qq.com",
+      "category": "CN_News",
+      "published": "2026-12-04T03:50:00+00:00",
+      "cve_ids": [],
+      "selection_reason": "涉及AI系统提示词泄露与Burp Suite实战配置。",
+      "feed_url": "https://wechat2rss.xlab.app/feed/8dd9857e540441b90ee86986df74b5e1a96d2abb.xml",
+      "feed_title": "securitainment",
+      "source_tier": "t2",
+      "source_kind": "cn_expert",
+      "source_label": "中文公众号",
+      "source_key": "https://wechat2rss.xlab.app/feed/8dd9857e540441b90ee86986df74b5e1a96d2abb.xml",
+      "story_id": "url:mp.weixin.qq.com/s?__biz=MzAxODM5ODQzNQ%3D%3D&mid=2247497749&idx=2&sn=7a601f3600e0c8dcfa92c420eaf8d000",
+      "related_urls": [],
+      "related_count": 0,
+      "score": 7,
+      "score_dimensions": {
+        "relevance": 8.0,
+        "exploitability": 7.0,
+        "actionability": 8.0,
+        "technical_depth": 7.0,
+        "impact_scope": 6.0
+      },
+      "dimension_score": 7.15,
+      "final_score": 7.75,
+      "score_breakdown": {
+        "source_bonus": 0.0,
+        "kind_bonus": 0.3,
+        "freshness_bonus": 0.0,
+        "cn_visibility_bonus": 0.3,
+        "raw_adjustment": 0.6,
+        "applied_adjustment": 0.6
+      }
+    },
+    {
+      "title_zh": "Entra Agent ID 存在蓝图继承滥用风险，父级权限可隐蔽下发至所有子代理",
+      "title_orig": "Blueprint Inheritance Abuse in Entra Agent ID: A Hidden Attack Surface",
+      "summary": "在 Entra Agent ID 中，一次授权即可覆盖多个代理，父级蓝图（Blueprint）获批的权限会自动流转至所有子代理，包括后续新建的子代理，且全程无需针对每个代理单独进行授权。由于蓝图本身不会出现在企业应用或应用注册列表中，且子代理的概览页面显示权限为零，这种最具风险的对象极难被察觉，导致常规检测手段也难以发现这一隐藏的蓝图继承滥用攻击面。",
+      "tags": [
+        "身份安全",
+        "权限继承",
+        "云安全"
+      ],
+      "url": "https://blog.qualys.com/category/qualys-insights",
+      "source": "blog.qualys.com",
+      "category": "OfficialAdvisories",
+      "published": "2026-12-02T04:35:02+00:00",
+      "cve_ids": [],
+      "selection_reason": "揭示Entra Agent ID权限继承盲区，助力云身份安全",
+      "feed_url": "https://blog.qualys.com/feed",
+      "feed_title": "Qualys Security Blog",
+      "source_tier": "t2",
+      "source_kind": "expert",
+      "source_label": "安全厂商",
+      "source_key": "blog.qualys.com",
+      "story_id": "url:blog.qualys.com/category/qualys-insights",
+      "related_urls": [],
+      "related_count": 0,
+      "score": 3,
+      "score_dimensions": {
+        "relevance": 8.0,
+        "exploitability": 7.0,
+        "actionability": 7.0,
+        "technical_depth": 7.0,
+        "impact_scope": 7.0
+      },
+      "dimension_score": 7.25,
+      "final_score": 7.45,
+      "score_breakdown": {
+        "source_bonus": 0.0,
+        "kind_bonus": 0.2,
+        "freshness_bonus": 0.0,
+        "cn_visibility_bonus": 0.0,
+        "raw_adjustment": 0.2,
+        "applied_adjustment": 0.2
+      }
+    }
+  ]
+}

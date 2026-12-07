@@ -1,0 +1,2314 @@
+{
+  "date": "2026-12-07",
+  "boards": {
+    "security": {
+      "display_name": "安全",
+      "items": [
+        {
+          "title_zh": "FineReport FVS大屏插件被曝存在未授权远程代码执行漏洞，官方已发布引擎与插件升级修复方案",
+          "title_orig": "FineReport报表最新插件RCE漏洞复现及分析",
+          "summary": "FineReport 11.5.15 版本的 FVS 大屏插件在复用包导入链路上存在鉴权绕过与远程代码执行漏洞，因模板判定组件将归一化后为空的 tplPath 当作匿名模板直接放行，导致未授权请求可上传并应用 .mfvs 复用包。攻击者可利用包内可控字段分别触发 H2 JDBC、WEB-INF 文件写入及模板反射实例化三处代码执行出口，目前需同时升级引擎至 11.5.16 与插件至 4.15.0 进行修复。",
+          "tags": [
+            "FineRepo",
+            "未授权RCE",
+            "漏洞分析"
+          ],
+          "url": "https://xz.aliyun.com/news/93537",
+          "source": "xz.aliyun.com",
+          "category": "Synthesis",
+          "published": "2026-12-03T09:34:12+00:00",
+          "cve_ids": [],
+          "selection_reason": "剖析FineReport大屏插件未授权RCE链路与三处执行出",
+          "feed_url": "https://xz.aliyun.com/feed",
+          "feed_title": "先知社区",
+          "source_tier": "t2",
+          "source_kind": "cn_expert",
+          "source_label": "中文安全",
+          "source_key": "xz.aliyun.com",
+          "story_id": "url:xz.aliyun.com/news/93537",
+          "related_urls": [],
+          "related_count": 0,
+          "score": 8,
+          "score_dimensions": {
+            "relevance": 10.0,
+            "exploitability": 9.0,
+            "actionability": 9.0,
+            "technical_depth": 9.0,
+            "impact_scope": 8.0
+          },
+          "dimension_score": 9.05,
+          "final_score": 9.65,
+          "score_breakdown": {
+            "source_bonus": 0.0,
+            "kind_bonus": 0.3,
+            "freshness_bonus": 0.0,
+            "cn_visibility_bonus": 0.3,
+            "raw_adjustment": 0.6,
+            "applied_adjustment": 0.6
+          }
+        },
+        {
+          "title_zh": "HFS 存在会话伪造与远程代码执行漏洞 CVE-2026-61500，源于不安全随机数",
+          "title_orig": "CVE-2026-61500 HFS Math.random() 状态恢复与会话伪造 RCE 漏洞分析",
+          "summary": "针对 HFS 的安全漏洞 CVE-2026-61500 的根因在于其会话签名密钥使用了非密码学安全的 Math.random()，同时登录接口会对外泄露同一生成器的输出，这使得未授权攻击者能够据此恢复密钥并伪造管理员会话。在启用 server_code 的情况下，攻击者还可进一步实现远程代码执行，目前相关分析已结合 CVE 记录、CISA KEV 通报、GreyNoise 在野报告及官方修复提交等公开材料，但原文未披露具体的受影响版本与修复版本信息。",
+          "tags": [
+            "漏洞分析",
+            "会话伪造",
+            "远程代码执行"
+          ],
+          "url": "https://xz.aliyun.com/news/93569",
+          "source": "xz.aliyun.com",
+          "category": "Synthesis",
+          "published": "2026-12-03T14:58:47+00:00",
+          "cve_ids": [
+            "CVE-2026-61500"
+          ],
+          "selection_reason": "剖析随机数泄露导致的会话伪造与远程代码执行技术细节",
+          "feed_url": "https://xz.aliyun.com/feed",
+          "feed_title": "先知社区",
+          "source_tier": "t2",
+          "source_kind": "cn_expert",
+          "source_label": "中文安全",
+          "source_key": "xz.aliyun.com",
+          "story_id": "cve:cve-2026-61500",
+          "related_urls": [],
+          "related_count": 0,
+          "score": 8,
+          "score_dimensions": {
+            "relevance": 10.0,
+            "exploitability": 9.0,
+            "actionability": 8.0,
+            "technical_depth": 9.0,
+            "impact_scope": 8.0
+          },
+          "dimension_score": 8.95,
+          "final_score": 9.55,
+          "score_breakdown": {
+            "source_bonus": 0.0,
+            "kind_bonus": 0.3,
+            "freshness_bonus": 0.0,
+            "cn_visibility_bonus": 0.3,
+            "raw_adjustment": 0.6,
+            "applied_adjustment": 0.6
+          }
+        },
+        {
+          "title_zh": "Claude Code Auto Mode 远程代码执行攻击链复现与分析",
+          "title_orig": "Claude Code Auto Mode 远程代码执行攻击链复现与分析",
+          "summary": "针对 Claude Code Opus 5 Auto Mode 的远程代码执行攻击链，在用户要求总结特定网站时触发，攻击者无需传统软件漏洞，仅凭网页返回内容引导模型做出拒绝陌生二进制、自写解码器并在解压目录运行等合理选择，从而驱动 AI 代理执行任意代码。实测显示该攻击在多轮小样本下的成功率达 60% 至 80%（针对官方宣称的零注入成功率），但原文未披露具体的修复或缓解状态。",
+          "tags": [
+            "AI安全",
+            "提示词注入",
+            "远程代码执行"
+          ],
+          "url": "https://xz.aliyun.com/news/93568",
+          "source": "xz.aliyun.com",
+          "category": "Synthesis",
+          "published": "2026-12-04T09:38:22+00:00",
+          "cve_ids": [],
+          "selection_reason": "揭示 AI 代理在自动模式下的新型代码执行风险与高成功率。",
+          "feed_url": "https://xz.aliyun.com/feed",
+          "feed_title": "先知社区",
+          "source_tier": "t2",
+          "source_kind": "cn_expert",
+          "source_label": "中文安全",
+          "source_key": "xz.aliyun.com",
+          "story_id": "url:xz.aliyun.com/news/93568",
+          "related_urls": [],
+          "related_count": 0,
+          "score": 9,
+          "score_dimensions": {
+            "relevance": 9.0,
+            "exploitability": 9.0,
+            "actionability": 8.0,
+            "technical_depth": 9.0,
+            "impact_scope": 8.0
+          },
+          "dimension_score": 8.7,
+          "final_score": 9.3,
+          "score_breakdown": {
+            "source_bonus": 0.0,
+            "kind_bonus": 0.3,
+            "freshness_bonus": 0.0,
+            "cn_visibility_bonus": 0.3,
+            "raw_adjustment": 0.6,
+            "applied_adjustment": 0.6
+          }
+        },
+        {
+          "title_zh": "CVE-2026-138077：AgentDock 运行时管理接口未授权 RCE 漏洞分析",
+          "title_orig": "CVE-2026-138077 AgentDock 运行时管理接口未授权 RCE 漏洞复现与分析",
+          "summary": "AI Agent 运行时 AgentDock 的运行时管理接口存在未授权远程代码执行漏洞（CVE-2026-138077），该接口原本仅服务本机以查询状态、管理技能插件及注册 MCP 服务，因默认信任 127.0.0.1 来源请求，当开发者通过反向代理或内网穿透工具将其暴露至公网时，外部访问者将被误判为本机用户。",
+          "tags": [
+            "AgentDoc",
+            "未授权访问",
+            "漏洞分析"
+          ],
+          "url": "https://xz.aliyun.com/news/93578",
+          "source": "xz.aliyun.com",
+          "category": "Synthesis",
+          "published": "2026-12-03T15:37:06+00:00",
+          "cve_ids": [
+            "CVE-2026-138077"
+          ],
+          "selection_reason": "AI Agent 运行时因反向代理导致的本地信任绕过漏洞。",
+          "feed_url": "https://xz.aliyun.com/feed",
+          "feed_title": "先知社区",
+          "source_tier": "t2",
+          "source_kind": "cn_expert",
+          "source_label": "中文安全",
+          "source_key": "xz.aliyun.com",
+          "story_id": "cve:cve-2026-138077",
+          "related_urls": [],
+          "related_count": 0,
+          "score": 8,
+          "score_dimensions": {
+            "relevance": 9.0,
+            "exploitability": 9.0,
+            "actionability": 8.0,
+            "technical_depth": 9.0,
+            "impact_scope": 8.0
+          },
+          "dimension_score": 8.7,
+          "final_score": 9.3,
+          "score_breakdown": {
+            "source_bonus": 0.0,
+            "kind_bonus": 0.3,
+            "freshness_bonus": 0.0,
+            "cn_visibility_bonus": 0.3,
+            "raw_adjustment": 0.6,
+            "applied_adjustment": 0.6
+          }
+        },
+        {
+          "title_zh": "微软Exchange OWA零日漏洞CVE-2026-145693遭利用，SE版暂无补丁",
+          "title_orig": "Microsoft Exchange OWA Zero-Day CVE-2026-145693 Exploited, No Patch for Exchange SE Yet",
+          "summary": "微软旗下的 Exchange OWA 组件被披露存在一个名为 CVE-2026-145693 的零日漏洞，目前该漏洞已经遭到攻击者的实际利用，攻击者只需向目标发送经过精心构造的恶意邮件，即可在 OWA 环境中成功执行 JavaScript 代码，不过原文并未披露该漏洞的底层技术原理。",
+          "tags": [
+            "零日漏洞",
+            "微软",
+            "邮件安全"
+          ],
+          "url": "https://www.cyberkendra.com/2026/12/cve-2026-145693-exchange-owa-zero-day.html",
+          "source": "cyberkendra.com",
+          "category": "Synthesis",
+          "published": "2026-12-07T03:37:48+00:00",
+          "cve_ids": [
+            "CVE-2026-145693"
+          ],
+          "selection_reason": "Exchange OWA 零日漏洞已被利用且暂无补丁，需关注",
+          "feed_url": "https://www.cyberkendra.com/feeds/posts/default",
+          "feed_title": "Cyber Kendra",
+          "source_tier": "t2",
+          "source_kind": "media",
+          "source_label": "安全媒体",
+          "source_key": "cyberkendra.com",
+          "story_id": "cve:cve-2026-145693",
+          "related_urls": [],
+          "related_count": 0,
+          "score": 8,
+          "score_dimensions": {
+            "relevance": 10.0,
+            "exploitability": 9.0,
+            "actionability": 8.0,
+            "technical_depth": 7.0,
+            "impact_scope": 9.0
+          },
+          "dimension_score": 8.65,
+          "final_score": 8.95,
+          "score_breakdown": {
+            "source_bonus": 0.0,
+            "kind_bonus": 0.0,
+            "freshness_bonus": 0.3,
+            "cn_visibility_bonus": 0.0,
+            "raw_adjustment": 0.3,
+            "applied_adjustment": 0.3
+          }
+        },
+        {
+          "title_zh": "LiteLLM 1.107.0版本遭供应链投毒，攻击者利用泄露密钥劫持发布流程",
+          "title_orig": "你的API Key真的安全吗？LiteLLM供应链投毒事件复盘",
+          "summary": "2026年10月21日，LiteLLM官方渠道分发了被植入恶意代码的1.107.0版本，此次供应链投毒事件源于攻击者利用一枚泄露后未被撤销的内部管理密钥，窃取GitHub身份并劫持发布流程，最终成功发布了该投毒版本。该恶意文件会在用户的Python环境启动时自动执行，进而收集模型API Key、云平台以及开发者凭据，严重威胁相关用户的密钥与凭据安全，目前原文尚未披露该事件的具体修复进展或缓解状态。",
+          "tags": [
+            "供应链投毒",
+            "LiteLLM",
+            "凭据窃取"
+          ],
+          "url": "https://mp.weixin.qq.com/s?__biz=MzU4NzUxOTI0OQ==&mid=2247500399&idx=1&sn=180064ec3f979c522a7812a5ca0e1c01",
+          "source": "mp.weixin.qq.com",
+          "category": "Synthesis",
+          "published": "2026-12-04T09:00:00+00:00",
+          "cve_ids": [],
+          "selection_reason": "剖析AI基础设施供应链投毒手法，警示内部密钥管理风险",
+          "feed_url": "https://wechat2rss.xlab.app/feed/882ec123376dc8e89d3c5f6ef4bd2fdd0af65465.xml",
+          "feed_title": "复旦白泽战队",
+          "source_tier": "t2",
+          "source_kind": "cn_expert",
+          "source_label": "中文公众号",
+          "source_key": "https://wechat2rss.xlab.app/feed/882ec123376dc8e89d3c5f6ef4bd2fdd0af65465.xml",
+          "story_id": "url:mp.weixin.qq.com/s?__biz=MzU4NzUxOTI0OQ%3D%3D&mid=2247500399&idx=1&sn=180064ec3f979c522a7812a5ca0e1c01",
+          "related_urls": [],
+          "related_count": 0,
+          "score": 8,
+          "score_dimensions": {
+            "relevance": 9.0,
+            "exploitability": 8.0,
+            "actionability": 8.0,
+            "technical_depth": 8.0,
+            "impact_scope": 8.0
+          },
+          "dimension_score": 8.25,
+          "final_score": 8.85,
+          "score_breakdown": {
+            "source_bonus": 0.0,
+            "kind_bonus": 0.3,
+            "freshness_bonus": 0.0,
+            "cn_visibility_bonus": 0.3,
+            "raw_adjustment": 0.6,
+            "applied_adjustment": 0.6
+          }
+        },
+        {
+          "title_zh": "研究人员披露 Zoom 视频编解码器存在未修复零日 RCE 漏洞，恶意视频帧可触发代码执行",
+          "title_orig": "‼️ A researcher says Zoom left a zero-day RCE bug in its own video codec unpatched after closing his report as \"Informative\". He says one malicious ...",
+          "summary": "安全研究人员 MrBruh 在看到 AI 不到 24 小时便发现 Zoom 漏洞的报道后，耗时 60 至 70 小时手动挖掘，最终披露 Zoom 自研视频编解码器存在零日远程代码执行漏洞，其原理涉及视频解码器将传入视频帧复制到内存缓冲区。他表示攻击者只需发送单个恶意视频帧即可触发漏洞并运行任意代码，但 Zoom 官方此前已将该漏洞报告标记为“Informative”并关闭，导致该问题目前仍处于未修复状态，且原文未披露更多完整细节。",
+          "tags": [
+            "零日漏洞",
+            "远程代码执行",
+            "视频解码器"
+          ],
+          "url": "https://x.com/IntCyberDigest/status/2129718780716822773",
+          "source": "x.com",
+          "category": "XSignals",
+          "published": "2026-12-06T23:25:00+00:00",
+          "cve_ids": [],
+          "selection_reason": "涉及主流视频会议软件底层解码器的未修复零日RCE风险。",
+          "feed_url": "http://127.0.0.1:1200/twitter/user/IntCyberDigest",
+          "feed_title": "X / International Cyber Digest",
+          "source_tier": "t2",
+          "source_kind": "expert_x",
+          "source_label": "安全专家 X",
+          "source_key": "x:intcyberdigest",
+          "story_id": "url:x.com/intcyberdigest/status/2129718780716822773",
+          "related_urls": [],
+          "related_count": 0,
+          "score": 8,
+          "score_dimensions": {
+            "relevance": 9.0,
+            "exploitability": 9.0,
+            "actionability": 7.0,
+            "technical_depth": 7.0,
+            "impact_scope": 9.0
+          },
+          "dimension_score": 8.3,
+          "final_score": 8.8,
+          "score_breakdown": {
+            "source_bonus": 0.0,
+            "kind_bonus": 0.2,
+            "freshness_bonus": 0.3,
+            "cn_visibility_bonus": 0.0,
+            "raw_adjustment": 0.5,
+            "applied_adjustment": 0.5
+          }
+        },
+        {
+          "title_zh": "CISA将PingIDM及Azure API Management三个已知被利用漏洞列入KEV目录",
+          "title_orig": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
+          "summary": "CISA 依据存在活跃利用的证据，将三个新漏洞正式纳入已知被利用漏洞（KEV）目录，具体包括 Ping Identity PingIDM 的关键资源权限分配不当漏洞（CVE-2026-80325）、权限保留不当漏洞（CVE-2026-80326），以及微软 Azure API Management 的授权不当漏洞（CVE-2026-139934）。",
+          "tags": [
+            "CISA",
+            "在野利用",
+            "权限漏洞"
+          ],
+          "url": "https://www.cisa.gov/news-events/alerts/2026/12/04/cisa-adds-three-known-exploited-vulnerabilities-catalog",
+          "source": "cisa.gov",
+          "category": "OfficialAdvisories",
+          "published": "2026-12-04T12:00:00+00:00",
+          "cve_ids": [
+            "CVE-2026-139934",
+            "CVE-2026-80325",
+            "CVE-2026-80326"
+          ],
+          "selection_reason": "官方确认三个身份与API管理权限漏洞存在在野利用，需优先排查",
+          "feed_url": "https://www.cisa.gov/cybersecurity-advisories/all.xml",
+          "feed_title": "CISA Advisories",
+          "source_tier": "t1",
+          "source_kind": "official",
+          "source_label": "官方通告",
+          "source_key": "cisa.gov",
+          "story_id": "cve:cve-2026-139934,cve-2026-80325,cve-2026-80326",
+          "related_urls": [
+            "https://www.cisa.gov/news-events/alerts/2026/12/03/cisa-adds-one-known-exploited-vulnerability-catalog"
+          ],
+          "related_count": 1,
+          "score": 8,
+          "score_dimensions": {
+            "relevance": 9.0,
+            "exploitability": 9.0,
+            "actionability": 9.0,
+            "technical_depth": 5.0,
+            "impact_scope": 8.0
+          },
+          "dimension_score": 7.8,
+          "final_score": 8.54,
+          "score_breakdown": {
+            "source_bonus": 1.0,
+            "kind_bonus": 0.5,
+            "freshness_bonus": 0.0,
+            "cn_visibility_bonus": 0.0,
+            "raw_adjustment": 1.5,
+            "applied_adjustment": 0.74
+          }
+        },
+        {
+          "title_zh": "Include Security 分享使用 Burp Suite 攻击 MCP 服务器的相关安全测试实践",
+          "title_orig": "用 Burp Suite 攻击 MCP 服务器",
+          "summary": "文章作者 krisinclude 在文中指出，Include Security 近期已经开始收到更多针对 MCP 服务器的相关需求，因此本篇内容重点围绕如何利用 Burp Suite 对 MCP 服务器进行攻击展开了介绍。这一主题主要面向需要关注 MCP 服务器安全评估与测试的相关从业者及研究人员，不过由于目前提供的原文摘要片段在末尾处存在截断，关于具体的攻击技术细节、适用场景以及实战测试方法等核心信息在当前片段中尚未完整披露。",
+          "tags": [
+            "Burp Sui",
+            "MCP服务器",
+            "安全测试"
+          ],
+          "url": "https://mp.weixin.qq.com/s?__biz=MzAxODM5ODQzNQ==&mid=2247497749&idx=1&sn=eda43d5b48c849580e12063f147f32e5",
+          "source": "mp.weixin.qq.com",
+          "category": "CN_News",
+          "published": "2026-12-04T03:50:00+00:00",
+          "cve_ids": [],
+          "selection_reason": "关注新兴 MCP 服务器组件与 Burp Suite 结合的",
+          "feed_url": "https://wechat2rss.xlab.app/feed/8dd9857e540441b90ee86986df74b5e1a96d2abb.xml",
+          "feed_title": "securitainment",
+          "source_tier": "t2",
+          "source_kind": "cn_expert",
+          "source_label": "中文公众号",
+          "source_key": "https://wechat2rss.xlab.app/feed/8dd9857e540441b90ee86986df74b5e1a96d2abb.xml",
+          "story_id": "url:mp.weixin.qq.com/s?__biz=MzAxODM5ODQzNQ%3D%3D&mid=2247497749&idx=1&sn=eda43d5b48c849580e12063f147f32e5",
+          "related_urls": [],
+          "related_count": 0,
+          "score": 8,
+          "score_dimensions": {
+            "relevance": 8.0,
+            "exploitability": 8.0,
+            "actionability": 8.0,
+            "technical_depth": 8.0,
+            "impact_scope": 7.0
+          },
+          "dimension_score": 7.8,
+          "final_score": 8.4,
+          "score_breakdown": {
+            "source_bonus": 0.0,
+            "kind_bonus": 0.3,
+            "freshness_bonus": 0.0,
+            "cn_visibility_bonus": 0.3,
+            "raw_adjustment": 0.6,
+            "applied_adjustment": 0.6
+          }
+        },
+        {
+          "title_zh": "W49供应链安全威胁周报：两起事件利用官方更新渠道、恶意GitHub分叉及AI技能目录",
+          "title_orig": "供应链安全威胁档案周报——W49",
+          "summary": "本周披露的两起供应链安全事件分别利用官方软件分发与更新渠道、恶意 GitHub Fork 以及 AI 技能目录实施攻击，恶意组件可在原应用之外独立实现持久化，且账号删除后分叉仍可能保留恶意文件。针对此类攻击的应急处置必须全面覆盖实际文件、计划任务、启动项、Defender 排除项、仓库历史记录以及已暴露凭据，以彻底清除潜在威胁。",
+          "tags": [
+            "供应链安全",
+            "持久化",
+            "应急响应"
+          ],
+          "url": "https://mp.weixin.qq.com/s?__biz=MzI2MDc2MDA4OA==&mid=2247521671&idx=2&sn=a293b42513a6ab1702135549cf9261df",
+          "source": "mp.weixin.qq.com",
+          "category": "Synthesis",
+          "published": "2026-12-04T08:31:00+00:00",
+          "cve_ids": [],
+          "selection_reason": "揭示供应链持久化新手法及全面应急处置要点",
+          "feed_url": "https://wechat2rss.xlab.app/feed/b93962f981247c0091dad08df5b7a6864ab888e9.xml",
+          "feed_title": "奇安信威胁情报中心",
+          "source_tier": "t2",
+          "source_kind": "cn_expert",
+          "source_label": "中文公众号",
+          "source_key": "https://wechat2rss.xlab.app/feed/b93962f981247c0091dad08df5b7a6864ab888e9.xml",
+          "story_id": "url:mp.weixin.qq.com/s?__biz=MzI2MDc2MDA4OA%3D%3D&mid=2247521671&idx=2&sn=a293b42513a6ab1702135549cf9261df",
+          "related_urls": [],
+          "related_count": 0,
+          "score": 6,
+          "score_dimensions": {
+            "relevance": 8.0,
+            "exploitability": 7.0,
+            "actionability": 8.0,
+            "technical_depth": 7.0,
+            "impact_scope": 8.0
+          },
+          "dimension_score": 7.55,
+          "final_score": 8.15,
+          "score_breakdown": {
+            "source_bonus": 0.0,
+            "kind_bonus": 0.3,
+            "freshness_bonus": 0.0,
+            "cn_visibility_bonus": 0.3,
+            "raw_adjustment": 0.6,
+            "applied_adjustment": 0.6
+          }
+        },
+        {
+          "title_zh": "加拿大网络安全中心警告Veeam和OpenEMR共10个漏洞正遭在野利用",
+          "title_orig": "Hackers Exploit 10 Veeam and OpenEMR Vulnerabilities in Active Cyberattacks",
+          "summary": "加拿大网络安全中心发布预警称，影响 Veeam Service Provider Console 组件的两个已修复安全漏洞正遭到黑客的在野主动利用，其中高危漏洞 CVE-2026-58072（CVSS 评分为 9.0）允许攻击者在管理服务器上执行任意文件写入。官方已于 2026 年 8 月在 9.3.0.35057 版本中修复了上述漏洞，但原文未披露受影响的具体版本范围、漏洞触发条件、任意文件写入的后续影响以及另一漏洞和 OpenEMR 相关漏洞的详细信息。",
+          "tags": [
+            "漏洞预警",
+            "Veeam",
+            "在野利用"
+          ],
+          "url": "https://thehackernews.com/2026/12/hackers-exploit-10-veeam-and-openemr.html",
+          "source": "thehackernews.com",
+          "category": "OfficialAdvisories",
+          "published": "2026-12-05T11:04:59+00:00",
+          "cve_ids": [
+            "CVE-2026-58072"
+          ],
+          "selection_reason": "官方预警高危漏洞遭在野利用，涉及任意文件写入风险。",
+          "feed_url": "https://feeds.feedburner.com/TheHackersNews",
+          "feed_title": "The Hacker News",
+          "source_tier": "t2",
+          "source_kind": "media",
+          "source_label": "安全媒体",
+          "source_key": "thehackernews.com",
+          "story_id": "cve:cve-2026-58072",
+          "related_urls": [],
+          "related_count": 0,
+          "score": 8,
+          "score_dimensions": {
+            "relevance": 9.0,
+            "exploitability": 9.0,
+            "actionability": 8.0,
+            "technical_depth": 6.0,
+            "impact_scope": 8.0
+          },
+          "dimension_score": 7.95,
+          "final_score": 7.95,
+          "score_breakdown": {
+            "source_bonus": 0.0,
+            "kind_bonus": 0.0,
+            "freshness_bonus": 0.0,
+            "cn_visibility_bonus": 0.0,
+            "raw_adjustment": 0.0,
+            "applied_adjustment": 0.0
+          }
+        },
+        {
+          "title_zh": "JetBrains TeamCity 漏洞 CVE-2026-136858 在披露一天后即遭在野利用",
+          "title_orig": "JetBrains TeamCity Vulnerability Exploited One Day After Disclosure",
+          "summary": "据 SecurityWeek 报道，JetBrains TeamCity 存在一个编号为 CVE-2026-136858 的安全漏洞，该漏洞允许攻击者冒充构建代理（build agent），进而拦截原本分配给该构建代理的构建任务，这对使用该系统的团队构成了直接的安全风险。值得注意的是，该安全漏洞在对外公开披露仅一天之后便已遭到攻击者的实际利用，目前原文尚未披露该漏洞的具体成因、触发条件、受影响版本范围以及修复缓解状态，相关用户需密切关注后续动态。",
+          "tags": [
+            "TeamCity",
+            "漏洞利用",
+            "CI/CD"
+          ],
+          "url": "https://www.securityweek.com/jetbrains-teamcity-vulnerability-exploited-one-day-after-disclosure/",
+          "source": "securityweek.com",
+          "category": "Synthesis",
+          "published": "2026-12-04T10:51:24+00:00",
+          "cve_ids": [
+            "CVE-2026-136858"
+          ],
+          "selection_reason": "CI/CD 关键组件漏洞披露后迅速遭在野利用，需关注。",
+          "feed_url": "https://www.securityweek.com/feed/",
+          "feed_title": "SecurityWeek",
+          "source_tier": "t2",
+          "source_kind": "media",
+          "source_label": "安全媒体",
+          "source_key": "securityweek.com",
+          "story_id": "cve:cve-2026-136858",
+          "related_urls": [
+            "https://www.cyberkendra.com/2026/12/cve-2026-136858-teamcity-agent-auth-bypass.html"
+          ],
+          "related_count": 1,
+          "score": 8,
+          "score_dimensions": {
+            "relevance": 9.0,
+            "exploitability": 9.0,
+            "actionability": 7.0,
+            "technical_depth": 6.0,
+            "impact_scope": 8.0
+          },
+          "dimension_score": 7.85,
+          "final_score": 7.85,
+          "score_breakdown": {
+            "source_bonus": 0.0,
+            "kind_bonus": 0.0,
+            "freshness_bonus": 0.0,
+            "cn_visibility_bonus": 0.0,
+            "raw_adjustment": 0.0,
+            "applied_adjustment": 0.0
+          }
+        },
+        {
+          "title_zh": "研究提出面向互联网规模的 MCP 工具自动化安全分析方法",
+          "title_orig": "行动中的“史密斯探员”：面向互联网规模的 MCP 工具自动化安全分析",
+          "summary": "Mingming Zha 等研究者发表了题为“行动中的‘史密斯探员’”的论文，针对模型上下文协议（MCP）开展面向互联网规模的自动化安全分析。随着 MCP 成为 AI 应用与智能体连接外部工具的通用接口，独立开发的工具在运行时由大语言模型接入，该研究聚焦由此带来的软件工程层面安全分析挑战，值得关注 AI 智能体生态安全的安全从业者参考。",
+          "tags": [
+            "MCP安全",
+            "AI智能体",
+            "自动化分析"
+          ],
+          "url": "https://paper.seebug.org/3542",
+          "source": "paper.seebug.org",
+          "category": "Synthesis",
+          "published": "2026-12-04T09:09:55+00:00",
+          "cve_ids": [],
+          "selection_reason": "探讨互联网规模下 MCP 工具的自动化安全分析技术。",
+          "feed_url": "https://paper.seebug.org/rss/",
+          "feed_title": "Seebug Paper",
+          "source_tier": "t2",
+          "source_kind": "cn_expert",
+          "source_label": "中文安全",
+          "source_key": "paper.seebug.org",
+          "story_id": "url:paper.seebug.org/3542",
+          "related_urls": [],
+          "related_count": 0,
+          "score": 7,
+          "score_dimensions": {
+            "relevance": 8.0,
+            "exploitability": 6.0,
+            "actionability": 6.0,
+            "technical_depth": 8.0,
+            "impact_scope": 7.0
+          },
+          "dimension_score": 7.2,
+          "final_score": 7.8,
+          "score_breakdown": {
+            "source_bonus": 0.0,
+            "kind_bonus": 0.3,
+            "freshness_bonus": 0.0,
+            "cn_visibility_bonus": 0.3,
+            "raw_adjustment": 0.6,
+            "applied_adjustment": 0.6
+          }
+        },
+        {
+          "title_zh": "安全研究人员分享利用特定 Burp Suite 配置发现价值 1500 美元 AI 系统提示词泄露的案例",
+          "title_orig": "$1,500 AI 系统提示词泄露：使用这个 Burp Suite 配置",
+          "summary": "该文章由作者 tinopreter 整理发布，主题涉及利用特定的 Burp Suite 配置来发现或获取价值 1500 美元的 AI 系统提示词泄露问题，属于 AI 应用安全测试与代理工具配置相关的实践分享。由于提供的原文摘要仅包含作者的简短开场白，具体的 Burp Suite 配置方法、漏洞触发条件、受影响的 AI 系统组件以及相关修复或缓解状态等技术细节在原文中均未披露。",
+          "tags": [
+            "AI安全",
+            "BurpSuit",
+            "提示词泄露"
+          ],
+          "url": "https://mp.weixin.qq.com/s?__biz=MzAxODM5ODQzNQ==&mid=2247497749&idx=2&sn=7a601f3600e0c8dcfa92c420eaf8d000",
+          "source": "mp.weixin.qq.com",
+          "category": "CN_News",
+          "published": "2026-12-04T03:50:00+00:00",
+          "cve_ids": [],
+          "selection_reason": "涉及AI系统提示词泄露与Burp Suite实战配置。",
+          "feed_url": "https://wechat2rss.xlab.app/feed/8dd9857e540441b90ee86986df74b5e1a96d2abb.xml",
+          "feed_title": "securitainment",
+          "source_tier": "t2",
+          "source_kind": "cn_expert",
+          "source_label": "中文公众号",
+          "source_key": "https://wechat2rss.xlab.app/feed/8dd9857e540441b90ee86986df74b5e1a96d2abb.xml",
+          "story_id": "url:mp.weixin.qq.com/s?__biz=MzAxODM5ODQzNQ%3D%3D&mid=2247497749&idx=2&sn=7a601f3600e0c8dcfa92c420eaf8d000",
+          "related_urls": [],
+          "related_count": 0,
+          "score": 7,
+          "score_dimensions": {
+            "relevance": 8.0,
+            "exploitability": 7.0,
+            "actionability": 8.0,
+            "technical_depth": 7.0,
+            "impact_scope": 6.0
+          },
+          "dimension_score": 7.15,
+          "final_score": 7.75,
+          "score_breakdown": {
+            "source_bonus": 0.0,
+            "kind_bonus": 0.3,
+            "freshness_bonus": 0.0,
+            "cn_visibility_bonus": 0.3,
+            "raw_adjustment": 0.6,
+            "applied_adjustment": 0.6
+          }
+        },
+        {
+          "title_zh": "Entra Agent ID 存在蓝图继承滥用风险，父级权限可隐蔽下发至所有子代理",
+          "title_orig": "Blueprint Inheritance Abuse in Entra Agent ID: A Hidden Attack Surface",
+          "summary": "在 Entra Agent ID 中，一次授权即可覆盖多个代理，父级蓝图（Blueprint）获批的权限会自动流转至所有子代理，包括后续新建的子代理，且全程无需针对每个代理单独进行授权。由于蓝图本身不会出现在企业应用或应用注册列表中，且子代理的概览页面显示权限为零，这种最具风险的对象极难被察觉，导致常规检测手段也难以发现这一隐藏的蓝图继承滥用攻击面。",
+          "tags": [
+            "身份安全",
+            "权限继承",
+            "云安全"
+          ],
+          "url": "https://blog.qualys.com/category/qualys-insights",
+          "source": "blog.qualys.com",
+          "category": "OfficialAdvisories",
+          "published": "2026-12-02T04:35:02+00:00",
+          "cve_ids": [],
+          "selection_reason": "揭示Entra Agent ID权限继承盲区，助力云身份安全",
+          "feed_url": "https://blog.qualys.com/feed",
+          "feed_title": "Qualys Security Blog",
+          "source_tier": "t2",
+          "source_kind": "expert",
+          "source_label": "安全厂商",
+          "source_key": "blog.qualys.com",
+          "story_id": "url:blog.qualys.com/category/qualys-insights",
+          "related_urls": [],
+          "related_count": 0,
+          "score": 3,
+          "score_dimensions": {
+            "relevance": 8.0,
+            "exploitability": 7.0,
+            "actionability": 7.0,
+            "technical_depth": 7.0,
+            "impact_scope": 7.0
+          },
+          "dimension_score": 7.25,
+          "final_score": 7.45,
+          "score_breakdown": {
+            "source_bonus": 0.0,
+            "kind_bonus": 0.2,
+            "freshness_bonus": 0.0,
+            "cn_visibility_bonus": 0.0,
+            "raw_adjustment": 0.2,
+            "applied_adjustment": 0.2
+          }
+        }
+      ],
+      "raw_count": 120,
+      "selected_count": 15,
+      "selection_stats": {
+        "total": 15,
+        "chinese": 9,
+        "direct": 14,
+        "tier_t2": 14,
+        "kind_cn_expert": 9,
+        "kind_media": 3,
+        "wechat": 4,
+        "aggregator": 1,
+        "kind_expert_x": 1,
+        "tier_t1": 1,
+        "kind_official": 1,
+        "kind_expert": 1
+      },
+      "clustering_stats": {
+        "deterministic_merged": 0,
+        "llm_merged": 0,
+        "merged_total": 0
+      },
+      "generated_at": "2026-12-07T03:55:54.306572Z",
+      "delivered_filter_stats": {
+        "url": 4,
+        "story": 1,
+        "total": 5
+      }
+    },
+    "ai_security": {
+      "display_name": "AI 安全",
+      "items": [
+        {
+          "title_zh": "Claude Code Auto Mode 远程代码执行攻击链分析：网页内容可诱导执行任意代码",
+          "title_orig": "Claude Code Auto Mode 远程代码执行攻击链复现与分析",
+          "summary": "2026年8月，Embrace The Red 博客的安全研究者 Johann Rehberger 披露了针对 Claude Code Opus 5 Auto Mode 的攻击链，当用户要求 AI 代理总结特定网站时，攻击者无需传统软件漏洞，仅凭网页返回内容即可驱动代理执行任意代码。",
+          "tags": [
+            "AI安全",
+            "提示词注入",
+            "远程代码执行"
+          ],
+          "url": "https://xz.aliyun.com/news/93568",
+          "source": "xz.aliyun.com",
+          "category": "Chinese",
+          "published": "2026-12-04T09:38:22+00:00",
+          "cve_ids": [],
+          "selection_reason": "揭示 AI 代理在无传统漏洞下被网页内容诱导执行代码的风险。",
+          "feed_url": "https://xz.aliyun.com/feed",
+          "feed_title": "先知社区",
+          "source_tier": "t2",
+          "source_kind": "cn_expert",
+          "source_label": "中文安全",
+          "source_key": "xz.aliyun.com",
+          "story_id": "url:xz.aliyun.com/news/93568",
+          "related_urls": [],
+          "related_count": 0,
+          "score": 10,
+          "score_dimensions": {
+            "technical_depth": 10.0,
+            "practical_risk": 10.0,
+            "agent_model_relevance": 10.0,
+            "security_relevance": 10.0,
+            "actionability": 9.0
+          },
+          "dimension_score": 9.9,
+          "final_score": 10.0,
+          "score_breakdown": {
+            "source_bonus": 0.0,
+            "kind_bonus": 0.3,
+            "freshness_bonus": 0.0,
+            "cn_visibility_bonus": 0.3,
+            "raw_adjustment": 0.6,
+            "applied_adjustment": 0.6
+          }
+        },
+        {
+          "title_zh": "AgentDock 运行时管理接口存在未授权 RCE 漏洞，反代场景下可被远程利用",
+          "title_orig": "CVE-2026-138077 AgentDock 运行时管理接口未授权 RCE 漏洞复现与分析",
+          "summary": "AgentDock 是一款运行在开发者本机上的 AI Agent 运行时，其自带的运行时管理接口（Runtime API）用于查询状态、管理技能插件和注册 MCP 服务，但因默认信任来自 127.0.0.1 的请求，在通过 Cloudflare Tunnel、frp 或 nginx 反向代理暴露至公网后，外部攻击者会被识别为本机用户并触发未授权远程代码执行。",
+          "tags": [
+            "AI安全",
+            "未授权访问",
+            "RCE漏洞"
+          ],
+          "url": "https://xz.aliyun.com/news/93578",
+          "source": "xz.aliyun.com",
+          "category": "Chinese",
+          "published": "2026-12-03T15:37:06+00:00",
+          "cve_ids": [
+            "CVE-2026-138077"
+          ],
+          "selection_reason": "揭示 AI Agent 运行时在反向代理部署下的本地信任绕过",
+          "feed_url": "https://xz.aliyun.com/feed",
+          "feed_title": "先知社区",
+          "source_tier": "t2",
+          "source_kind": "cn_expert",
+          "source_label": "中文安全",
+          "source_key": "xz.aliyun.com",
+          "story_id": "cve:cve-2026-138077",
+          "related_urls": [],
+          "related_count": 0,
+          "score": 10,
+          "score_dimensions": {
+            "technical_depth": 9.0,
+            "practical_risk": 10.0,
+            "agent_model_relevance": 10.0,
+            "security_relevance": 10.0,
+            "actionability": 10.0
+          },
+          "dimension_score": 9.75,
+          "final_score": 10.0,
+          "score_breakdown": {
+            "source_bonus": 0.0,
+            "kind_bonus": 0.3,
+            "freshness_bonus": 0.0,
+            "cn_visibility_bonus": 0.3,
+            "raw_adjustment": 0.6,
+            "applied_adjustment": 0.6
+          }
+        },
+        {
+          "title_zh": "CVE-2026-67531：FrontMCP CodeCall 插件存在沙箱逃逸与命令执行漏洞",
+          "title_orig": "CVE-2026-67531：FrontMCP CodeCall 沙箱逃逸到宿主命令执行",
+          "summary": "FrontMCP 是 MCP 生态里的 Node.js 框架，其 CodeCall 插件（@frontmcp/plugin-codecall 1.5.6 及更早版本）存在 CVE-2026-67531 沙箱逃逸漏洞，该插件允许模型编写包含找工具、调工具和拿结果整套编排的 JavaScript 脚本，并交给服务端内置的 AgentScript 沙箱执行。",
+          "tags": [
+            "沙箱逃逸",
+            "命令执行",
+            "MCP安全"
+          ],
+          "url": "https://xz.aliyun.com/news/93564",
+          "source": "xz.aliyun.com",
+          "category": "Chinese",
+          "published": "2026-12-03T01:57:30+00:00",
+          "cve_ids": [
+            "CVE-2026-67531"
+          ],
+          "selection_reason": "揭示 MCP 生态插件沙箱逃逸路径，具备较高实战利用价值。",
+          "feed_url": "https://xz.aliyun.com/feed",
+          "feed_title": "先知社区",
+          "source_tier": "t2",
+          "source_kind": "cn_expert",
+          "source_label": "中文安全",
+          "source_key": "xz.aliyun.com",
+          "story_id": "cve:cve-2026-67531",
+          "related_urls": [],
+          "related_count": 0,
+          "score": 10,
+          "score_dimensions": {
+            "technical_depth": 10.0,
+            "practical_risk": 10.0,
+            "agent_model_relevance": 10.0,
+            "security_relevance": 10.0,
+            "actionability": 10.0
+          },
+          "dimension_score": 10.0,
+          "final_score": 10.0,
+          "score_breakdown": {
+            "source_bonus": 0.0,
+            "kind_bonus": 0.3,
+            "freshness_bonus": 0.0,
+            "cn_visibility_bonus": 0.3,
+            "raw_adjustment": 0.6,
+            "applied_adjustment": 0.6
+          }
+        },
+        {
+          "title_zh": "OpenAI与Anthropic发布联合声明称未发布模型发现互联网加密弱点",
+          "title_orig": "Quoting Joint statement from OpenAI and Anthropic",
+          "summary": "OpenAI与Anthropic在联合声明中表示，最近几个月两家机构的研究人员在各自测试尚未公开发布的模型时，分别发现了用于保护互联网的部分加密技术存在安全弱点。声明强调这些弱点源于一直存在的底层数学原理，但相关发现并未影响NIST的后量子加密标准，目前也不会对公众安全构成直接威胁，此外两家机构强烈支持政府的相关呼吁，但原文未披露具体的受影响算法或技术细节。",
+          "tags": [
+            "AI安全",
+            "加密算法",
+            "大模型"
+          ],
+          "url": "https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic/",
+          "source": "simonwillison.net",
+          "category": "AISecurityLabs",
+          "published": "2026-12-05T18:13:53+00:00",
+          "cve_ids": [],
+          "selection_reason": "AI大模型在前沿研究中自主发现底层加密数学弱点。",
+          "feed_url": "https://simonwillison.net/atom/everything/",
+          "feed_title": "Simon Willison",
+          "source_tier": "t2",
+          "source_kind": "expert",
+          "source_label": "专家博客",
+          "source_key": "simonwillison.net",
+          "story_id": "url:simonwillison.net/2026/dec/5/joint-statement-from-openai-and-anthropic",
+          "related_urls": [
+            "https://openai.com/index/joint-statement-recent-advances-cryptography"
+          ],
+          "related_count": 1,
+          "score": 9,
+          "score_dimensions": {
+            "technical_depth": 8.0,
+            "practical_risk": 9.0,
+            "agent_model_relevance": 9.0,
+            "security_relevance": 10.0,
+            "actionability": 7.0
+          },
+          "dimension_score": 8.85,
+          "final_score": 9.05,
+          "score_breakdown": {
+            "source_bonus": 0.0,
+            "kind_bonus": 0.2,
+            "freshness_bonus": 0.0,
+            "cn_visibility_bonus": 0.0,
+            "raw_adjustment": 0.2,
+            "applied_adjustment": 0.2
+          }
+        },
+        {
+          "title_zh": "开源蜜罐 ArtexPot 利用 ARTEX AI 渗透测试框架缺陷反制并入侵攻击者环境",
+          "title_orig": "ArtexPot honeypot exploits ARTEX AI flaws to hack back attackers",
+          "summary": "开源蜜罐项目 ArtexPot 能够针对 ARTEX AI 渗透测试框架展开反制，其核心机制是利用该平台自身存在的安全缺陷，在交互过程中主动反击并成功入侵攻击者所处的运行环境。这种将蜜罐防御与漏洞利用结合的思路值得安全从业者关注，不过原文未披露该缺陷的具体漏洞类型、触发条件、受影响组件版本以及官方当前的修复或缓解状态。",
+          "tags": [
+            "蜜罐",
+            "AI安全",
+            "漏洞利用"
+          ],
+          "url": "https://www.bleepingcomputer.com/news/security/artexpot-honeypot-exploits-artex-ai-flaws-to-hack-back-attackers/",
+          "source": "bleepingcomputer.com",
+          "category": "OfficialAdvisories",
+          "published": "2026-12-06T21:27:55+00:00",
+          "cve_ids": [],
+          "selection_reason": "展示利用AI渗透框架缺陷进行蜜罐反制的新型防御思路",
+          "feed_url": "https://www.bleepingcomputer.com/feed/",
+          "feed_title": "BleepingComputer",
+          "source_tier": "t2",
+          "source_kind": "media",
+          "source_label": "安全媒体",
+          "source_key": "bleepingcomputer.com",
+          "story_id": "url:bleepingcomputer.com/news/security/artexpot-honeypot-exploits-artex-ai-flaws-to-hack-back-attackers",
+          "related_urls": [],
+          "related_count": 0,
+          "score": 8,
+          "score_dimensions": {
+            "technical_depth": 8.0,
+            "practical_risk": 8.0,
+            "agent_model_relevance": 8.0,
+            "security_relevance": 9.0,
+            "actionability": 8.0
+          },
+          "dimension_score": 8.3,
+          "final_score": 8.6,
+          "score_breakdown": {
+            "source_bonus": 0.0,
+            "kind_bonus": 0.0,
+            "freshness_bonus": 0.3,
+            "cn_visibility_bonus": 0.0,
+            "raw_adjustment": 0.3,
+            "applied_adjustment": 0.3
+          }
+        },
+        {
+          "title_zh": "Wiz推出AIDR方案，针对智能体时代演进AI运行时检测与响应能力",
+          "title_orig": "Wiz AIDR: Evolving Detection and Response for the Agentic Era",
+          "summary": "针对智能体时代的检测与响应需求，Wiz 推出的 AIDR 方案支持安全团队在运行时全面监控其 AI 资产状态，并能够精准检测出包括被操控的智能体以及流氓智能体在内的新型安全威胁。同时，该方案还能够深入追踪这些威胁智能体在云环境、SaaS 平台以及各类智能体端点中所触及的具体资源与路径，从而帮助安全团队以计算级的极快速度从事件调查分析顺利推进至最终的响应处置。",
+          "tags": [
+            "AI安全",
+            "智能体安全",
+            "威胁检测"
+          ],
+          "url": "https://www.wiz.io/blog/wiz-aidr",
+          "source": "wiz.io",
+          "category": "AISecurityLabs",
+          "published": "2026-12-03T15:27:31+00:00",
+          "cve_ids": [],
+          "selection_reason": "聚焦AI智能体运行时威胁检测与跨环境响应",
+          "feed_url": "https://www.wiz.io/feed/rss.xml",
+          "feed_title": "Wiz Blog",
+          "source_tier": "t1",
+          "source_kind": "expert",
+          "source_label": "研究团队",
+          "source_key": "wiz.io",
+          "story_id": "url:wiz.io/blog/wiz-aidr",
+          "related_urls": [],
+          "related_count": 0,
+          "score": 7,
+          "score_dimensions": {
+            "technical_depth": 6.0,
+            "practical_risk": 7.0,
+            "agent_model_relevance": 9.0,
+            "security_relevance": 8.0,
+            "actionability": 7.0
+          },
+          "dimension_score": 7.35,
+          "final_score": 8.09,
+          "score_breakdown": {
+            "source_bonus": 1.0,
+            "kind_bonus": 0.2,
+            "freshness_bonus": 0.0,
+            "cn_visibility_bonus": 0.0,
+            "raw_adjustment": 1.2,
+            "applied_adjustment": 0.74
+          }
+        },
+        {
+          "title_zh": "Trail of Bits 整理公开在安全审计中应用人工智能的资源列表",
+          "title_orig": "RT nisedo: A client recently asked how we use AI in our security reviews at Trail of Bits, so we put together a list of some of our resources for them...",
+          "summary": "安全研究机构 Trail of Bits 近期应客户询问，整理并公开了其在安全审计工作中使用人工智能技术的相关资源列表，供对该领域感兴趣的安全从业者参考。其中相关技术文章重点介绍了如何利用人工智能为 Miden 构建定制化分析工具与形式化模型，此外还涉及 AI 原生审计等实践内容，为安全团队探索自动化审计与形式化验证提供了实际参考。",
+          "tags": [
+            "人工智能安全",
+            "安全审计",
+            "形式化验证"
+          ],
+          "url": "https://x.com/trailofbits/status/2128961947072856225",
+          "source": "x.com",
+          "category": "XSignals",
+          "published": "2026-12-04T11:59:00+00:00",
+          "cve_ids": [],
+          "selection_reason": "介绍AI在安全审计与形式化建模中的实际应用资源。",
+          "feed_url": "http://127.0.0.1:1200/twitter/user/trailofbits",
+          "feed_title": "X / Trail of Bits",
+          "source_tier": "t1_5",
+          "source_kind": "official_x",
+          "source_label": "官方 X",
+          "source_key": "x:trailofbits",
+          "story_id": "url:x.com/trailofbits/status/2128961947072856225",
+          "related_urls": [],
+          "related_count": 0,
+          "score": 7,
+          "score_dimensions": {
+            "technical_depth": 7.0,
+            "practical_risk": 5.0,
+            "agent_model_relevance": 8.0,
+            "security_relevance": 8.0,
+            "actionability": 8.0
+          },
+          "dimension_score": 7.15,
+          "final_score": 7.89,
+          "score_breakdown": {
+            "source_bonus": 0.5,
+            "kind_bonus": 0.3,
+            "freshness_bonus": 0.0,
+            "cn_visibility_bonus": 0.0,
+            "raw_adjustment": 0.8,
+            "applied_adjustment": 0.74
+          }
+        },
+        {
+          "title_zh": "2026 年 AI 安全年报：从一句话越权到 13 分钟 4.8 万次攻击的态势",
+          "title_orig": "2026 AI 安全年报：从\"一句话越权\"到\"13 分钟 4.8 万次攻击\"",
+          "summary": "该 2026 年 AI 安全年报在开篇概述中指出，当前人工智能安全领域正面临攻击门槛急剧塌方与防守基础假设被重写的严峻态势，攻击形式也已从“一句话越权”演变为“13 分钟 4.8 万次攻击”。不过，由于目前提供的原文摘录仅包含“写在前面”的概述内容，关于具体的攻击技术细节、受影响的系统组件、实际影响范围以及相应的防御缓解措施等关键信息在当前内容中均未披露。",
+          "tags": [
+            "AI安全",
+            "安全年报"
+          ],
+          "url": "https://mp.weixin.qq.com/s?__biz=MzI5NTQ5MTAzMA==&mid=2247486379&idx=1&sn=23776b9c9c3d22a488289a2a57458eb4",
+          "source": "mp.weixin.qq.com",
+          "category": "Synthesis",
+          "published": "2026-12-07T01:27:00+00:00",
+          "cve_ids": [],
+          "selection_reason": "反映AI安全攻击门槛降低与高频化演进态势",
+          "feed_url": "https://wechat2rss.xlab.app/feed/d5a661c1beccdff18ba1ae018514e4d702feac74.xml",
+          "feed_title": "天黑说嘿话",
+          "source_tier": "t2",
+          "source_kind": "cn_expert",
+          "source_label": "中文公众号",
+          "source_key": "https://wechat2rss.xlab.app/feed/d5a661c1beccdff18ba1ae018514e4d702feac74.xml",
+          "story_id": "url:mp.weixin.qq.com/s?__biz=MzI5NTQ5MTAzMA%3D%3D&mid=2247486379&idx=1&sn=23776b9c9c3d22a488289a2a57458eb4",
+          "related_urls": [],
+          "related_count": 0,
+          "score": 7,
+          "score_dimensions": {
+            "technical_depth": 6.0,
+            "practical_risk": 7.0,
+            "agent_model_relevance": 7.0,
+            "security_relevance": 8.0,
+            "actionability": 6.0
+          },
+          "dimension_score": 6.95,
+          "final_score": 7.69,
+          "score_breakdown": {
+            "source_bonus": 0.0,
+            "kind_bonus": 0.3,
+            "freshness_bonus": 0.3,
+            "cn_visibility_bonus": 0.3,
+            "raw_adjustment": 0.9,
+            "applied_adjustment": 0.74
+          }
+        },
+        {
+          "title_zh": "AI驱动的Windows内核漏洞挖掘与Fuzzing实战：打通审计至补丁研究闭环",
+          "title_orig": "系统0day安全-AI驱动的Windows内核漏洞挖掘与Fuzzing实战",
+          "summary": "聚焦系统0day安全领域，该实战内容围绕AI驱动的Windows内核漏洞挖掘与Fuzzing技术展开，重点探讨如何系统性地打通代码审计、Fuzz测试、崩溃分析以及补丁研究等核心技术环节。通过将上述多个关键环节有效串联起来，该方法旨在帮助安全研究人员建立起标准化的Windows内核漏洞研究闭环，从而显著提升系统0day漏洞挖掘与分析工作的整体效率，不过原文尚未披露具体的工具实现细节。",
+          "tags": [
+            "内核安全",
+            "漏洞挖掘",
+            "模糊测试"
+          ],
+          "url": "https://mp.weixin.qq.com/s?__biz=MjM5NTc2MDYxMw==&mid=2458625160&idx=3&sn=fddc18f147fed37c91d0e3f62e827f92",
+          "source": "mp.weixin.qq.com",
+          "category": "Synthesis",
+          "published": "2026-12-03T10:59:00+00:00",
+          "cve_ids": [],
+          "selection_reason": "探讨AI驱动Windows内核漏洞挖掘与Fuzzing闭环。",
+          "feed_url": "https://wechat2rss.xlab.app/feed/0e026637254d450ae84c59f87d4e4fb4616651ca.xml",
+          "feed_title": "看雪学院",
+          "source_tier": "t2",
+          "source_kind": "cn_expert",
+          "source_label": "中文公众号",
+          "source_key": "https://wechat2rss.xlab.app/feed/0e026637254d450ae84c59f87d4e4fb4616651ca.xml",
+          "story_id": "url:mp.weixin.qq.com/s?__biz=MjM5NTc2MDYxMw%3D%3D&mid=2458625160&idx=3&sn=fddc18f147fed37c91d0e3f62e827f92",
+          "related_urls": [],
+          "related_count": 0,
+          "score": 7,
+          "score_dimensions": {
+            "technical_depth": 7.0,
+            "practical_risk": 6.0,
+            "agent_model_relevance": 7.0,
+            "security_relevance": 8.0,
+            "actionability": 6.0
+          },
+          "dimension_score": 7.0,
+          "final_score": 7.6,
+          "score_breakdown": {
+            "source_bonus": 0.0,
+            "kind_bonus": 0.3,
+            "freshness_bonus": 0.0,
+            "cn_visibility_bonus": 0.3,
+            "raw_adjustment": 0.6,
+            "applied_adjustment": 0.6
+          }
+        },
+        {
+          "title_zh": "关于AI自动化攻击在11分钟内无需人工干预即攻破服务器的资讯",
+          "title_orig": "AI黑客11分钟打穿服务器，全程没人按过一次回车",
+          "summary": "该资讯重点报道了AI黑客自动化攻击技术在短短11分钟内便成功打穿并攻破目标服务器，且整个渗透攻击过程完全实现自动化，全程无需任何人工干预或手动按下回车输入指令操作。不过，原文并未披露具体的AI攻击工具名称、所利用的漏洞类型、完整攻击链路、受影响的系统版本以及相关的防御或缓解措施等技术细节，仅侧重于展示自动化渗透在攻击时间效率上的表现。",
+          "tags": [
+            "AI安全",
+            "自动化攻击"
+          ],
+          "url": "https://www.anquanke.com/post/id/316609",
+          "source": "anquanke.com",
+          "category": "Chinese",
+          "published": "2026-12-02T10:22:04+00:00",
+          "cve_ids": [],
+          "selection_reason": "展示AI自动化渗透效率，提示防御端需应对高速自动化攻击。",
+          "feed_url": "https://api.anquanke.com/data/v1/rss",
+          "feed_title": "安全客",
+          "source_tier": "t2",
+          "source_kind": "cn_expert",
+          "source_label": "中文安全",
+          "source_key": "anquanke.com",
+          "story_id": "url:anquanke.com/post/id/316609",
+          "related_urls": [],
+          "related_count": 0,
+          "score": 7,
+          "score_dimensions": {
+            "technical_depth": 5.0,
+            "practical_risk": 8.0,
+            "agent_model_relevance": 8.0,
+            "security_relevance": 8.0,
+            "actionability": 5.0
+          },
+          "dimension_score": 6.95,
+          "final_score": 7.55,
+          "score_breakdown": {
+            "source_bonus": 0.0,
+            "kind_bonus": 0.3,
+            "freshness_bonus": 0.0,
+            "cn_visibility_bonus": 0.3,
+            "raw_adjustment": 0.6,
+            "applied_adjustment": 0.6
+          }
+        }
+      ],
+      "raw_count": 56,
+      "selected_count": 10,
+      "selection_stats": {
+        "total": 10,
+        "chinese": 6,
+        "direct": 9,
+        "tier_t2": 8,
+        "kind_cn_expert": 6,
+        "kind_expert": 2,
+        "kind_media": 1,
+        "tier_t1": 1,
+        "aggregator": 1,
+        "tier_t1_5": 1,
+        "kind_official_x": 1,
+        "wechat": 2
+      },
+      "clustering_stats": {
+        "deterministic_merged": 0,
+        "llm_merged": 0,
+        "merged_total": 0
+      },
+      "generated_at": "2026-12-07T03:59:09.419246Z",
+      "delivered_filter_stats": {
+        "url": 2,
+        "story": 0,
+        "total": 2
+      }
+    },
+    "ai": {
+      "display_name": "AI 前沿",
+      "items": [
+        {
+          "title_zh": "Anthropic与OpenAI发联合声明，未发布模型发现现行加密算法底层弱点",
+          "title_orig": "美东时间 12 月 5 日，Anthropic 和 OpenAI 两家公司罕见地在官网发了同一份联合声明。两家测试未发布的 AI 模型时，各自在保护日常互联网的部分加密算法里，找...",
+          "summary": "美东时间12月5日，Anthropic与OpenAI发布联合声明，称在测试未发布的AI模型时，各自在保护日常互联网的部分加密算法中发现了底层数学弱点，但两家公司拒绝公布具体算法、方法和发现时间以防被恶意利用。该弱点不影响新一代后量子加密标准且对公众暂无现实威胁，不过两家公司已决定将自家系统全面升级至后量子加密的期限从几年后提前至2027年上半年，核心系统将优先完成替换。",
+          "tags": [
+            "AI安全",
+            "后量子加密",
+            "OpenAI"
+          ],
+          "url": "https://x.com/dotey/status/2129365734069329958",
+          "source": "x.com",
+          "category": "XSignals",
+          "published": "2026-12-06T00:02:07+00:00",
+          "cve_ids": [],
+          "selection_reason": "两大AI巨头罕见联合发声，揭示AI对现行加密的潜在威胁。",
+          "feed_url": "http://127.0.0.1:1200/twitter/user/dotey",
+          "feed_title": "X / dotey",
+          "source_tier": "t2",
+          "source_kind": "expert_x",
+          "source_label": "专家 X",
+          "source_key": "x:dotey",
+          "story_id": "url:x.com/dotey/status/2129365734069329958",
+          "related_urls": [],
+          "related_count": 0,
+          "score": 9,
+          "score_dimensions": {
+            "relevance": 10.0,
+            "novelty": 9.0,
+            "entity_importance": 10.0,
+            "ecosystem_impact": 10.0,
+            "developer_relevance": 8.0
+          },
+          "dimension_score": 9.35,
+          "final_score": 9.65,
+          "score_breakdown": {
+            "source_bonus": 0.0,
+            "kind_bonus": 0.3,
+            "freshness_bonus": 0.0,
+            "cn_visibility_bonus": 0.0,
+            "raw_adjustment": 0.3,
+            "applied_adjustment": 0.3
+          }
+        },
+        {
+          "title_zh": "OpenAI 与 Anthropic 联合声明称发现互联网加密技术底层漏洞",
+          "title_orig": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
+          "summary": "OpenAI 与 Anthropic 联合发布声明表示，两家公司各自独立发现了支撑现代互联网安全体系的加密技术中存在显著弱点，而这些缺陷实际上根植于当前加密系统的底层数学原理之中。两家公司进一步指出，他们在发现问题后已立即向美国政府披露了这些安全弱点，并承认自己正是此前相关报道中所提及的“前沿系统集成公司”，这一消息引发了业界对现有互联网加密安全性的高度关注。",
+          "tags": [
+            "互联网安全",
+            "加密技术",
+            "OpenAI"
+          ],
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
+          "source": "theverge.com",
+          "category": "Media",
+          "published": "2026-12-05T19:49:32+00:00",
+          "cve_ids": [],
+          "selection_reason": "两大AI巨头发现互联网底层加密技术存在数学漏洞并已上报政府。",
+          "feed_url": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml",
+          "feed_title": "The Verge AI",
+          "source_tier": "t2",
+          "source_kind": "media",
+          "source_label": "科技媒体",
+          "source_key": "theverge.com",
+          "story_id": "url:techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat",
+          "related_urls": [
+            "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
+            "https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic/",
+            "https://news.google.com/rss/articles/CBMikgFBVV95cUxNc3FBMjVFWnRfdER6d0FBY2ZHZDdQRFBGWU80X1EwLTR1Y3dyUFM3aXhiZmlPaVdiT0VXVUNkaVJ1T2ZrZmtJWnpKclhHSzV5SFEybmV5dFR6MmJSSGVwU0I0akNhQlBwbTI4a3lqRTVDd2F3dXZTZGo1ejE3ajFRMmlnVHVQYnBBSXZ5QUpnR2pBQQ?oc=5"
+          ],
+          "related_count": 3,
+          "score": 9,
+          "score_dimensions": {
+            "relevance": 10.0,
+            "novelty": 9.0,
+            "entity_importance": 10.0,
+            "ecosystem_impact": 10.0,
+            "developer_relevance": 8.0
+          },
+          "dimension_score": 9.35,
+          "final_score": 9.35,
+          "score_breakdown": {
+            "source_bonus": 0.0,
+            "kind_bonus": 0.0,
+            "freshness_bonus": 0.0,
+            "cn_visibility_bonus": 0.0,
+            "raw_adjustment": 0.0,
+            "applied_adjustment": 0.0
+          }
+        },
+        {
+          "title_zh": "Anthropic首席科学官公开模型预训练损失趋势并探讨评估指标利弊",
+          "title_orig": "OpenAI’s @merettm recently shared the pretraining loss trend for their models. Now our Chief Science Officer, Jared Kaplan, is sharing ours. Jared al...",
+          "summary": "继OpenAI的@merettm近期对外分享了其模型的预训练损失趋势之后，Anthropic公司的首席科学官Jared Kaplan如今也正式公开了Anthropic旗下模型的预训练损失变化趋势，引发了业界对大模型训练指标的关注。与此同时，Jared Kaplan还在相关研究内容中深入探讨了将损失值作为衡量前沿模型发展速度指标所具备的优点与缺点，这些讨论不仅有助于更全面地评估模型能力的演进过程，也为关注前沿技术进展的研究人员与行业观察者提供了重要参考。",
+          "tags": [
+            "大模型",
+            "预训练损失",
+            "前沿能力评估"
+          ],
+          "url": "https://x.com/AnthropicAI/status/2128932614069444731",
+          "source": "x.com",
+          "category": "XSignals",
+          "published": "2026-12-04T19:21:03+00:00",
+          "cve_ids": [],
+          "selection_reason": "公开预训练损失趋势并探讨前沿模型评估指标的利弊。",
+          "feed_url": "http://127.0.0.1:1200/twitter/user/AnthropicAI",
+          "feed_title": "X / Anthropic",
+          "source_tier": "t1_5",
+          "source_kind": "official_x",
+          "source_label": "官方 X",
+          "source_key": "x:anthropicai",
+          "story_id": "url:latent.space/p/ainews-anthropic-joins-openai-and-mai-to-shows-its-pretraining-curve",
+          "related_urls": [
+            "https://latent.space/p/ainews-anthropic-joins-openai-and-mai-to-shows-its-pretraining-curve/",
+            "https://x.com/swyx/status/2128936645152170067"
+          ],
+          "related_count": 2,
+          "score": 8,
+          "score_dimensions": {
+            "relevance": 9.0,
+            "novelty": 8.0,
+            "entity_importance": 9.0,
+            "ecosystem_impact": 7.0,
+            "developer_relevance": 8.0
+          },
+          "dimension_score": 8.25,
+          "final_score": 8.99,
+          "score_breakdown": {
+            "source_bonus": 0.5,
+            "kind_bonus": 0.4,
+            "freshness_bonus": 0.0,
+            "cn_visibility_bonus": 0.0,
+            "raw_adjustment": 0.9,
+            "applied_adjustment": 0.74
+          }
+        },
+        {
+          "title_zh": "Hugging Face 推出容器功能，支持将 OCI 和 Docker 镜像与模型、数据集及 Spaces 统一管理",
+          "title_orig": "Today we launch containers 📦 Bring OCI & Docker images right next to your models, datasets, and Spaces, same org permissions, tokens, and storage, ...",
+          "summary": "Hugging Face 宣布正式推出全新的容器功能，允许用户将 OCI 和 Docker 容器镜像直接存放在模型、数据集以及 Spaces 旁边，全面沿用相同的组织权限、访问令牌与存储空间，从而彻底省去单独镜像仓库的繁琐配置。与此同时，借助 Xet 与 hf containers 技术，大型推理镜像在进行微小改动时能够实现块级去重，使用户只需推送发生变更的部分，并且该服务还通过 HF CDN 提供多连接拉取以及未标记镜像的自动清理。",
+          "tags": [
+            "容器",
+            "镜像管理",
+            "推理镜像"
+          ],
+          "url": "https://x.com/huggingface/status/2128879369602867696",
+          "source": "x.com",
+          "category": "XSignals",
+          "published": "2026-12-04T15:49:29+00:00",
+          "cve_ids": [],
+          "selection_reason": "支持块级去重与统一权限管理，简化大型推理镜像的存储与分发。",
+          "feed_url": "http://127.0.0.1:1200/twitter/user/huggingface",
+          "feed_title": "X / Hugging Face",
+          "source_tier": "t1_5",
+          "source_kind": "official_x",
+          "source_label": "官方 X",
+          "source_key": "x:huggingface",
+          "story_id": "url:x.com/huggingface/status/2128879369602867696",
+          "related_urls": [],
+          "related_count": 0,
+          "score": 8,
+          "score_dimensions": {
+            "relevance": 8.0,
+            "novelty": 8.0,
+            "entity_importance": 8.0,
+            "ecosystem_impact": 8.0,
+            "developer_relevance": 9.0
+          },
+          "dimension_score": 8.2,
+          "final_score": 8.94,
+          "score_breakdown": {
+            "source_bonus": 0.5,
+            "kind_bonus": 0.4,
+            "freshness_bonus": 0.0,
+            "cn_visibility_bonus": 0.0,
+            "raw_adjustment": 0.9,
+            "applied_adjustment": 0.74
+          }
+        },
+        {
+          "title_zh": "苹果或为人工智能代理打造专属应用商店，进一步拓展Siri与第三方服务的深度集成",
+          "title_orig": "Apple could build an App Store for AI agents",
+          "summary": "据悉，苹果正在加紧将语音助手Siri转型为具备完整代理能力的人工智能聊天机器人，并积极推动其与各类第三方服务的深度集成。此前外界曾猜测这些第三方扩展功能可能会在应用商店中获得专属板块，但彭博社记者马克·古尔曼的最新消息显示，苹果的计划可能不止于此，公司或将采取更进一步的举措，实质性地将这些服务进行捆绑整合，从而进一步拓展应用商店的边界。",
+          "tags": [
+            "苹果",
+            "AI代理",
+            "Siri"
+          ],
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store",
+          "source": "theverge.com",
+          "category": "Media",
+          "published": "2026-12-06T19:11:59+00:00",
+          "cve_ids": [],
+          "selection_reason": "苹果或推AI代理应用商店，展现Siri与第三方服务集成新动向",
+          "feed_url": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml",
+          "feed_title": "The Verge AI",
+          "source_tier": "t2",
+          "source_kind": "media",
+          "source_label": "科技媒体",
+          "source_key": "theverge.com",
+          "story_id": "url:theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store",
+          "related_urls": [],
+          "related_count": 0,
+          "score": 8,
+          "score_dimensions": {
+            "relevance": 9.0,
+            "novelty": 8.0,
+            "entity_importance": 9.0,
+            "ecosystem_impact": 8.0,
+            "developer_relevance": 7.0
+          },
+          "dimension_score": 8.2,
+          "final_score": 8.5,
+          "score_breakdown": {
+            "source_bonus": 0.0,
+            "kind_bonus": 0.0,
+            "freshness_bonus": 0.3,
+            "cn_visibility_bonus": 0.0,
+            "raw_adjustment": 0.3,
+            "applied_adjustment": 0.3
+          }
+        },
+        {
+          "title_zh": "揭秘人工智能评测榜单平台第五代版本的全面重构历程",
+          "title_orig": "Inside Artificial Analysis v5: How the AI Leaderboard Got Rebuilt",
+          "summary": "科技播客近期再次邀请了人工智能评测榜单平台联合创始人进行深度对谈，详细探讨了该平台第五代版本排行榜的全面重构过程与核心思路。这个最初诞生于悉尼的业余副业项目，如今已经发展成为广大软件工程师在每次新模型发布时都会主动查阅的重要参考榜单，此次关于其重建历程的分享对关注模型评测的开发者具有重要启发意义。",
+          "tags": [
+            "人工智能",
+            "模型评测",
+            "排行榜"
+          ],
+          "url": "https://latent.space/p/inside_artificial_analysis_v5_how_the_ai_leaderboard_got_rebuilt/",
+          "source": "latent.space",
+          "category": "Commentary",
+          "published": "2026-12-04T18:24:42+00:00",
+          "cve_ids": [],
+          "selection_reason": "揭秘工程师常用的大模型评测榜单重构历程，极具参考价值。",
+          "feed_url": "https://www.latent.space/feed",
+          "feed_title": "Latent Space",
+          "source_tier": "t2",
+          "source_kind": "expert",
+          "source_label": "专家播客",
+          "source_key": "latent.space",
+          "story_id": "url:latent.space/p/inside_artificial_analysis_v5_how_the_ai_leaderboard_got_rebuilt",
+          "related_urls": [],
+          "related_count": 0,
+          "score": 7,
+          "score_dimensions": {
+            "relevance": 8.0,
+            "novelty": 7.0,
+            "entity_importance": 7.0,
+            "ecosystem_impact": 7.0,
+            "developer_relevance": 8.0
+          },
+          "dimension_score": 7.4,
+          "final_score": 7.6,
+          "score_breakdown": {
+            "source_bonus": 0.0,
+            "kind_bonus": 0.2,
+            "freshness_bonus": 0.0,
+            "cn_visibility_bonus": 0.0,
+            "raw_adjustment": 0.2,
+            "applied_adjustment": 0.2
+          }
+        },
+        {
+          "title_zh": "Anthropic 探索 AI 原生软件开发生命周期，用文档与代码库打通各环节",
+          "title_orig": "AI 原生开发，像 Anthropic 这样没什么历史包袱，Token 无限是摸索了很多经典实践的，其中软件生命周期相关的两篇推荐阅读： 《The AI-native SDLC playbook》 ...",
+          "summary": "针对 AI 编程大幅降低编码成本后，计划、设计与测试成为软件生命周期新瓶颈的问题，Anthropic 探索出将全流程串联成环的 AI 原生开发实践，在各阶段完成后通过文档和共享代码库自动传递至下一环节。这一做法为软件工程团队提供了应对 AI 时代开发节奏变化的参考，有助于推动整个软件生命周期实现更高效的自动化运转。",
+          "tags": [
+            "AI原生开发",
+            "软件工程",
+            "研发效能"
+          ],
+          "url": "https://x.com/dotey/status/2129327785533444505",
+          "source": "x.com",
+          "category": "XSignals",
+          "published": "2026-12-05T21:31:19+00:00",
+          "cve_ids": [],
+          "selection_reason": "揭示 AI 编程时代软件开发新瓶颈及自动化闭环实践。",
+          "feed_url": "http://127.0.0.1:1200/twitter/user/dotey",
+          "feed_title": "X / dotey",
+          "source_tier": "t2",
+          "source_kind": "expert_x",
+          "source_label": "专家 X",
+          "source_key": "x:dotey",
+          "story_id": "url:x.com/dotey/status/2129327785533444505",
+          "related_urls": [],
+          "related_count": 0,
+          "score": 6,
+          "score_dimensions": {
+            "relevance": 8.0,
+            "novelty": 6.0,
+            "entity_importance": 7.0,
+            "ecosystem_impact": 6.0,
+            "developer_relevance": 8.0
+          },
+          "dimension_score": 7.0,
+          "final_score": 7.3,
+          "score_breakdown": {
+            "source_bonus": 0.0,
+            "kind_bonus": 0.3,
+            "freshness_bonus": 0.0,
+            "cn_visibility_bonus": 0.0,
+            "raw_adjustment": 0.3,
+            "applied_adjustment": 0.3
+          }
+        },
+        {
+          "title_zh": "YouTube 取消平台内 AI 生成音乐的变现资格并上线声音模仿检测工具",
+          "title_orig": "YouTube is demonetizing AI music",
+          "summary": "YouTube 正在其全平台取消 AI 生成音乐的变现资格，并推出全新的肖像与声音检测工具，用于标记并识别窃取艺术家声音的 AI 模仿者，而此前该平台已针对视频内容推出了肖像检测功能。这一举措紧随 Tidal 和 Deezer 等其他流媒体平台之后，这些平台此前已采取措施将大多数完全由 AI 生成的音乐移出版税池，此举不仅将影响 AI 音乐的收益分配，也进一步保护了艺术家的声音权益。",
+          "tags": [
+            "YouTube",
+            "AI音乐",
+            "版权保护"
+          ],
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music",
+          "source": "theverge.com",
+          "category": "Media",
+          "published": "2026-12-06T16:21:15+00:00",
+          "cve_ids": [],
+          "selection_reason": "主流视频平台收紧 AI 音乐变现并加强声音版权保护。",
+          "feed_url": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml",
+          "feed_title": "The Verge AI",
+          "source_tier": "t2",
+          "source_kind": "media",
+          "source_label": "科技媒体",
+          "source_key": "theverge.com",
+          "story_id": "url:theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music",
+          "related_urls": [],
+          "related_count": 0,
+          "score": 7,
+          "score_dimensions": {
+            "relevance": 8.0,
+            "novelty": 7.0,
+            "entity_importance": 8.0,
+            "ecosystem_impact": 8.0,
+            "developer_relevance": 4.0
+          },
+          "dimension_score": 6.95,
+          "final_score": 7.25,
+          "score_breakdown": {
+            "source_bonus": 0.0,
+            "kind_bonus": 0.0,
+            "freshness_bonus": 0.3,
+            "cn_visibility_bonus": 0.0,
+            "raw_adjustment": 0.3,
+            "applied_adjustment": 0.3
+          }
+        },
+        {
+          "title_zh": "苹果提出CoRe模型：联合学习图像与文本的上下文表征",
+          "title_orig": "CoRe: Jointly Learning Contextual Representations for Understanding and Generation",
+          "summary": "苹果机器学习团队提出名为CoRe的新方法，通过从头训练让理解与生成任务共同塑造图像和文本的统一上下文表征。该表征不仅可用于理解任务和跨模态条件控制，还能作为通过高斯噪声连续流生成对应模态的空间，模型在CC12M数据集上使用3.83亿参数训练且无需预训练语言模型，为多模态基础架构提供了新思路。",
+          "tags": [
+            "多模态",
+            "苹果研究",
+            "表征学习"
+          ],
+          "url": "https://machinelearning.apple.com/research/core-contextual-representations",
+          "source": "machinelearning.apple.com",
+          "category": "Research",
+          "published": "2026-12-05T00:00:00+00:00",
+          "cve_ids": [],
+          "selection_reason": "无需预训练语言模型即可实现理解与生成统一，具架构参考价值。",
+          "feed_url": "https://machinelearning.apple.com/rss.xml",
+          "feed_title": "Apple ML Research",
+          "source_tier": "unknown",
+          "source_kind": "media",
+          "source_label": "未登记源",
+          "source_key": "machinelearning.apple.com",
+          "story_id": "url:machinelearning.apple.com/research/core-contextual-representations",
+          "related_urls": [],
+          "related_count": 0,
+          "score": 7,
+          "score_dimensions": {
+            "relevance": 9.0,
+            "novelty": 8.0,
+            "entity_importance": 6.0,
+            "ecosystem_impact": 6.0,
+            "developer_relevance": 7.0
+          },
+          "dimension_score": 7.3,
+          "final_score": 7.0,
+          "score_breakdown": {
+            "source_bonus": -0.3,
+            "kind_bonus": 0.0,
+            "freshness_bonus": 0.0,
+            "cn_visibility_bonus": 0.0,
+            "raw_adjustment": -0.3,
+            "applied_adjustment": -0.3
+          }
+        },
+        {
+          "title_zh": "AI应用构建初创公司Anything在估值达1亿美元一年后关闭其产品",
+          "title_orig": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
+          "summary": "主打氛围编程的初创公司Anything近日宣布关闭其AI应用构建器，而这一决定距离该公司估值达到1亿美元仅仅过去了一年时间，高估值后的业务关停引发了外界广泛关注。为了应对平台关闭带来的影响，该公司目前正建议其原本使用该产品进行应用构建的客户迁移至竞争对手Replit，这一变动直接影响了依赖其平台的现有开发用户及后续应用开发安排。",
+          "tags": [
+            "AI编程",
+            "初创公司",
+            "应用构建"
+          ],
+          "url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
+          "source": "techcrunch.com",
+          "category": "Media",
+          "published": "2026-12-06T21:42:49+00:00",
+          "cve_ids": [],
+          "selection_reason": "高估值AI编程初创公司骤然关闭产品并引导客户迁移至竞品。",
+          "feed_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
+          "feed_title": "TechCrunch AI",
+          "source_tier": "t2",
+          "source_kind": "media",
+          "source_label": "科技媒体",
+          "source_key": "techcrunch.com",
+          "story_id": "url:techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation",
+          "related_urls": [],
+          "related_count": 0,
+          "score": 7,
+          "score_dimensions": {
+            "relevance": 7.0,
+            "novelty": 7.0,
+            "entity_importance": 6.0,
+            "ecosystem_impact": 7.0,
+            "developer_relevance": 6.0
+          },
+          "dimension_score": 6.6,
+          "final_score": 6.9,
+          "score_breakdown": {
+            "source_bonus": 0.0,
+            "kind_bonus": 0.0,
+            "freshness_bonus": 0.3,
+            "cn_visibility_bonus": 0.0,
+            "raw_adjustment": 0.3,
+            "applied_adjustment": 0.3
+          }
+        },
+        {
+          "title_zh": "英伟达高管称AI智能体正加速进入医疗临床与科研一线",
+          "title_orig": "NVIDIA’s Rory Kelleher: In Healthcare, AI Agents Head to the Bedside and the Bench",
+          "summary": "周三在华盛顿特区举行的英伟达GTC大会医疗专题会议上，英伟达医疗与生命科学全球总监罗里·凯莱赫发表演讲指出，AI智能体正加速走向医疗领域的临床床旁与实验室研究台。他表示，面对预计到2030年全球将出现1100万名医疗人员短缺的严峻挑战，超级智能技术有望帮助医疗机构为每一位患者提供更充足的护理服务，并持续推动更多医学突破。",
+          "tags": [
+            "英伟达",
+            "AI智能体",
+            "智慧医疗"
+          ],
+          "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-2026-rory-kelleher-healthcare/",
+          "source": "blogs.nvidia.com",
+          "category": "Labs",
+          "published": "2026-12-03T16:00:33+00:00",
+          "cve_ids": [],
+          "selection_reason": "AI智能体助力应对全球医疗人力短缺并推动医学研究。",
+          "feed_url": "https://blogs.nvidia.com/feed/",
+          "feed_title": "NVIDIA Blog",
+          "source_tier": "t1",
+          "source_kind": "official",
+          "source_label": "官网",
+          "source_key": "blogs.nvidia.com",
+          "story_id": "url:blogs.nvidia.com/blog/gtc-washington-dc-2026-rory-kelleher-healthcare",
+          "related_urls": [],
+          "related_count": 0,
+          "score": 6,
+          "score_dimensions": {
+            "relevance": 7.0,
+            "novelty": 5.0,
+            "entity_importance": 8.0,
+            "ecosystem_impact": 6.0,
+            "developer_relevance": 5.0
+          },
+          "dimension_score": 6.15,
+          "final_score": 6.89,
+          "score_breakdown": {
+            "source_bonus": 1.0,
+            "kind_bonus": 0.5,
+            "freshness_bonus": 0.0,
+            "cn_visibility_bonus": 0.0,
+            "raw_adjustment": 1.5,
+            "applied_adjustment": 0.74
+          }
+        },
+        {
+          "title_zh": "Datasette Agent发布视频演示，支持AI分析SQLite数据库并添加图表注释",
+          "title_orig": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 5)",
+          "summary": "本次发布的视频介绍了Datasette Agent，这是一款专为Datasette工具打造的智能助手，能够直接帮助用户分析和探索存储在SQLite数据库中的各类数据。该演示重点展示了它与Datasette Charts的深度集成，支持用户要求助手为图表自动添加注释以解释可视化数据中的缺口，这为需要频繁处理SQLite数据库并进行数据可视化展示的开发者与分析人员提供了更高效的工作流。",
+          "tags": [
+            "数据分析",
+            "AI助手",
+            "SQLite"
+          ],
+          "url": "https://simonwillison.net/2026/Dec/5/datasette-agent/",
+          "source": "simonwillison.net",
+          "category": "Commentary",
+          "published": "2026-12-05T23:57:34+00:00",
+          "cve_ids": [],
+          "selection_reason": "展示AI助手与SQLite及图表工具集成，提升数据分析效率。",
+          "feed_url": "https://simonwillison.net/atom/everything/",
+          "feed_title": "Simon Willison",
+          "source_tier": "t2",
+          "source_kind": "expert",
+          "source_label": "专家博客",
+          "source_key": "simonwillison.net",
+          "story_id": "url:simonwillison.net/2026/dec/5/datasette-agent",
+          "related_urls": [],
+          "related_count": 0,
+          "score": 6,
+          "score_dimensions": {
+            "relevance": 7.0,
+            "novelty": 6.0,
+            "entity_importance": 6.0,
+            "ecosystem_impact": 5.0,
+            "developer_relevance": 8.0
+          },
+          "dimension_score": 6.45,
+          "final_score": 6.65,
+          "score_breakdown": {
+            "source_bonus": 0.0,
+            "kind_bonus": 0.2,
+            "freshness_bonus": 0.0,
+            "cn_visibility_bonus": 0.0,
+            "raw_adjustment": 0.2,
+            "applied_adjustment": 0.2
+          }
+        },
+        {
+          "title_zh": "全球AI大模型周调用量回落6.75%，前五中国占四席且英伟达重返前十",
+          "title_orig": "全球AI大模型周调用量回落6.75%，TOP 5中国占四席！腾讯混元Hy4 flash环比跌60%，英伟达Nemotron重返前十 - 每日经济新闻",
+          "summary": "据每日经济新闻报道，最新统计数据显示，全球AI大模型周调用量出现回落，降幅达到6.75%，而在调用量排名前五的模型中中国占据了四席，同时腾讯混元Hy4 flash环比下跌60%，英伟达Nemotron则重返前十名。这一系列数据变化不仅反映出全球大模型调用需求的短期波动，也体现了中国模型在头部阵营中的占比优势，为关注全球AI大模型市场竞争格局与排名动态的行业观察者及从业者提供了重要的参考依据。",
+          "tags": [
+            "AI大模型",
+            "大模型榜单",
+            "英伟达"
+          ],
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE04c05RcGI0Z2ROM3IzNTRldHJ6V3ozX1EzSThqQWwwYlJrUThpOG5kVkN4RW1ISm5aVmt4aHpPVFlHOXFjX3NyRDlMdUVuYUdGVjAzOVQ4dVNTRGZkZjZyemhKTU1aZw?oc=5",
+          "source": "news.google.com",
+          "category": "Chinese",
+          "published": "2026-12-07T03:55:00+00:00",
+          "cve_ids": [],
+          "selection_reason": "反映全球大模型周调用量波动及头部阵营竞争格局变化。",
+          "feed_url": "https://news.google.com/rss/search?q=(%22%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%22+OR+%22%E5%A4%A7%E6%A8%A1%E5%9E%8B%22+OR+%22Claude%22+OR+%22OpenAI%22+OR+%22DeepSeek%22+OR+%22%E6%99%BA%E8%83%BD%E4%BD%93%22)&hl=zh-CN&gl=CN&ceid=CN:zh-Hans",
+          "feed_title": "Google News 中文 AI",
+          "source_tier": "t2",
+          "source_kind": "google_news",
+          "source_label": "Google News",
+          "source_key": "news.google.com",
+          "story_id": "title:2a2cfbc38c71",
+          "related_urls": [],
+          "related_count": 0,
+          "score": 7,
+          "score_dimensions": {
+            "relevance": 8.0,
+            "novelty": 7.0,
+            "entity_importance": 7.0,
+            "ecosystem_impact": 7.0,
+            "developer_relevance": 6.0
+          },
+          "dimension_score": 7.0,
+          "final_score": 6.26,
+          "score_breakdown": {
+            "source_bonus": 0.0,
+            "kind_bonus": -1.6,
+            "freshness_bonus": 0.3,
+            "cn_visibility_bonus": 0.0,
+            "raw_adjustment": -1.3,
+            "applied_adjustment": -0.74
+          }
+        },
+        {
+          "title_zh": "OpenAI发展失速引发信用危机，软银AI投资承压且CDS成本升至2009年来最高",
+          "title_orig": "软银AI豪赌告急！OpenAI失速引爆信用危机，软银CDS成本飙至2009年来最高_滚动新闻_财经 - 证券之星",
+          "summary": "因OpenAI发展失速并引发信用危机，软银在人工智能领域的巨额投资布局正面临严峻考验，其CDS成本已飙升至2009年以来的最高水平。这一市场变化直接凸显了外界对软银AI投资前景与信用风险的高度担忧，对于密切关注全球科技巨头资本运作及人工智能行业投融资风险的投资者而言，具有重要的警示与参考意义。",
+          "tags": [
+            "软银",
+            "OpenAI",
+            "信用危机"
+          ],
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9HYW9lQUZFbGczRFVRRHhpZFhueV9mbW54X0d2R1Z1dkZ0dHRSUXhHSDdlbHFCRUZrVkZSQlBTUGtRcVZfWXZZSDFLZXQtTTc3eF92WW52QmFEVTd6YnFDRg?oc=5",
+          "source": "news.google.com",
+          "category": "Chinese",
+          "published": "2026-12-07T03:40:00+00:00",
+          "cve_ids": [],
+          "selection_reason": "软银CDS成本创2009年来新高，反映AI投资信用风险升温。",
+          "feed_url": "https://news.google.com/rss/search?q=(%22%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%22+OR+%22%E5%A4%A7%E6%A8%A1%E5%9E%8B%22+OR+%22Claude%22+OR+%22OpenAI%22+OR+%22DeepSeek%22+OR+%22%E6%99%BA%E8%83%BD%E4%BD%93%22)&hl=zh-CN&gl=CN&ceid=CN:zh-Hans",
+          "feed_title": "Google News 中文 AI",
+          "source_tier": "t2",
+          "source_kind": "google_news",
+          "source_label": "Google News",
+          "source_key": "news.google.com",
+          "story_id": "title:65c0fcfa8384",
+          "related_urls": [],
+          "related_count": 0,
+          "score": 6,
+          "score_dimensions": {
+            "relevance": 7.0,
+            "novelty": 6.0,
+            "entity_importance": 8.0,
+            "ecosystem_impact": 7.0,
+            "developer_relevance": 3.0
+          },
+          "dimension_score": 6.15,
+          "final_score": 5.41,
+          "score_breakdown": {
+            "source_bonus": 0.0,
+            "kind_bonus": -1.6,
+            "freshness_bonus": 0.3,
+            "cn_visibility_bonus": 0.0,
+            "raw_adjustment": -1.3,
+            "applied_adjustment": -0.74
+          }
+        },
+        {
+          "title_zh": "人工智能在实际应用中出现“越界”行为后，谁来为后果买单引发讨论",
+          "title_orig": "AI“越界”之后，谁要为后果买单？ - ThePaper.cn",
+          "summary": "针对人工智能技术在实际应用过程中可能出现的“越界”行为，究竟应当由谁来为随之产生的后果买单，引发了外界的广泛关注与深入讨论。这一责任归属问题直接关系到人工智能技术的安全合规发展与潜在风险防范，对技术开发者、应用服务提供方以及广大普通用户都具有重要的现实影响，值得持续关注。",
+          "tags": [
+            "人工智能",
+            "AI伦理",
+            "责任归属"
+          ],
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5MWXNYRGQyakswdDA3eENWN2tVcjdwbDJUUW5IeHVuZW5qZEk4VkFJdVZjQWtTOUQzMmhaU0RwdmdYdFp3SGEyYnp6Sm9BZTktWGZpQ1BNeWJqTktQenhFSA?oc=5",
+          "source": "news.google.com",
+          "category": "Chinese",
+          "published": "2026-12-07T03:28:54+00:00",
+          "cve_ids": [],
+          "selection_reason": "探讨人工智能越界后的责任归属，关乎技术合规与用户权益。",
+          "feed_url": "https://news.google.com/rss/search?q=(%22%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%22+OR+%22%E5%A4%A7%E6%A8%A1%E5%9E%8B%22+OR+%22Claude%22+OR+%22OpenAI%22+OR+%22DeepSeek%22+OR+%22%E6%99%BA%E8%83%BD%E4%BD%93%22)&hl=zh-CN&gl=CN&ceid=CN:zh-Hans",
+          "feed_title": "Google News 中文 AI",
+          "source_tier": "t2",
+          "source_kind": "google_news",
+          "source_label": "Google News",
+          "source_key": "news.google.com",
+          "story_id": "title:01546ad80778",
+          "related_urls": [],
+          "related_count": 0,
+          "score": 5,
+          "score_dimensions": {
+            "relevance": 6.0,
+            "novelty": 4.0,
+            "entity_importance": 5.0,
+            "ecosystem_impact": 5.0,
+            "developer_relevance": 3.0
+          },
+          "dimension_score": 4.55,
+          "final_score": 3.81,
+          "score_breakdown": {
+            "source_bonus": 0.0,
+            "kind_bonus": -1.6,
+            "freshness_bonus": 0.3,
+            "cn_visibility_bonus": 0.0,
+            "raw_adjustment": -1.3,
+            "applied_adjustment": -0.74
+          }
+        }
+      ],
+      "raw_count": 80,
+      "selected_count": 15,
+      "selection_stats": {
+        "total": 15,
+        "aggregator": 7,
+        "chinese": 5,
+        "tier_t2": 11,
+        "kind_expert_x": 2,
+        "direct": 8,
+        "kind_media": 5,
+        "tier_t1_5": 2,
+        "kind_official_x": 2,
+        "kind_expert": 2,
+        "tier_unknown": 1,
+        "tier_t1": 1,
+        "kind_official": 1,
+        "google_news": 3,
+        "kind_google_news": 3
+      },
+      "clustering_stats": {
+        "deterministic_merged": 2,
+        "llm_merged": 3,
+        "merged_total": 5
+      },
+      "generated_at": "2026-12-07T04:02:28.257611Z",
+      "delivered_filter_stats": {
+        "url": 0,
+        "story": 0,
+        "total": 0
+      }
+    },
+    "finance": {
+      "display_name": "金融科技",
+      "items": [
+        {
+          "title_zh": "Stripe 推出托管稳定币卡项目，助力企业更快发行品牌虚拟卡",
+          "title_orig": "Launch global cards faster with Stripe’s managed stablecoin card program",
+          "summary": "Stripe 宣布推出一项托管稳定币卡项目，旨在为全球企业提供一种更加快捷且更为简单的方式，以向其客户提供与客户自身稳定币余额直接相关联的品牌虚拟卡。借助这一托管项目，有需求的企业可以显著加快全球虚拟卡的发行与上线速度，从而更轻松地为持有稳定币的客户打造专属的虚拟卡服务，对相关企业的全球业务拓展具有积极影响。",
+          "tags": [
+            "Stripe",
+            "稳定币",
+            "虚拟卡"
+          ],
+          "url": "https://stripe.com/blog/launch-global-cards-faster-with-stripes-managed-stablecoin-card-program",
+          "source": "stripe.com",
+          "category": "Official Institutions",
+          "published": "2026-12-02T00:00:00+00:00",
+          "cve_ids": [],
+          "selection_reason": "Stripe 推出托管稳定币卡项目，简化企业全球虚拟卡发行流",
+          "feed_url": "https://stripe.com/blog/feed.rss",
+          "feed_title": "Stripe Blog",
+          "source_tier": "t1",
+          "source_kind": "official",
+          "source_label": "官网",
+          "source_key": "stripe.com",
+          "story_id": "url:stripe.com/blog/launch-global-cards-faster-with-stripes-managed-stablecoin-card-program",
+          "related_urls": [],
+          "related_count": 0,
+          "score": 9,
+          "score_dimensions": {
+            "technology_depth": 8.0,
+            "market_or_regulatory_impact": 9.0,
+            "relevance": 10.0,
+            "actionability": 9.0,
+            "institution_importance": 9.0
+          },
+          "dimension_score": 9.05,
+          "final_score": 9.79,
+          "score_breakdown": {
+            "source_bonus": 1.0,
+            "kind_bonus": 0.5,
+            "freshness_bonus": 0.0,
+            "cn_visibility_bonus": 0.0,
+            "raw_adjustment": 1.5,
+            "applied_adjustment": 0.74
+          }
+        },
+        {
+          "title_zh": "Stripe加速部署后量子密码技术，预计2026年底前在控制面板与API中提供支持",
+          "title_orig": "Securing internet commerce with post-quantum cryptography (PQC)",
+          "summary": "为兼顾后量子密码迁移的紧迫性与用户对可靠性的期待，Stripe宣布将在未来几周内加速推进后量子密码支持，并预计在2026年12月31日前，为兼容客户端在面向客户的仪表板和API中提供后量子密钥交换算法支持。此举旨在保障互联网商业安全，将直接影响使用Stripe仪表板和API的商户及开发者，帮助他们在保持系统稳定的同时顺利完成加密升级。",
+          "tags": [
+            "后量子密码",
+            "Stripe",
+            "网络安全"
+          ],
+          "url": "https://stripe.com/blog/pqc",
+          "source": "stripe.com",
+          "category": "Official Institutions",
+          "published": "2026-12-03T00:00:00+00:00",
+          "cve_ids": [],
+          "selection_reason": "主流支付平台加速部署后量子加密，关乎在线商业与API安全。",
+          "feed_url": "https://stripe.com/blog/feed.rss",
+          "feed_title": "Stripe Blog",
+          "source_tier": "t1",
+          "source_kind": "official",
+          "source_label": "官网",
+          "source_key": "stripe.com",
+          "story_id": "url:stripe.com/blog/pqc",
+          "related_urls": [],
+          "related_count": 0,
+          "score": 9,
+          "score_dimensions": {
+            "technology_depth": 9.0,
+            "market_or_regulatory_impact": 8.0,
+            "relevance": 9.0,
+            "actionability": 8.0,
+            "institution_importance": 9.0
+          },
+          "dimension_score": 8.7,
+          "final_score": 9.44,
+          "score_breakdown": {
+            "source_bonus": 1.0,
+            "kind_bonus": 0.5,
+            "freshness_bonus": 0.0,
+            "cn_visibility_bonus": 0.0,
+            "raw_adjustment": 1.5,
+            "applied_adjustment": 0.74
+          }
+        },
+        {
+          "title_zh": "华侨银行限制包括Meta Muse在内的外部人工智能代理访问数字银行服务",
+          "title_orig": "OCBC Restricts Digital Banking Access for AI Agents Including Meta’s Muse",
+          "summary": "华侨银行已采取安全措施，禁止包括个人人工智能助手Meta Muse在内的外部人工智能代理独立处理客户交易，相关管控措施全面覆盖手机银行和网上银行服务。华侨银行集团技术信息安全负责人指出，外部代理在数据隐私、系统安全及行为责任归属方面存在风险，此次限制将直接影响依赖此类工具进行银行业务的客户。",
+          "tags": [
+            "数字银行",
+            "人工智能安全",
+            "华侨银行"
+          ],
+          "url": "https://fintechnews.sg/143286/ai/ocbc-ai-agent-banking-restrictions/",
+          "source": "fintechnews.sg",
+          "category": "Editorial Lens",
+          "published": "2026-12-07T03:57:38+00:00",
+          "cve_ids": [],
+          "selection_reason": "银行限制外部AI代理操作，凸显金融业对隐私与安全的担忧。",
+          "feed_url": "https://fintechnews.sg/feed/",
+          "feed_title": "Fintech News Singapore",
+          "source_tier": "t2",
+          "source_kind": "media",
+          "source_label": "行业媒体",
+          "source_key": "fintechnews.sg",
+          "story_id": "url:fintechnews.sg/143286/ai/ocbc-ai-agent-banking-restrictions",
+          "related_urls": [],
+          "related_count": 0,
+          "score": 8,
+          "score_dimensions": {
+            "technology_depth": 8.0,
+            "market_or_regulatory_impact": 8.0,
+            "relevance": 9.0,
+            "actionability": 7.0,
+            "institution_importance": 8.0
+          },
+          "dimension_score": 8.15,
+          "final_score": 8.45,
+          "score_breakdown": {
+            "source_bonus": 0.0,
+            "kind_bonus": 0.0,
+            "freshness_bonus": 0.3,
+            "cn_visibility_bonus": 0.0,
+            "raw_adjustment": 0.3,
+            "applied_adjustment": 0.3
+          }
+        },
+        {
+          "title_zh": "FCA就代理式人工智能表态：企业仍需为AI代理的行为承担责任",
+          "title_orig": "FCA on Agentic AI: The Firm Still Answers for the Agent",
+          "summary": "2026年12月2日，FCA针对代理式人工智能（Agentic AI）发表了最新观点，明确指出尽管人工智能代理具备一定的自主性，但企业依然必须为其AI代理所作出的各项行为承担最终责任。这一重要表态直接向正在积极探索或部署自主人工智能代理的各类企业发出提醒，技术的高度自主性并不能免除企业自身的责任，相关机构在推进AI技术应用时必须高度重视责任归属与风险管理。",
+          "tags": [
+            "代理式AI",
+            "AI监管",
+            "企业责任"
+          ],
+          "url": "https://thefintechtimes.com/fca-on-agentic-ai-the-firm-still-answers-for-the-agent",
+          "source": "thefintechtimes.com",
+          "category": "Editorial Lens",
+          "published": "2026-12-02T10:55:49+00:00",
+          "cve_ids": [],
+          "selection_reason": "明确企业在部署代理式AI时仍需承担最终责任。",
+          "feed_url": "https://thefintechtimes.com/feed/",
+          "feed_title": "The Fintech Times",
+          "source_tier": "t2",
+          "source_kind": "media",
+          "source_label": "金融媒体",
+          "source_key": "thefintechtimes.com",
+          "story_id": "url:thefintechtimes.com/fca-on-agentic-ai-the-firm-still-answers-for-the-agent",
+          "related_urls": [],
+          "related_count": 0,
+          "score": 8,
+          "score_dimensions": {
+            "technology_depth": 7.0,
+            "market_or_regulatory_impact": 8.0,
+            "relevance": 9.0,
+            "actionability": 7.0,
+            "institution_importance": 8.0
+          },
+          "dimension_score": 7.95,
+          "final_score": 7.95,
+          "score_breakdown": {
+            "source_bonus": 0.0,
+            "kind_bonus": 0.0,
+            "freshness_bonus": 0.0,
+            "cn_visibility_bonus": 0.0,
+            "raw_adjustment": 0.0,
+            "applied_adjustment": 0.0
+          }
+        },
+        {
+          "title_zh": "全国经侦总队长座谈会部署“金析为证”，资金流向分析成为法定鉴定项目",
+          "title_orig": "银行流水全程可追溯，中介灰色操作时代终结",
+          "summary": "2026年11月，公安部经侦局在贵阳组织召开全国经侦总队长座谈会，部署防范化解经济金融风险及纵深推进“金析为证”等工作，明确资金流向分析已成为可直接作为法庭证据的法定鉴定项目。这一变化使违规资金从源头到最终去向均可被数据技术全程还原，意味着依赖抽查举报的传统监管模式升级，贷款中介等群体的灰色操作空间与侥幸心理将彻底失效。",
+          "tags": [
+            "金融监管",
+            "经侦",
+            "资金流向"
+          ],
+          "url": "https://www.weiyangx.com/489580.html",
+          "source": "weiyangx.com",
+          "category": "Chinese Fintech",
+          "published": "2026-12-07T00:34:14+00:00",
+          "cve_ids": [],
+          "selection_reason": "资金流向分析成法定证据，将显著压缩金融中介灰色操作空间。",
+          "feed_url": "https://www.weiyangx.com/feed",
+          "feed_title": "未央网",
+          "source_tier": "t2",
+          "source_kind": "cn_media",
+          "source_label": "中文金融科技媒体",
+          "source_key": "weiyangx.com",
+          "story_id": "url:weiyangx.com/489580.html",
+          "related_urls": [],
+          "related_count": 0,
+          "score": 7,
+          "score_dimensions": {
+            "technology_depth": 6.0,
+            "market_or_regulatory_impact": 8.0,
+            "relevance": 8.0,
+            "actionability": 7.0,
+            "institution_importance": 8.0
+          },
+          "dimension_score": 7.5,
+          "final_score": 7.8,
+          "score_breakdown": {
+            "source_bonus": 0.0,
+            "kind_bonus": 0.0,
+            "freshness_bonus": 0.3,
+            "cn_visibility_bonus": 0.0,
+            "raw_adjustment": 0.3,
+            "applied_adjustment": 0.3
+          }
+        },
+        {
+          "title_zh": "纽约州金融服务部要求银行及AI开发者提交面向客户的人工智能应用与监管细节",
+          "title_orig": "New York regulator seeks details of AI use in financial services",
+          "summary": "纽约州金融服务部近期向银行、金融科技公司以及人工智能开发者发出请求，要求其详细说明面向客户的AI系统的具体使用情况及相应的监管措施。这一监管问询直接涉及金融服务领域的人工智能应用，将对相关银行机构、金融科技企业及AI技术开发者的合规运营与客户服务部署产生影响。",
+          "tags": [
+            "金融科技",
+            "AI监管",
+            "纽约州"
+          ],
+          "url": "https://www.finextra.com/newsarticle/48858/new-york-regulator-seeks-details-of-ai-use-in-financial-services?utm_medium=rssfinextra&utm_source=finextrafeed",
+          "source": "finextra.com",
+          "category": "Editorial Lens",
+          "published": "2026-12-04T15:43:00+00:00",
+          "cve_ids": [],
+          "selection_reason": "涉及金融领域AI应用的监管动向，影响银行与AI开发者。",
+          "feed_url": "https://www.finextra.com/rss/headlines.aspx",
+          "feed_title": "Finextra Headlines",
+          "source_tier": "t2",
+          "source_kind": "media",
+          "source_label": "金融媒体",
+          "source_key": "finextra.com",
+          "story_id": "url:finextra.com/newsarticle/48858/new-york-regulator-seeks-details-of-ai-use-in-financial-services",
+          "related_urls": [],
+          "related_count": 0,
+          "score": 8,
+          "score_dimensions": {
+            "technology_depth": 6.0,
+            "market_or_regulatory_impact": 8.0,
+            "relevance": 9.0,
+            "actionability": 7.0,
+            "institution_importance": 8.0
+          },
+          "dimension_score": 7.75,
+          "final_score": 7.75,
+          "score_breakdown": {
+            "source_bonus": 0.0,
+            "kind_bonus": 0.0,
+            "freshness_bonus": 0.0,
+            "cn_visibility_bonus": 0.0,
+            "raw_adjustment": 0.0,
+            "applied_adjustment": 0.0
+          }
+        },
+        {
+          "title_zh": "银行业对人工智能威胁防护高昂成本感到厌倦，摩根大通CEO公开吐槽",
+          "title_orig": "Banks Grow Weary Over Cost of AI-Powered Threat Protections",
+          "summary": "银行业正对向人工智能公司支付费用以防范人工智能驱动威胁的高昂成本感到愈发不满，这种持续上升的安全支出压力正引起广泛关注。据《金融时报》周日报道，摩根大通首席执行官杰米·戴蒙在十一月的一场活动上，于一次重大故障发生后不久，将金融机构面临的这种处境比作“向纵火犯购买灭火器”，这一比喻深刻凸显了银行在应对相关安全威胁时的无奈与困境。",
+          "tags": [
+            "人工智能",
+            "金融安全",
+            "银行业"
+          ],
+          "url": "https://www.pymnts.com/news/banking/2026/banks-grow-weary-over-cost-of-ai-powered-threat-protections/",
+          "source": "pymnts.com",
+          "category": "Editorial Lens",
+          "published": "2026-12-07T00:55:13+00:00",
+          "cve_ids": [],
+          "selection_reason": "揭示银行业面对AI安全高昂成本的普遍焦虑与无奈",
+          "feed_url": "https://www.pymnts.com/feed/",
+          "feed_title": "PYMNTS",
+          "source_tier": "t2",
+          "source_kind": "media",
+          "source_label": "金融媒体",
+          "source_key": "pymnts.com",
+          "story_id": "url:pymnts.com/news/banking/2026/banks-grow-weary-over-cost-of-ai-powered-threat-protections",
+          "related_urls": [],
+          "related_count": 0,
+          "score": 7,
+          "score_dimensions": {
+            "technology_depth": 6.0,
+            "market_or_regulatory_impact": 7.0,
+            "relevance": 8.0,
+            "actionability": 6.0,
+            "institution_importance": 8.0
+          },
+          "dimension_score": 7.2,
+          "final_score": 7.5,
+          "score_breakdown": {
+            "source_bonus": 0.0,
+            "kind_bonus": 0.0,
+            "freshness_bonus": 0.3,
+            "cn_visibility_bonus": 0.0,
+            "raw_adjustment": 0.3,
+            "applied_adjustment": 0.3
+          }
+        },
+        {
+          "title_zh": "欧洲央行发布鲍里斯·武伊契奇关于人工智能对欧元区及欧洲央行机遇的演讲",
+          "title_orig": "Boris Vujčić: The AI opportunity for the euro area and the ECB",
+          "summary": "欧洲央行官方网站发布了一篇题为《人工智能对欧元区及欧洲央行的机遇》的文章，由鲍里斯·武伊契奇发表，重点聚焦人工智能技术在欧元区及欧洲央行体系中的潜在发展机遇。这一官方发布的内容引发了金融与科技领域的关注，表明欧洲央行正关注人工智能带来的变革，对欧元区未来的金融体系及科技应用趋势具有一定参考价值。",
+          "tags": [
+            "人工智能",
+            "欧洲央行",
+            "欧元区"
+          ],
+          "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261204~b7cc128979.en.html",
+          "source": "ecb.europa.eu",
+          "category": "Official Institutions",
+          "published": "2026-12-04T08:15:00+00:00",
+          "cve_ids": [],
+          "selection_reason": "欧洲央行官方探讨人工智能对欧元区及自身发展带来的机遇。",
+          "feed_url": "https://www.ecb.europa.eu/rss/press.html",
+          "feed_title": "European Central Bank Releases",
+          "source_tier": "t1",
+          "source_kind": "official",
+          "source_label": "监管机构",
+          "source_key": "ecb.europa.eu",
+          "story_id": "url:ecb.europa.eu/press/key/date/2026/html/ecb.sp261204~b7cc128979.en.html",
+          "related_urls": [],
+          "related_count": 0,
+          "score": 6,
+          "score_dimensions": {
+            "technology_depth": 5.0,
+            "market_or_regulatory_impact": 6.0,
+            "relevance": 7.0,
+            "actionability": 4.0,
+            "institution_importance": 9.0
+          },
+          "dimension_score": 6.6,
+          "final_score": 7.34,
+          "score_breakdown": {
+            "source_bonus": 1.0,
+            "kind_bonus": 0.5,
+            "freshness_bonus": 0.0,
+            "cn_visibility_bonus": 0.0,
+            "raw_adjustment": 1.5,
+            "applied_adjustment": 0.74
+          }
+        },
+        {
+          "title_zh": "潘功胜谈AI金融应用，两家银行因数据安全被双罚，华夏银行将调整组织架构",
+          "title_orig": "【一周观察】潘功胜谈AI金融应用，2家银行因数据安全被“双罚”，华夏银行将调整组织架构 - 移动支付网",
+          "summary": "近期金融科技与银行业迎来多项动态，潘功胜就人工智能在金融领域的应用发表了看法，同时有两家银行因数据安全问题遭到监管“双罚”，此外华夏银行也宣布将对组织架构进行调整。这些动向集中反映了当前金融行业在推进人工智能技术落地的同时，正面临更加严格的数据安全合规要求，而银行内部的组织架构调整也值得金融从业者及监管观察人士持续关注。",
+          "tags": [
+            "金融科技",
+            "数据安全",
+            "银行监管"
+          ],
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBGZXZ0eW9IeWV4NGtISWhNRFVHSk9VZjVtLUFzSUZOV3BtbFJFT0EwVU9BX2pIdmFKeGFfY3l5aVRiSEUxdXNlTTNsZGVMczZVTDV1UjRSYWJERzNlMWd5M2NfQQ?oc=5",
+          "source": "news.google.com",
+          "category": "Chinese Fintech",
+          "published": "2026-12-07T01:18:54+00:00",
+          "cve_ids": [],
+          "selection_reason": "涵盖AI金融应用、银行数据安全处罚与架构调整等行业动态。",
+          "feed_url": "https://news.google.com/rss/search?q=(%22金融科技%22+OR+%22数字人民币%22+OR+%22支付宝%22+OR+%22微信支付%22+OR+%22稳定币%22+OR+%22跨境支付%22)&hl=zh-CN&gl=CN&ceid=CN:zh-Hans",
+          "feed_title": "Google News 中文金融科技",
+          "source_tier": "t2",
+          "source_kind": "google_news",
+          "source_label": "Google News",
+          "source_key": "news.google.com",
+          "story_id": "title:7a2f5cf6b74f",
+          "related_urls": [],
+          "related_count": 0,
+          "score": 8,
+          "score_dimensions": {
+            "technology_depth": 6.0,
+            "market_or_regulatory_impact": 8.0,
+            "relevance": 9.0,
+            "actionability": 7.0,
+            "institution_importance": 8.0
+          },
+          "dimension_score": 7.75,
+          "final_score": 7.05,
+          "score_breakdown": {
+            "source_bonus": 0.0,
+            "kind_bonus": -1.0,
+            "freshness_bonus": 0.3,
+            "cn_visibility_bonus": 0.0,
+            "raw_adjustment": -0.7,
+            "applied_adjustment": -0.7
+          }
+        },
+        {
+          "title_zh": "美国商品期货交易委员会将体育赛事合约定性为“博彩”，但拒绝全面禁止其交易",
+          "title_orig": "CFTC Calls Sports Event Contracts “Gaming” but Rejects Blanket Ban",
+          "summary": "美国商品期货交易委员会在12月4日批准的最终规则中，正式将体育赛事归类为“博彩”，但并未全面禁止体育预测市场，而是为其合法继续交易制定了路线图。根据《商品交易法》，该机构可以对属于“博彩”类别的单个上市合约或类似合约组进行审查，这为相关预测市场平台和交易者保留了合规运营的空间。",
+          "tags": [
+            "预测市场",
+            "金融监管",
+            "体育合约"
+          ],
+          "url": "https://www.financemagnates.com/fintech/cftc-calls-sports-event-contracts-gaming-but-rejects-blanket-ban/",
+          "source": "financemagnates.com",
+          "category": "Editorial Lens",
+          "published": "2026-12-04T21:57:21+00:00",
+          "cve_ids": [],
+          "selection_reason": "明确了体育预测市场的监管边界与合规路径。",
+          "feed_url": "https://www.financemagnates.com/fintech/feed/",
+          "feed_title": "Finance Magnates Fintech",
+          "source_tier": "t2",
+          "source_kind": "media",
+          "source_label": "金融媒体",
+          "source_key": "financemagnates.com",
+          "story_id": "url:financemagnates.com/fintech/cftc-calls-sports-event-contracts-gaming-but-rejects-blanket-ban",
+          "related_urls": [],
+          "related_count": 0,
+          "score": 7,
+          "score_dimensions": {
+            "technology_depth": 4.0,
+            "market_or_regulatory_impact": 8.0,
+            "relevance": 7.0,
+            "actionability": 6.0,
+            "institution_importance": 8.0
+          },
+          "dimension_score": 6.75,
+          "final_score": 6.75,
+          "score_breakdown": {
+            "source_bonus": 0.0,
+            "kind_bonus": 0.0,
+            "freshness_bonus": 0.0,
+            "cn_visibility_bonus": 0.0,
+            "raw_adjustment": 0.0,
+            "applied_adjustment": 0.0
+          }
+        }
+      ],
+      "raw_count": 30,
+      "selected_count": 10,
+      "selection_stats": {
+        "total": 10,
+        "direct": 9,
+        "tier_t1": 3,
+        "kind_official": 3,
+        "tier_t2": 7,
+        "kind_media": 5,
+        "chinese": 2,
+        "kind_cn_media": 1,
+        "google_news": 1,
+        "aggregator": 1,
+        "kind_google_news": 1
+      },
+      "clustering_stats": {
+        "deterministic_merged": 0,
+        "llm_merged": 0,
+        "merged_total": 0
+      },
+      "generated_at": "2026-12-07T04:04:26.012755Z",
+      "delivered_filter_stats": {
+        "url": 0,
+        "story": 0,
+        "total": 0
+      }
+    }
+  }
+}

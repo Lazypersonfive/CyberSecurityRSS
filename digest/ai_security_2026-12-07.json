@@ -1,0 +1,477 @@
+{
+  "board": "ai_security",
+  "display_name": "AI 安全",
+  "date": "2026-12-07",
+  "generated_at": "2026-12-07T03:59:09.419246Z",
+  "raw_count": 56,
+  "selected_count": 10,
+  "selection_stats": {
+    "total": 10,
+    "chinese": 6,
+    "direct": 9,
+    "tier_t2": 8,
+    "kind_cn_expert": 6,
+    "kind_expert": 2,
+    "kind_media": 1,
+    "tier_t1": 1,
+    "aggregator": 1,
+    "tier_t1_5": 1,
+    "kind_official_x": 1,
+    "wechat": 2
+  },
+  "clustering_stats": {
+    "deterministic_merged": 0,
+    "llm_merged": 0,
+    "merged_total": 0
+  },
+  "delivered_filter_stats": {
+    "url": 2,
+    "story": 0,
+    "total": 2
+  },
+  "candidate_share_stats": {
+    "considered": 120,
+    "shared": 10,
+    "skipped_missing": 0,
+    "skipped_date": 0,
+    "skipped_window": 11,
+    "skipped_semantic": 83,
+    "skipped_duplicate": 16
+  },
+  "items": [
+    {
+      "title_zh": "AgentDock 运行时管理接口存在未授权 RCE 漏洞，反代场景下可被远程利用",
+      "title_orig": "CVE-2026-138077 AgentDock 运行时管理接口未授权 RCE 漏洞复现与分析",
+      "summary": "AgentDock 是一款运行在开发者本机上的 AI Agent 运行时，其自带的运行时管理接口（Runtime API）用于查询状态、管理技能插件和注册 MCP 服务，但因默认信任来自 127.0.0.1 的请求，在通过 Cloudflare Tunnel、frp 或 nginx 反向代理暴露至公网后，外部攻击者会被识别为本机用户并触发未授权远程代码执行。",
+      "tags": [
+        "AI安全",
+        "未授权访问",
+        "RCE漏洞"
+      ],
+      "url": "https://xz.aliyun.com/news/93578",
+      "source": "xz.aliyun.com",
+      "category": "Chinese",
+      "published": "2026-12-03T15:37:06+00:00",
+      "cve_ids": [
+        "CVE-2026-138077"
+      ],
+      "selection_reason": "揭示 AI Agent 运行时在反向代理部署下的本地信任绕过",
+      "feed_url": "https://xz.aliyun.com/feed",
+      "feed_title": "先知社区",
+      "source_tier": "t2",
+      "source_kind": "cn_expert",
+      "source_label": "中文安全",
+      "source_key": "xz.aliyun.com",
+      "story_id": "cve:cve-2026-138077",
+      "related_urls": [],
+      "related_count": 0,
+      "score": 10,
+      "score_dimensions": {
+        "technical_depth": 9.0,
+        "practical_risk": 10.0,
+        "agent_model_relevance": 10.0,
+        "security_relevance": 10.0,
+        "actionability": 10.0
+      },
+      "dimension_score": 9.75,
+      "final_score": 10.0,
+      "score_breakdown": {
+        "source_bonus": 0.0,
+        "kind_bonus": 0.3,
+        "freshness_bonus": 0.0,
+        "cn_visibility_bonus": 0.3,
+        "raw_adjustment": 0.6,
+        "applied_adjustment": 0.6
+      }
+    },
+    {
+      "title_zh": "CVE-2026-67531：FrontMCP CodeCall 插件存在沙箱逃逸与命令执行漏洞",
+      "title_orig": "CVE-2026-67531：FrontMCP CodeCall 沙箱逃逸到宿主命令执行",
+      "summary": "FrontMCP 是 MCP 生态里的 Node.js 框架，其 CodeCall 插件（@frontmcp/plugin-codecall 1.5.6 及更早版本）存在 CVE-2026-67531 沙箱逃逸漏洞，该插件允许模型编写包含找工具、调工具和拿结果整套编排的 JavaScript 脚本，并交给服务端内置的 AgentScript 沙箱执行。",
+      "tags": [
+        "沙箱逃逸",
+        "命令执行",
+        "MCP安全"
+      ],
+      "url": "https://xz.aliyun.com/news/93564",
+      "source": "xz.aliyun.com",
+      "category": "Chinese",
+      "published": "2026-12-03T01:57:30+00:00",
+      "cve_ids": [
+        "CVE-2026-67531"
+      ],
+      "selection_reason": "揭示 MCP 生态插件沙箱逃逸路径，具备较高实战利用价值。",
+      "feed_url": "https://xz.aliyun.com/feed",
+      "feed_title": "先知社区",
+      "source_tier": "t2",
+      "source_kind": "cn_expert",
+      "source_label": "中文安全",
+      "source_key": "xz.aliyun.com",
+      "story_id": "cve:cve-2026-67531",
+      "related_urls": [],
+      "related_count": 0,
+      "score": 10,
+      "score_dimensions": {
+        "technical_depth": 10.0,
+        "practical_risk": 10.0,
+        "agent_model_relevance": 10.0,
+        "security_relevance": 10.0,
+        "actionability": 10.0
+      },
+      "dimension_score": 10.0,
+      "final_score": 10.0,
+      "score_breakdown": {
+        "source_bonus": 0.0,
+        "kind_bonus": 0.3,
+        "freshness_bonus": 0.0,
+        "cn_visibility_bonus": 0.3,
+        "raw_adjustment": 0.6,
+        "applied_adjustment": 0.6
+      }
+    },
+    {
+      "title_zh": "Claude Code Auto Mode 远程代码执行攻击链分析：网页内容可诱导执行任意代码",
+      "title_orig": "Claude Code Auto Mode 远程代码执行攻击链复现与分析",
+      "summary": "2026年8月，Embrace The Red 博客的安全研究者 Johann Rehberger 披露了针对 Claude Code Opus 5 Auto Mode 的攻击链，当用户要求 AI 代理总结特定网站时，攻击者无需传统软件漏洞，仅凭网页返回内容即可驱动代理执行任意代码。",
+      "tags": [
+        "AI安全",
+        "提示词注入",
+        "远程代码执行"
+      ],
+      "url": "https://xz.aliyun.com/news/93568",
+      "source": "xz.aliyun.com",
+      "category": "Chinese",
+      "published": "2026-12-04T09:38:22+00:00",
+      "cve_ids": [],
+      "selection_reason": "揭示 AI 代理在无传统漏洞下被网页内容诱导执行代码的风险。",
+      "feed_url": "https://xz.aliyun.com/feed",
+      "feed_title": "先知社区",
+      "source_tier": "t2",
+      "source_kind": "cn_expert",
+      "source_label": "中文安全",
+      "source_key": "xz.aliyun.com",
+      "story_id": "url:xz.aliyun.com/news/93568",
+      "related_urls": [],
+      "related_count": 0,
+      "score": 10,
+      "score_dimensions": {
+        "technical_depth": 10.0,
+        "practical_risk": 10.0,
+        "agent_model_relevance": 10.0,
+        "security_relevance": 10.0,
+        "actionability": 9.0
+      },
+      "dimension_score": 9.9,
+      "final_score": 10.0,
+      "score_breakdown": {
+        "source_bonus": 0.0,
+        "kind_bonus": 0.3,
+        "freshness_bonus": 0.0,
+        "cn_visibility_bonus": 0.3,
+        "raw_adjustment": 0.6,
+        "applied_adjustment": 0.6
+      }
+    },
+    {
+      "title_zh": "OpenAI与Anthropic发布联合声明称未发布模型发现互联网加密弱点",
+      "title_orig": "Quoting Joint statement from OpenAI and Anthropic",
+      "summary": "OpenAI与Anthropic在联合声明中表示，最近几个月两家机构的研究人员在各自测试尚未公开发布的模型时，分别发现了用于保护互联网的部分加密技术存在安全弱点。声明强调这些弱点源于一直存在的底层数学原理，但相关发现并未影响NIST的后量子加密标准，目前也不会对公众安全构成直接威胁，此外两家机构强烈支持政府的相关呼吁，但原文未披露具体的受影响算法或技术细节。",
+      "tags": [
+        "AI安全",
+        "加密算法",
+        "大模型"
+      ],
+      "url": "https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic/",
+      "source": "simonwillison.net",
+      "category": "AISecurityLabs",
+      "published": "2026-12-05T18:13:53+00:00",
+      "cve_ids": [],
+      "selection_reason": "AI大模型在前沿研究中自主发现底层加密数学弱点。",
+      "feed_url": "https://simonwillison.net/atom/everything/",
+      "feed_title": "Simon Willison",
+      "source_tier": "t2",
+      "source_kind": "expert",
+      "source_label": "专家博客",
+      "source_key": "simonwillison.net",
+      "story_id": "url:simonwillison.net/2026/dec/5/joint-statement-from-openai-and-anthropic",
+      "related_urls": [
+        "https://openai.com/index/joint-statement-recent-advances-cryptography"
+      ],
+      "related_count": 1,
+      "score": 9,
+      "score_dimensions": {
+        "technical_depth": 8.0,
+        "practical_risk": 9.0,
+        "agent_model_relevance": 9.0,
+        "security_relevance": 10.0,
+        "actionability": 7.0
+      },
+      "dimension_score": 8.85,
+      "final_score": 9.05,
+      "score_breakdown": {
+        "source_bonus": 0.0,
+        "kind_bonus": 0.2,
+        "freshness_bonus": 0.0,
+        "cn_visibility_bonus": 0.0,
+        "raw_adjustment": 0.2,
+        "applied_adjustment": 0.2
+      }
+    },
+    {
+      "title_zh": "开源蜜罐 ArtexPot 利用 ARTEX AI 渗透测试框架缺陷反制并入侵攻击者环境",
+      "title_orig": "ArtexPot honeypot exploits ARTEX AI flaws to hack back attackers",
+      "summary": "开源蜜罐项目 ArtexPot 能够针对 ARTEX AI 渗透测试框架展开反制，其核心机制是利用该平台自身存在的安全缺陷，在交互过程中主动反击并成功入侵攻击者所处的运行环境。这种将蜜罐防御与漏洞利用结合的思路值得安全从业者关注，不过原文未披露该缺陷的具体漏洞类型、触发条件、受影响组件版本以及官方当前的修复或缓解状态。",
+      "tags": [
+        "蜜罐",
+        "AI安全",
+        "漏洞利用"
+      ],
+      "url": "https://www.bleepingcomputer.com/news/security/artexpot-honeypot-exploits-artex-ai-flaws-to-hack-back-attackers/",
+      "source": "bleepingcomputer.com",
+      "category": "OfficialAdvisories",
+      "published": "2026-12-06T21:27:55+00:00",
+      "cve_ids": [],
+      "selection_reason": "展示利用AI渗透框架缺陷进行蜜罐反制的新型防御思路",
+      "feed_url": "https://www.bleepingcomputer.com/feed/",
+      "feed_title": "BleepingComputer",
+      "source_tier": "t2",
+      "source_kind": "media",
+      "source_label": "安全媒体",
+      "source_key": "bleepingcomputer.com",
+      "story_id": "url:bleepingcomputer.com/news/security/artexpot-honeypot-exploits-artex-ai-flaws-to-hack-back-attackers",
+      "related_urls": [],
+      "related_count": 0,
+      "score": 8,
+      "score_dimensions": {
+        "technical_depth": 8.0,
+        "practical_risk": 8.0,
+        "agent_model_relevance": 8.0,
+        "security_relevance": 9.0,
+        "actionability": 8.0
+      },
+      "dimension_score": 8.3,
+      "final_score": 8.6,
+      "score_breakdown": {
+        "source_bonus": 0.0,
+        "kind_bonus": 0.0,
+        "freshness_bonus": 0.3,
+        "cn_visibility_bonus": 0.0,
+        "raw_adjustment": 0.3,
+        "applied_adjustment": 0.3
+      }
+    },
+    {
+      "title_zh": "Wiz推出AIDR方案，针对智能体时代演进AI运行时检测与响应能力",
+      "title_orig": "Wiz AIDR: Evolving Detection and Response for the Agentic Era",
+      "summary": "针对智能体时代的检测与响应需求，Wiz 推出的 AIDR 方案支持安全团队在运行时全面监控其 AI 资产状态，并能够精准检测出包括被操控的智能体以及流氓智能体在内的新型安全威胁。同时，该方案还能够深入追踪这些威胁智能体在云环境、SaaS 平台以及各类智能体端点中所触及的具体资源与路径，从而帮助安全团队以计算级的极快速度从事件调查分析顺利推进至最终的响应处置。",
+      "tags": [
+        "AI安全",
+        "智能体安全",
+        "威胁检测"
+      ],
+      "url": "https://www.wiz.io/blog/wiz-aidr",
+      "source": "wiz.io",
+      "category": "AISecurityLabs",
+      "published": "2026-12-03T15:27:31+00:00",
+      "cve_ids": [],
+      "selection_reason": "聚焦AI智能体运行时威胁检测与跨环境响应",
+      "feed_url": "https://www.wiz.io/feed/rss.xml",
+      "feed_title": "Wiz Blog",
+      "source_tier": "t1",
+      "source_kind": "expert",
+      "source_label": "研究团队",
+      "source_key": "wiz.io",
+      "story_id": "url:wiz.io/blog/wiz-aidr",
+      "related_urls": [],
+      "related_count": 0,
+      "score": 7,
+      "score_dimensions": {
+        "technical_depth": 6.0,
+        "practical_risk": 7.0,
+        "agent_model_relevance": 9.0,
+        "security_relevance": 8.0,
+        "actionability": 7.0
+      },
+      "dimension_score": 7.35,
+      "final_score": 8.09,
+      "score_breakdown": {
+        "source_bonus": 1.0,
+        "kind_bonus": 0.2,
+        "freshness_bonus": 0.0,
+        "cn_visibility_bonus": 0.0,
+        "raw_adjustment": 1.2,
+        "applied_adjustment": 0.74
+      }
+    },
+    {
+      "title_zh": "Trail of Bits 整理公开在安全审计中应用人工智能的资源列表",
+      "title_orig": "RT nisedo: A client recently asked how we use AI in our security reviews at Trail of Bits, so we put together a list of some of our resources for them...",
+      "summary": "安全研究机构 Trail of Bits 近期应客户询问，整理并公开了其在安全审计工作中使用人工智能技术的相关资源列表，供对该领域感兴趣的安全从业者参考。其中相关技术文章重点介绍了如何利用人工智能为 Miden 构建定制化分析工具与形式化模型，此外还涉及 AI 原生审计等实践内容，为安全团队探索自动化审计与形式化验证提供了实际参考。",
+      "tags": [
+        "人工智能安全",
+        "安全审计",
+        "形式化验证"
+      ],
+      "url": "https://x.com/trailofbits/status/2128961947072856225",
+      "source": "x.com",
+      "category": "XSignals",
+      "published": "2026-12-04T11:59:00+00:00",
+      "cve_ids": [],
+      "selection_reason": "介绍AI在安全审计与形式化建模中的实际应用资源。",
+      "feed_url": "http://127.0.0.1:1200/twitter/user/trailofbits",
+      "feed_title": "X / Trail of Bits",
+      "source_tier": "t1_5",
+      "source_kind": "official_x",
+      "source_label": "官方 X",
+      "source_key": "x:trailofbits",
+      "story_id": "url:x.com/trailofbits/status/2128961947072856225",
+      "related_urls": [],
+      "related_count": 0,
+      "score": 7,
+      "score_dimensions": {
+        "technical_depth": 7.0,
+        "practical_risk": 5.0,
+        "agent_model_relevance": 8.0,
+        "security_relevance": 8.0,
+        "actionability": 8.0
+      },
+      "dimension_score": 7.15,
+      "final_score": 7.89,
+      "score_breakdown": {
+        "source_bonus": 0.5,
+        "kind_bonus": 0.3,
+        "freshness_bonus": 0.0,
+        "cn_visibility_bonus": 0.0,
+        "raw_adjustment": 0.8,
+        "applied_adjustment": 0.74
+      }
+    },
+    {
+      "title_zh": "2026 年 AI 安全年报：从一句话越权到 13 分钟 4.8 万次攻击的态势",
+      "title_orig": "2026 AI 安全年报：从\"一句话越权\"到\"13 分钟 4.8 万次攻击\"",
+      "summary": "该 2026 年 AI 安全年报在开篇概述中指出，当前人工智能安全领域正面临攻击门槛急剧塌方与防守基础假设被重写的严峻态势，攻击形式也已从“一句话越权”演变为“13 分钟 4.8 万次攻击”。不过，由于目前提供的原文摘录仅包含“写在前面”的概述内容，关于具体的攻击技术细节、受影响的系统组件、实际影响范围以及相应的防御缓解措施等关键信息在当前内容中均未披露。",
+      "tags": [
+        "AI安全",
+        "安全年报"
+      ],
+      "url": "https://mp.weixin.qq.com/s?__biz=MzI5NTQ5MTAzMA==&mid=2247486379&idx=1&sn=23776b9c9c3d22a488289a2a57458eb4",
+      "source": "mp.weixin.qq.com",
+      "category": "Synthesis",
+      "published": "2026-12-07T01:27:00+00:00",
+      "cve_ids": [],
+      "selection_reason": "反映AI安全攻击门槛降低与高频化演进态势",
+      "feed_url": "https://wechat2rss.xlab.app/feed/d5a661c1beccdff18ba1ae018514e4d702feac74.xml",
+      "feed_title": "天黑说嘿话",
+      "source_tier": "t2",
+      "source_kind": "cn_expert",
+      "source_label": "中文公众号",
+      "source_key": "https://wechat2rss.xlab.app/feed/d5a661c1beccdff18ba1ae018514e4d702feac74.xml",
+      "story_id": "url:mp.weixin.qq.com/s?__biz=MzI5NTQ5MTAzMA%3D%3D&mid=2247486379&idx=1&sn=23776b9c9c3d22a488289a2a57458eb4",
+      "related_urls": [],
+      "related_count": 0,
+      "score": 7,
+      "score_dimensions": {
+        "technical_depth": 6.0,
+        "practical_risk": 7.0,
+        "agent_model_relevance": 7.0,
+        "security_relevance": 8.0,
+        "actionability": 6.0
+      },
+      "dimension_score": 6.95,
+      "final_score": 7.69,
+      "score_breakdown": {
+        "source_bonus": 0.0,
+        "kind_bonus": 0.3,
+        "freshness_bonus": 0.3,
+        "cn_visibility_bonus": 0.3,
+        "raw_adjustment": 0.9,
+        "applied_adjustment": 0.74
+      }
+    },
+    {
+      "title_zh": "AI驱动的Windows内核漏洞挖掘与Fuzzing实战：打通审计至补丁研究闭环",
+      "title_orig": "系统0day安全-AI驱动的Windows内核漏洞挖掘与Fuzzing实战",
+      "summary": "聚焦系统0day安全领域，该实战内容围绕AI驱动的Windows内核漏洞挖掘与Fuzzing技术展开，重点探讨如何系统性地打通代码审计、Fuzz测试、崩溃分析以及补丁研究等核心技术环节。通过将上述多个关键环节有效串联起来，该方法旨在帮助安全研究人员建立起标准化的Windows内核漏洞研究闭环，从而显著提升系统0day漏洞挖掘与分析工作的整体效率，不过原文尚未披露具体的工具实现细节。",
+      "tags": [
+        "内核安全",
+        "漏洞挖掘",
+        "模糊测试"
+      ],
+      "url": "https://mp.weixin.qq.com/s?__biz=MjM5NTc2MDYxMw==&mid=2458625160&idx=3&sn=fddc18f147fed37c91d0e3f62e827f92",
+      "source": "mp.weixin.qq.com",
+      "category": "Synthesis",
+      "published": "2026-12-03T10:59:00+00:00",
+      "cve_ids": [],
+      "selection_reason": "探讨AI驱动Windows内核漏洞挖掘与Fuzzing闭环。",
+      "feed_url": "https://wechat2rss.xlab.app/feed/0e026637254d450ae84c59f87d4e4fb4616651ca.xml",
+      "feed_title": "看雪学院",
+      "source_tier": "t2",
+      "source_kind": "cn_expert",
+      "source_label": "中文公众号",
+      "source_key": "https://wechat2rss.xlab.app/feed/0e026637254d450ae84c59f87d4e4fb4616651ca.xml",
+      "story_id": "url:mp.weixin.qq.com/s?__biz=MjM5NTc2MDYxMw%3D%3D&mid=2458625160&idx=3&sn=fddc18f147fed37c91d0e3f62e827f92",
+      "related_urls": [],
+      "related_count": 0,
+      "score": 7,
+      "score_dimensions": {
+        "technical_depth": 7.0,
+        "practical_risk": 6.0,
+        "agent_model_relevance": 7.0,
+        "security_relevance": 8.0,
+        "actionability": 6.0
+      },
+      "dimension_score": 7.0,
+      "final_score": 7.6,
+      "score_breakdown": {
+        "source_bonus": 0.0,
+        "kind_bonus": 0.3,
+        "freshness_bonus": 0.0,
+        "cn_visibility_bonus": 0.3,
+        "raw_adjustment": 0.6,
+        "applied_adjustment": 0.6
+      }
+    },
+    {
+      "title_zh": "关于AI自动化攻击在11分钟内无需人工干预即攻破服务器的资讯",
+      "title_orig": "AI黑客11分钟打穿服务器，全程没人按过一次回车",
+      "summary": "该资讯重点报道了AI黑客自动化攻击技术在短短11分钟内便成功打穿并攻破目标服务器，且整个渗透攻击过程完全实现自动化，全程无需任何人工干预或手动按下回车输入指令操作。不过，原文并未披露具体的AI攻击工具名称、所利用的漏洞类型、完整攻击链路、受影响的系统版本以及相关的防御或缓解措施等技术细节，仅侧重于展示自动化渗透在攻击时间效率上的表现。",
+      "tags": [
+        "AI安全",
+        "自动化攻击"
+      ],
+      "url": "https://www.anquanke.com/post/id/316609",
+      "source": "anquanke.com",
+      "category": "Chinese",
+      "published": "2026-12-02T10:22:04+00:00",
+      "cve_ids": [],
+      "selection_reason": "展示AI自动化渗透效率，提示防御端需应对高速自动化攻击。",
+      "feed_url": "https://api.anquanke.com/data/v1/rss",
+      "feed_title": "安全客",
+      "source_tier": "t2",
+      "source_kind": "cn_expert",
+      "source_label": "中文安全",
+      "source_key": "anquanke.com",
+      "story_id": "url:anquanke.com/post/id/316609",
+      "related_urls": [],
+      "related_count": 0,
+      "score": 7,
+      "score_dimensions": {
+        "technical_depth": 5.0,
+        "practical_risk": 8.0,
+        "agent_model_relevance": 8.0,
+        "security_relevance": 8.0,
+        "actionability": 5.0
+      },
+      "dimension_score": 6.95,
+      "final_score": 7.55,
+      "score_breakdown": {
+        "source_bonus": 0.0,
+        "kind_bonus": 0.3,
+        "freshness_bonus": 0.0,
+        "cn_visibility_bonus": 0.3,
+        "raw_adjustment": 0.6,
+        "applied_adjustment": 0.6
+      }
+    }
+  ]
+}
