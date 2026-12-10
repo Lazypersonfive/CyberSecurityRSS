@@ -1,0 +1,499 @@
+{
+  "board": "ai_security",
+  "display_name": "AI 安全",
+  "date": "2026-12-10",
+  "generated_at": "2026-12-10T10:58:40.751643Z",
+  "raw_count": 70,
+  "selected_count": 10,
+  "selection_stats": {
+    "total": 10,
+    "chinese": 6,
+    "direct": 9,
+    "tier_t2": 8,
+    "kind_cn_expert": 6,
+    "tier_t1": 1,
+    "kind_expert": 1,
+    "aggregator": 1,
+    "kind_expert_x": 1,
+    "kind_media": 2,
+    "wechat": 2,
+    "tier_unknown": 1
+  },
+  "clustering_stats": {
+    "deterministic_merged": 0,
+    "llm_merged": 1,
+    "merged_total": 1
+  },
+  "delivered_filter_stats": {
+    "url": 0,
+    "story": 0,
+    "total": 0
+  },
+  "candidate_share_stats": {
+    "considered": 120,
+    "shared": 14,
+    "skipped_missing": 0,
+    "skipped_date": 0,
+    "skipped_window": 0,
+    "skipped_semantic": 90,
+    "skipped_duplicate": 16
+  },
+  "items": [
+    {
+      "title_zh": "Obot 曝权限绕过漏洞 CVE-2026-145654，改名 anonymous 可越权调用 MCP 工具",
+      "title_orig": "CVE-2026-145654：把用户名改成 anonymous，Obot 就把别人的 MCP 工具交了出来",
+      "summary": "Obot 网关的 CVE-2026-145654 漏洞源于 API key 认证器动态读取用户名，而 MCP 授权器将“anonymous”视为未认证哨兵，导致基础角色用户通过 PATCH /api/me 将用户名改为 anonymous 后，可跳过归属权、vMCP 配置及密钥作用域检查，直接越权调用他人 vMCP 上的工具。",
+      "tags": [
+        "权限绕过",
+        "Obot",
+        "逻辑漏洞"
+      ],
+      "url": "https://xz.aliyun.com/news/93626",
+      "source": "xz.aliyun.com",
+      "category": "Chinese",
+      "published": "2026-12-08T02:57:11+00:00",
+      "cve_ids": [
+        "CVE-2026-145654"
+      ],
+      "selection_reason": "揭示可变用户名作身份哨兵的越权风险，具典型认证逻辑参考价值。",
+      "feed_url": "https://xz.aliyun.com/feed",
+      "feed_title": "先知社区",
+      "source_tier": "t2",
+      "source_kind": "cn_expert",
+      "source_label": "中文安全",
+      "source_key": "xz.aliyun.com",
+      "story_id": "cve:cve-2026-145654",
+      "related_urls": [],
+      "related_count": 0,
+      "score": 9,
+      "score_dimensions": {
+        "technical_depth": 9.0,
+        "security_relevance": 9.0,
+        "practical_risk": 9.0,
+        "agent_model_relevance": 10.0,
+        "actionability": 8.0
+      },
+      "dimension_score": 9.05,
+      "final_score": 9.65,
+      "score_breakdown": {
+        "source_bonus": 0.0,
+        "kind_bonus": 0.3,
+        "freshness_bonus": 0.0,
+        "cn_visibility_bonus": 0.3,
+        "raw_adjustment": 0.6,
+        "applied_adjustment": 0.6
+      }
+    },
+    {
+      "title_zh": "针对加密货币用户的 ClickFix 攻击滥用 OpenCode AI 智能体窃取数据",
+      "title_orig": "ClickFix 攻击安装 OpenCode AI 智能体以窃取受害者数据",
+      "summary": "Microsoft Threat Intelligence 的研究人员发现了一起专门针对加密货币用户的 ClickFix 攻击行动，该行动滥用合法的 OpenCode 应用并安装 OpenCode AI 智能体，通过安装在受感染 Windows 系统上的脚本向该智能体投递恶意指令，从而窃取受害者数据。",
+      "tags": [
+        "社会工程学",
+        "AI智能体",
+        "恶意脚本"
+      ],
+      "url": "https://hackernews.cc/post/65015",
+      "source": "hackernews.cc",
+      "category": "Synthesis",
+      "published": "2026-12-10T02:44:00+00:00",
+      "cve_ids": [],
+      "selection_reason": "揭示利用伪造验证与合法AI智能体结合的新型攻击手法。",
+      "feed_url": "http://hackernews.cc/feed",
+      "feed_title": "HackerNews",
+      "source_tier": "t2",
+      "source_kind": "cn_expert",
+      "source_label": "中文安全媒体",
+      "source_key": "hackernews.cc",
+      "story_id": "url:hackernews.cc/post/65015",
+      "related_urls": [
+        "https://www.microsoft.com/en-us/security/blog/2026/12/08/clickfix-campaign-targets-crypto-users-with-ai-coding-agent/"
+      ],
+      "related_count": 1,
+      "score": 9,
+      "score_dimensions": {
+        "technical_depth": 8.0,
+        "security_relevance": 9.0,
+        "practical_risk": 9.0,
+        "agent_model_relevance": 9.0,
+        "actionability": 8.0
+      },
+      "dimension_score": 8.65,
+      "final_score": 9.39,
+      "score_breakdown": {
+        "source_bonus": 0.0,
+        "kind_bonus": 0.3,
+        "freshness_bonus": 0.3,
+        "cn_visibility_bonus": 0.3,
+        "raw_adjustment": 0.9,
+        "applied_adjustment": 0.74
+      }
+    },
+    {
+      "title_zh": "Langflow 存在未认证代码执行链 CVE-2026-110186，需开启自动登录触发",
+      "title_orig": "Langflow 未认证代码执行链复现：从 auto_login 到 agentic MCP（CVE-2026-110186）",
+      "summary": "可视化编排 LLM 应用的平台 Langflow 存在未认证代码执行漏洞（CVE-2026-110186），其允许用户在画布上编写 Python 自定义组件，并由服务端在运行时将其源码动态编译执行，使低代码能力直接转化为代码执行权限问题。由于镜像默认关闭自动登录且不带超级用户口令，该漏洞链并非开箱即用，需部署方手动开启 LANGFLOW_AUTO_LOGIN=true 方可触发，一旦满足条件攻击者即可执行任意代码，不过受影响版本及修复状态原文未披露。",
+      "tags": [
+        "代码执行",
+        "大模型安全",
+        "漏洞复现"
+      ],
+      "url": "https://xz.aliyun.com/news/93616",
+      "source": "xz.aliyun.com",
+      "category": "Chinese",
+      "published": "2026-12-06T14:39:30+00:00",
+      "cve_ids": [
+        "CVE-2026-110186"
+      ],
+      "selection_reason": "揭示低代码大模型编排平台开启自动登录后的未认证RCE风险。",
+      "feed_url": "https://xz.aliyun.com/feed",
+      "feed_title": "先知社区",
+      "source_tier": "t2",
+      "source_kind": "cn_expert",
+      "source_label": "中文安全",
+      "source_key": "xz.aliyun.com",
+      "story_id": "cve:cve-2026-110186",
+      "related_urls": [],
+      "related_count": 0,
+      "score": 9,
+      "score_dimensions": {
+        "technical_depth": 9.0,
+        "security_relevance": 9.0,
+        "practical_risk": 8.0,
+        "agent_model_relevance": 9.0,
+        "actionability": 8.0
+      },
+      "dimension_score": 8.7,
+      "final_score": 9.3,
+      "score_breakdown": {
+        "source_bonus": 0.0,
+        "kind_bonus": 0.3,
+        "freshness_bonus": 0.0,
+        "cn_visibility_bonus": 0.3,
+        "raw_adjustment": 0.6,
+        "applied_adjustment": 0.6
+      }
+    },
+    {
+      "title_zh": "Wiz Research 发布自主进攻性测试报告，揭示云环境外部风险向业务逻辑漏洞转移",
+      "title_orig": "What Autonomous Offensive Testing Reveals About Modern Cloud Exploitability",
+      "summary": "Wiz Research 发布的最新实证遥测数据显示，在自主进攻性测试的背景下，人工智能已将现代云环境的外部安全风险从已知 CVE 漏洞转移至更隐蔽的层面。具体而言，当前的云环境可利用性风险正集中体现在业务逻辑缺陷、身份验证检查缺失以及内部数据泄露等方面，不过原文未披露具体的测试样本规模与详细技术案例。",
+      "tags": [
+        "云安全",
+        "AI安全",
+        "自动化渗透"
+      ],
+      "url": "https://www.wiz.io/blog/ai-offensive-security-report-key-takeaways",
+      "source": "wiz.io",
+      "category": "AISecurityLabs",
+      "published": "2026-12-08T14:30:03+00:00",
+      "cve_ids": [],
+      "selection_reason": "揭示AI时代云环境外部风险向逻辑与鉴权漏洞转移的趋势",
+      "feed_url": "https://www.wiz.io/feed/rss.xml",
+      "feed_title": "Wiz Blog",
+      "source_tier": "t1",
+      "source_kind": "expert",
+      "source_label": "研究团队",
+      "source_key": "wiz.io",
+      "story_id": "url:wiz.io/blog/ai-offensive-security-report-key-takeaways",
+      "related_urls": [],
+      "related_count": 0,
+      "score": 8,
+      "score_dimensions": {
+        "technical_depth": 8.0,
+        "security_relevance": 9.0,
+        "practical_risk": 8.0,
+        "agent_model_relevance": 8.0,
+        "actionability": 7.0
+      },
+      "dimension_score": 8.2,
+      "final_score": 8.94,
+      "score_breakdown": {
+        "source_bonus": 1.0,
+        "kind_bonus": 0.2,
+        "freshness_bonus": 0.0,
+        "cn_visibility_bonus": 0.0,
+        "raw_adjustment": 1.2,
+        "applied_adjustment": 0.74
+      }
+    },
+    {
+      "title_zh": "Google VRP 发布智能体安全博文与 Confused Deputy CTF 挑战",
+      "title_orig": "Interested in agent security 🤖🛡️? Our latest post shows why defending against prompt injection takes more than system prompts, from pre-executi...",
+      "summary": "针对备受关注的智能体安全问题，Google VRP 发布最新安全博文，明确指出防御提示词注入攻击不能仅仅依赖系统提示词，而需要构建从执行前过滤到代码级控制等多层次的综合防护措施。此外，为了帮助关注智能体安全的从业者和研究人员在实际场景中检验上述防御机制的有效性，该团队还特别公开了名为 Confused Deputy 的 CTF 挑战，供大家亲自动手测试并深入实践相关防护技术。",
+      "tags": [
+        "智能体安全",
+        "提示词注入",
+        "CTF"
+      ],
+      "url": "https://x.com/GoogleVRP/status/2129984283225780459",
+      "source": "x.com",
+      "category": "XSignals",
+      "published": "2026-12-07T17:00:00+00:00",
+      "cve_ids": [],
+      "selection_reason": "提供智能体提示词注入多层防御思路与实战CTF。",
+      "feed_url": "http://127.0.0.1:1200/twitter/user/GoogleVRP",
+      "feed_title": "X / Project Zero",
+      "source_tier": "t2",
+      "source_kind": "expert_x",
+      "source_label": "X 信号",
+      "source_key": "x:googlevrp",
+      "story_id": "url:x.com/googlevrp/status/2129984283225780459",
+      "related_urls": [],
+      "related_count": 0,
+      "score": 8,
+      "score_dimensions": {
+        "technical_depth": 8.0,
+        "security_relevance": 9.0,
+        "practical_risk": 8.0,
+        "agent_model_relevance": 9.0,
+        "actionability": 8.0
+      },
+      "dimension_score": 8.45,
+      "final_score": 8.65,
+      "score_breakdown": {
+        "source_bonus": 0.0,
+        "kind_bonus": 0.2,
+        "freshness_bonus": 0.0,
+        "cn_visibility_bonus": 0.0,
+        "raw_adjustment": 0.2,
+        "applied_adjustment": 0.2
+      }
+    },
+    {
+      "title_zh": "F5 修复遭利用的 BIG-IP APM 与 AI 安全漏洞，可致 RCE 与 SSRF",
+      "title_orig": "F5 Patches Exploited BIG-IP APM, AI Security Vulnerabilities",
+      "summary": "据 SecurityWeek 报道，F5 官方近日发布了安全补丁，修复了旗下 BIG-IP APM 以及 AI 安全产品中存在的高危安全漏洞，这些安全缺陷可导致攻击者发起远程代码执行（RCE）或服务器端请求伪造（SSRF）攻击，且已有漏洞遭到实际利用。由于目前原文并未披露具体的漏洞触发条件、受影响组件的具体版本号以及完整的修复版本信息，考虑到漏洞已被利用的潜在风险，建议相关产品用户密切关注官方后续更新。",
+      "tags": [
+        "F5",
+        "BIG-IP",
+        "漏洞修复"
+      ],
+      "url": "https://www.securityweek.com/f5-patches-exploited-big-ip-apm-ai-security-vulnerabilities/",
+      "source": "securityweek.com",
+      "category": "Synthesis",
+      "published": "2026-12-10T10:47:11+00:00",
+      "cve_ids": [],
+      "selection_reason": "涉及在野利用的RCE与SSRF高危漏洞修复，需及时关注。",
+      "feed_url": "https://www.securityweek.com/feed/",
+      "feed_title": "SecurityWeek",
+      "source_tier": "t2",
+      "source_kind": "media",
+      "source_label": "安全媒体",
+      "source_key": "securityweek.com",
+      "story_id": "url:securityweek.com/f5-patches-exploited-big-ip-apm-ai-security-vulnerabilities",
+      "related_urls": [],
+      "related_count": 0,
+      "score": 8,
+      "score_dimensions": {
+        "technical_depth": 7.0,
+        "security_relevance": 9.0,
+        "practical_risk": 9.0,
+        "agent_model_relevance": 7.0,
+        "actionability": 9.0
+      },
+      "dimension_score": 8.2,
+      "final_score": 8.5,
+      "score_breakdown": {
+        "source_bonus": 0.0,
+        "kind_bonus": 0.0,
+        "freshness_bonus": 0.3,
+        "cn_visibility_bonus": 0.0,
+        "raw_adjustment": 0.3,
+        "applied_adjustment": 0.3
+      }
+    },
+    {
+      "title_zh": "腾讯云智能攻防挑战赛决赛第四名复盘：KOH 实时攻防场景下的 AI 智能体架构与共享记忆优化",
+      "title_orig": "从德国飞回深圳，智能体攻防决赛第四名复盘",
+      "summary": "在第三届腾讯云智能攻防挑战赛决赛的 KOH 实时攻防靶场中，第四名团队 DrawYourSword 采用通用框架结合专有 Skill 的极简设计，通过中心化规划、专职化 Worker 与 Commander 动态调度实现漏洞发现、实时感知及持久化控制。针对共享记忆中错误结论阻塞团队的问题，该团队采取结论不写死、定期复核及变化时重新标记待验证的策略，为安全从业者构建多智能体协同攻防系统提供了实战参考。",
+      "tags": [
+        "AI攻防",
+        "智能体",
+        "红蓝对抗"
+      ],
+      "url": "https://mp.weixin.qq.com/s?__biz=MzU3ODAyMjg4OQ==&mid=2247498290&idx=1&sn=d7d00f91fe65990bf2787b92bf2e73a5",
+      "source": "mp.weixin.qq.com",
+      "category": "Synthesis",
+      "published": "2026-12-09T08:40:00+00:00",
+      "cve_ids": [],
+      "selection_reason": "分享多智能体在实时攻防靶场中的调度架构与记忆纠错实战经验。",
+      "feed_url": "https://wechat2rss.xlab.app/feed/d762fbf5f8f256afb63bcfe9a362184072338819.xml",
+      "feed_title": "云鼎实验室",
+      "source_tier": "t2",
+      "source_kind": "cn_expert",
+      "source_label": "中文公众号",
+      "source_key": "https://wechat2rss.xlab.app/feed/d762fbf5f8f256afb63bcfe9a362184072338819.xml",
+      "story_id": "url:mp.weixin.qq.com/s?__biz=MzU3ODAyMjg4OQ%3D%3D&mid=2247498290&idx=1&sn=d7d00f91fe65990bf2787b92bf2e73a5",
+      "related_urls": [],
+      "related_count": 0,
+      "score": 8,
+      "score_dimensions": {
+        "technical_depth": 8.0,
+        "security_relevance": 8.0,
+        "practical_risk": 6.0,
+        "agent_model_relevance": 9.0,
+        "actionability": 7.0
+      },
+      "dimension_score": 7.65,
+      "final_score": 8.25,
+      "score_breakdown": {
+        "source_bonus": 0.0,
+        "kind_bonus": 0.3,
+        "freshness_bonus": 0.0,
+        "cn_visibility_bonus": 0.3,
+        "raw_adjustment": 0.6,
+        "applied_adjustment": 0.6
+      }
+    },
+    {
+      "title_zh": "研究人员利用 AI 辅助发现微软 IIS 远程代码执行漏洞 CVE-2026-142748（NemesIIS）",
+      "title_orig": "NemesIIS — the first real and impactful AI assisted security vulnerability",
+      "summary": "安全研究人员 hashkitten 借助人工智能辅助，成功发现了首个真正具有实质性影响力的安全漏洞 NemesIIS，其漏洞编号为 CVE-2026-142748，这一重大发现最终将有助于提供有效的安全防护。该漏洞影响 Windows 操作系统中内置的微软 IIS Web 服务器，可使攻击者在目标 Web 服务器上实现远程代码执行，也就是说黑客能够直接在服务器上运行代码，而原文目前并未披露该漏洞的具体技术原理、触发条件、受影响版本范围以及当前的修复或缓解状态。",
+      "tags": [
+        "IIS漏洞",
+        "远程代码执行",
+        "AI安全"
+      ],
+      "url": "https://doublepulsar.com/nemesiis-the-first-real-and-impactful-ai-assisted-security-vulnerability-d9ba7ec8c380?source=rss-7db6d2df42a6------2",
+      "source": "doublepulsar.com",
+      "category": "Synthesis",
+      "published": "2026-12-08T21:57:59+00:00",
+      "cve_ids": [
+        "CVE-2026-142748"
+      ],
+      "selection_reason": "AI辅助发现的微软IIS远程代码执行高危漏洞，具有代表性。",
+      "feed_url": "https://medium.com/feed/@networksecurity",
+      "feed_title": "Stories by Kevin Beaumont on Medium",
+      "source_tier": "unknown",
+      "source_kind": "media",
+      "source_label": "未登记源",
+      "source_key": "doublepulsar.com",
+      "story_id": "cve:cve-2026-142748",
+      "related_urls": [
+        "https://www.bleepingcomputer.com/news/security/critical-nemesiis-microsoft-flaw-now-widely-exploited-in-attacks/",
+        "https://defend.network/briefings/nemesiis-microsoft-iis-f5-big-ip-terraform-breach-2026-12-10.html",
+        "https://govuln.com/news/url/7RbW",
+        "https://x.com/rez0__/status/2130860888991338980",
+        "https://blog.qualys.com/category/vulnerabilities-threat-research",
+        "https://www.wiz.io/blog/cve-2026-142748-asp-net-framework-remote-code-execution-vulnerability",
+        "https://govuln.com/news/url/yZ4E",
+        "https://www.rapid7.com/blog/post/etr-nemesiis-cve-2026-142748-critical-unauthenticated-remote-code-execution-in-microsoft-net-framework",
+        "https://mp.weixin.qq.com/s?__biz=Mzk0MjE3ODkxNg==&mid=2247494461&idx=1&sn=e9114f56f0cc5646aae099c9abc21d09",
+        "https://mp.weixin.qq.com/s?__biz=Mzg3MDAzMDQxNw==&mid=2247497169&idx=1&sn=a99c75ffef62883e542ef9d1b078f7e6",
+        "https://mp.weixin.qq.com/s?__biz=MzU3ODAyMjg4OQ==&mid=2247498248&idx=1&sn=2302148ca5a1f7fc909d35f34262f1d1",
+        "https://mp.weixin.qq.com/s?__biz=MzU3ODAyMjg4OQ==&mid=2247498239&idx=1&sn=5ede6f056f172bb82b76c605a785fcd8",
+        "https://mp.weixin.qq.com/s?__biz=MzIwMDk1MjMyMg==&mid=2247493610&idx=1&sn=582ba359e4b80b30b12e1b0496079345",
+        "https://mp.weixin.qq.com/s?__biz=MzI1NDg4MTIxMw==&mid=2247486788&idx=1&sn=4680c1c6d0ec9a171c9aa8541235f98f",
+        "https://mp.weixin.qq.com/s?__biz=MzI5MzY2MzM0Mw==&mid=2247486438&idx=1&sn=972fcdfedac327db6376c92bde5dc8ea",
+        "https://www.cyberkendra.com/2026/12/cve-2026-142748-nemesiis-iis-aspnet-rce.html",
+        "https://x.com/rez0__/status/2130379097172033936"
+      ],
+      "related_count": 17,
+      "score": 9,
+      "score_dimensions": {
+        "technical_depth": 8.0,
+        "security_relevance": 9.0,
+        "practical_risk": 9.0,
+        "agent_model_relevance": 8.0,
+        "actionability": 8.0
+      },
+      "dimension_score": 8.5,
+      "final_score": 8.2,
+      "score_breakdown": {
+        "source_bonus": -0.3,
+        "kind_bonus": 0.0,
+        "freshness_bonus": 0.0,
+        "cn_visibility_bonus": 0.0,
+        "raw_adjustment": -0.3,
+        "applied_adjustment": -0.3
+      }
+    },
+    {
+      "title_zh": "Solar应急响应团队复盘某企业遭AI辅助攻击被盗数百万元事件",
+      "title_orig": "【应急案例】某企业被AI盗走数百万元人民币",
+      "summary": "Solar应急响应团队于今年国庆期间处置并复盘了一起疑似由AI或Agent辅助的网络攻击事件，攻击者从读取前端JS入手，逐步利用未授权接口、弱口令爆破及操作余额模块，最终分两轮转走某企业数百万元人民币。日志分析显示攻击具备自动化并行推进特征，但创建持久化账号与准备收款资源等环节仍存在人工决策可能，原文未披露具体受损企业与漏洞修复详情。",
+      "tags": [
+        "应急响应",
+        "AI安全",
+        "未授权访问"
+      ],
+      "url": "https://xz.aliyun.com/news/93625",
+      "source": "xz.aliyun.com",
+      "category": "Chinese",
+      "published": "2026-12-08T02:50:35+00:00",
+      "cve_ids": [],
+      "selection_reason": "展示AI辅助自动化攻击在真实业务场景中的利用路径。",
+      "feed_url": "https://xz.aliyun.com/feed",
+      "feed_title": "先知社区",
+      "source_tier": "t2",
+      "source_kind": "cn_expert",
+      "source_label": "中文安全",
+      "source_key": "xz.aliyun.com",
+      "story_id": "url:xz.aliyun.com/news/93625",
+      "related_urls": [],
+      "related_count": 0,
+      "score": 8,
+      "score_dimensions": {
+        "technical_depth": 7.0,
+        "security_relevance": 8.0,
+        "practical_risk": 8.0,
+        "agent_model_relevance": 7.0,
+        "actionability": 7.0
+      },
+      "dimension_score": 7.5,
+      "final_score": 8.1,
+      "score_breakdown": {
+        "source_bonus": 0.0,
+        "kind_bonus": 0.3,
+        "freshness_bonus": 0.0,
+        "cn_visibility_bonus": 0.3,
+        "raw_adjustment": 0.6,
+        "applied_adjustment": 0.6
+      }
+    },
+    {
+      "title_zh": "ComfyUI仿冒网站借AI生图一键部署名义投递窃密木马",
+      "title_orig": "AI生图“一键部署”有陷阱：ComfyUI仿冒站暗藏窃密木马",
+      "summary": "攻击者通过搭建ComfyUI仿冒网站，以提供热门AI生图工具“一键部署”服务作为诱饵，诱导毫无防备的用户下载并运行伪装的恶意程序，从而在受害设备中悄悄植入窃密木马。该安全事件主要利用了开发者与AI工具用户对便捷部署环境的高度信任，但原文并未披露仿冒网站的具体域名、窃密木马的家族名称、数据窃密范围以及受影响的系统版本等进一步技术细节。",
+      "tags": [
+        "供应链投毒",
+        "窃密木马",
+        "AI安全"
+      ],
+      "url": "https://mp.weixin.qq.com/s?__biz=MzI3NjYzMDM1Mg==&mid=2247539256&idx=1&sn=bec1f0202ac6e3679f04e4d7411ea8de",
+      "source": "mp.weixin.qq.com",
+      "category": "Synthesis",
+      "published": "2026-12-08T08:30:00+00:00",
+      "cve_ids": [],
+      "selection_reason": "针对AI工具用户的仿冒投毒攻击值得警惕",
+      "feed_url": "https://wechat2rss.xlab.app/feed/e6da68c95a8f1e2fb40f6691d0ce9addc51a7532.xml",
+      "feed_title": "火绒安全实验室",
+      "source_tier": "t2",
+      "source_kind": "cn_expert",
+      "source_label": "中文公众号",
+      "source_key": "https://wechat2rss.xlab.app/feed/e6da68c95a8f1e2fb40f6691d0ce9addc51a7532.xml",
+      "story_id": "url:mp.weixin.qq.com/s?__biz=MzI3NjYzMDM1Mg%3D%3D&mid=2247539256&idx=1&sn=bec1f0202ac6e3679f04e4d7411ea8de",
+      "related_urls": [],
+      "related_count": 0,
+      "score": 7,
+      "score_dimensions": {
+        "technical_depth": 6.0,
+        "security_relevance": 8.0,
+        "practical_risk": 8.0,
+        "agent_model_relevance": 6.0,
+        "actionability": 7.0
+      },
+      "dimension_score": 7.1,
+      "final_score": 7.7,
+      "score_breakdown": {
+        "source_bonus": 0.0,
+        "kind_bonus": 0.3,
+        "freshness_bonus": 0.0,
+        "cn_visibility_bonus": 0.3,
+        "raw_adjustment": 0.6,
+        "applied_adjustment": 0.6
+      }
+    }
+  ]
+}

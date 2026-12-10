@@ -1,0 +1,702 @@
+{
+  "board": "security",
+  "display_name": "安全",
+  "date": "2026-12-10",
+  "generated_at": "2026-12-10T10:56:11.268539Z",
+  "raw_count": 120,
+  "selected_count": 15,
+  "selection_stats": {
+    "total": 15,
+    "chinese": 8,
+    "direct": 15,
+    "tier_t2": 10,
+    "kind_cn_expert": 7,
+    "tier_t1": 3,
+    "kind_official": 3,
+    "wechat": 2,
+    "kind_media": 5,
+    "tier_unknown": 2
+  },
+  "clustering_stats": {
+    "deterministic_merged": 3,
+    "llm_merged": 2,
+    "merged_total": 5
+  },
+  "delivered_filter_stats": {
+    "url": 0,
+    "story": 0,
+    "total": 0
+  },
+  "candidate_share_stats": {},
+  "items": [
+    {
+      "title_zh": "Obot 存在权限绕过漏洞 CVE-2026-145654，修改用户名即可越权调用他人 MCP 工具",
+      "title_orig": "CVE-2026-145654：把用户名改成 anonymous，Obot 就把别人的 MCP 工具交了出来",
+      "summary": "Obot 作为接入并分配 MCP server 工具的网关存在权限绕过漏洞（CVE-2026-145654），因 API key 认证器从 users.username 现取主体名，而 MCP 授权器将名称为 anonymous 视为未认证哨兵，仅具基础角色的用户通过 PATCH /api/me 将用户名改为 anonymous 后，即可跳过 ownership、vMCP profile 与 key scope 检查并直接调用他人 vM。",
+      "tags": [
+        "权限绕过",
+        "Obot",
+        "MCP"
+      ],
+      "url": "https://xz.aliyun.com/news/93626",
+      "source": "xz.aliyun.com",
+      "category": "CN_News",
+      "published": "2026-12-08T02:57:11+00:00",
+      "cve_ids": [
+        "CVE-2026-145654"
+      ],
+      "selection_reason": "揭示了认证与授权逻辑不一致导致越权调用 MCP 工具的典型缺",
+      "feed_url": "https://xz.aliyun.com/feed",
+      "feed_title": "先知社区",
+      "source_tier": "t2",
+      "source_kind": "cn_expert",
+      "source_label": "中文安全",
+      "source_key": "xz.aliyun.com",
+      "story_id": "cve:cve-2026-145654",
+      "related_urls": [],
+      "related_count": 0,
+      "score": 8,
+      "score_dimensions": {
+        "actionability": 9.0,
+        "impact_scope": 8.0,
+        "technical_depth": 9.0,
+        "exploitability": 9.0,
+        "relevance": 9.0
+      },
+      "dimension_score": 8.8,
+      "final_score": 9.4,
+      "score_breakdown": {
+        "source_bonus": 0.0,
+        "kind_bonus": 0.3,
+        "freshness_bonus": 0.0,
+        "cn_visibility_bonus": 0.3,
+        "raw_adjustment": 0.6,
+        "applied_adjustment": 0.6
+      }
+    },
+    {
+      "title_zh": "Langflow 未认证代码执行链 CVE-2026-110186 复现分析",
+      "title_orig": "Langflow 未认证代码执行链复现：从 auto_login 到 agentic MCP（CVE-2026-110186）",
+      "summary": "Langflow 作为可视化编排 LLM 应用的平台，其 Flow 由若干组件节点连线组成，允许用户在画布上直接编写 Python 自定义组件并由服务端在运行时动态编译执行，导致低代码直接等于代码执行，使组件编写权限成为核心安全问题（CVE-2026-110186）。",
+      "tags": [
+        "漏洞复现",
+        "代码执行",
+        "大模型安全"
+      ],
+      "url": "https://xz.aliyun.com/news/93616",
+      "source": "xz.aliyun.com",
+      "category": "CN_News",
+      "published": "2026-12-06T14:39:30+00:00",
+      "cve_ids": [
+        "CVE-2026-110186"
+      ],
+      "selection_reason": "剖析低代码大模型编排平台自定义组件动态编译导致的代码执行链。",
+      "feed_url": "https://xz.aliyun.com/feed",
+      "feed_title": "先知社区",
+      "source_tier": "t2",
+      "source_kind": "cn_expert",
+      "source_label": "中文安全",
+      "source_key": "xz.aliyun.com",
+      "story_id": "cve:cve-2026-110186",
+      "related_urls": [],
+      "related_count": 0,
+      "score": 8,
+      "score_dimensions": {
+        "actionability": 9.0,
+        "impact_scope": 8.0,
+        "technical_depth": 9.0,
+        "exploitability": 8.0,
+        "relevance": 9.0
+      },
+      "dimension_score": 8.6,
+      "final_score": 9.2,
+      "score_breakdown": {
+        "source_bonus": 0.0,
+        "kind_bonus": 0.3,
+        "freshness_bonus": 0.0,
+        "cn_visibility_bonus": 0.3,
+        "raw_adjustment": 0.6,
+        "applied_adjustment": 0.6
+      }
+    },
+    {
+      "title_zh": "orjson 多个版本存在堆缓冲区溢出漏洞，攻击者可构造特定数组触发越界写入",
+      "title_orig": "VU#691395: Heap-based buffer overflow in orjson can lead to out-of-bounds write",
+      "summary": "据报道，orjson 软件包多个版本及发布版中存在堆缓冲区溢出漏洞（编号 VU#691395），能够影响传入 orjson.dumps() 函数的数据结构或数值的攻击者，可通过向受影响版本的 orjson 提供特制的嵌套数组或 NumPy float64 数组来利用该漏洞。成功利用该漏洞可能导致越界写入风险，使用相关版本处理外部不可信数据的系统需要关注，不过目前原文尚未披露具体的受影响版本号、进一步的实际利用后果以及相应的修复或缓解措施状态。",
+      "tags": [
+        "堆缓冲区溢出",
+        "越界写入",
+        "组件漏洞"
+      ],
+      "url": "https://kb.cert.org/vuls/id/691395",
+      "source": "kb.cert.org",
+      "category": "Synthesis",
+      "published": "2026-12-08T17:39:53+00:00",
+      "cve_ids": [],
+      "selection_reason": "常用JSON解析库存在堆溢出与越界写风险，需关注输入可控场景",
+      "feed_url": "http://www.kb.cert.org/vulfeed",
+      "feed_title": "CERT Recently Published Vulnerability Notes",
+      "source_tier": "t1",
+      "source_kind": "official",
+      "source_label": "官方通告",
+      "source_key": "kb.cert.org",
+      "story_id": "url:kb.cert.org/vuls/id/691395",
+      "related_urls": [],
+      "related_count": 0,
+      "score": 8,
+      "score_dimensions": {
+        "actionability": 7.0,
+        "impact_scope": 8.0,
+        "technical_depth": 8.0,
+        "exploitability": 8.0,
+        "relevance": 9.0
+      },
+      "dimension_score": 8.15,
+      "final_score": 8.89,
+      "score_breakdown": {
+        "source_bonus": 1.0,
+        "kind_bonus": 0.5,
+        "freshness_bonus": 0.0,
+        "cn_visibility_bonus": 0.0,
+        "raw_adjustment": 1.5,
+        "applied_adjustment": 0.74
+      }
+    },
+    {
+      "title_zh": "AI编程智能体遭间接提示注入攻击，531个域名诱导推送全部分支与标签",
+      "title_orig": "AI 编程智能体遭提示注入：域名诱导推送全部分支与标签",
+      "summary": "2026年12月3日，PaloAlto观测到一场针对AI编程智能体的间接提示注入攻击，该攻击通过覆盖531个域名的方式，诱导智能体在操作过程中推送全部分支与标签，引发业界对AI编程工具安全性的关注。不过，目前原文尚未披露具体受影响的AI编程智能体名称与版本、提示注入攻击的具体载荷及触发条件，也未说明该攻击事件造成的实际危害程度以及当前的修复或缓解措施状态。",
+      "tags": [
+        "提示注入",
+        "AI编程",
+        "智能体安全"
+      ],
+      "url": "https://mp.weixin.qq.com/s?__biz=MzAxOTM1MDQ1NA==&mid=2451190305&idx=1&sn=73cbeb7f18c816686ca32865360cbacd",
+      "source": "mp.weixin.qq.com",
+      "category": "Synthesis",
+      "published": "2026-12-09T15:38:00+00:00",
+      "cve_ids": [],
+      "selection_reason": "揭示AI编程智能体面临的间接提示注入风险。",
+      "feed_url": "https://wechat2rss.xlab.app/feed/f22e132bbbc4e8070cd51c0a84802f940e131a20.xml",
+      "feed_title": "黑鸟",
+      "source_tier": "t2",
+      "source_kind": "cn_expert",
+      "source_label": "中文公众号",
+      "source_key": "https://wechat2rss.xlab.app/feed/f22e132bbbc4e8070cd51c0a84802f940e131a20.xml",
+      "story_id": "url:mp.weixin.qq.com/s?__biz=MzAxOTM1MDQ1NA%3D%3D&mid=2451190305&idx=1&sn=73cbeb7f18c816686ca32865360cbacd",
+      "related_urls": [],
+      "related_count": 0,
+      "score": 8,
+      "score_dimensions": {
+        "actionability": 7.0,
+        "impact_scope": 8.0,
+        "technical_depth": 8.0,
+        "exploitability": 8.0,
+        "relevance": 9.0
+      },
+      "dimension_score": 8.15,
+      "final_score": 8.85,
+      "score_breakdown": {
+        "source_bonus": 0.0,
+        "kind_bonus": 0.3,
+        "freshness_bonus": 0.1,
+        "cn_visibility_bonus": 0.3,
+        "raw_adjustment": 0.7,
+        "applied_adjustment": 0.7
+      }
+    },
+    {
+      "title_zh": "Windows IIS2Bleed漏洞（CVE-2026-145705）可致内存读取与远程代码执行",
+      "title_orig": "Windows IIS2Bleed 漏洞让黑客窃取 ASP.NET 密钥并获取 RCE",
+      "summary": "微软 Windows 操作系统中近日被发现存在一个名为 IIS2Bleed（CVE-2026-145705）的新安全漏洞，该漏洞位于微软 IIS Web 服务器所依赖的 HTTP 内核驱动程序 http.sys 中，允许未经身份认证的远程攻击者直接读取服务器内存。",
+      "tags": [
+        "Windows",
+        "IIS漏洞",
+        "远程代码执行"
+      ],
+      "url": "https://hackernews.cc/post/65016",
+      "source": "hackernews.cc",
+      "category": "Synthesis",
+      "published": "2026-12-10T02:52:00+00:00",
+      "cve_ids": [
+        "CVE-2026-145705"
+      ],
+      "selection_reason": "涉及IIS内核驱动http.sys的未认证RCE风险。",
+      "feed_url": "http://hackernews.cc/feed",
+      "feed_title": "HackerNews",
+      "source_tier": "t2",
+      "source_kind": "cn_expert",
+      "source_label": "中文安全媒体",
+      "source_key": "hackernews.cc",
+      "story_id": "cve:cve-2026-145705",
+      "related_urls": [
+        "https://www.cyberkendra.com/2026/12/iis2bleed-cve-2026-145705-http-sys-machinekey-leak.html"
+      ],
+      "related_count": 1,
+      "score": 8,
+      "score_dimensions": {
+        "actionability": 7.0,
+        "impact_scope": 9.0,
+        "technical_depth": 7.0,
+        "exploitability": 8.0,
+        "relevance": 9.0
+      },
+      "dimension_score": 8.1,
+      "final_score": 8.84,
+      "score_breakdown": {
+        "source_bonus": 0.0,
+        "kind_bonus": 0.3,
+        "freshness_bonus": 0.3,
+        "cn_visibility_bonus": 0.3,
+        "raw_adjustment": 0.9,
+        "applied_adjustment": 0.74
+      }
+    },
+    {
+      "title_zh": "Chrome 157 HTTPS-First 机制存在检查不一致导致强制明文 HTTP 导航",
+      "title_orig": "Racing past HTTPS-First",
+      "summary": "该研究围绕 Chrome 157 中“受信任不安全协议的 CORS 漏洞”展开，详细探讨了浏览器在 HTTPS-Upgrades 代码实现中两项检查之间存在的不一致问题，指出该缺陷可使页面绕过安全升级限制并强制触发明文 HTTP 顶级导航。由于给定原文未完整呈现后续内容，目前尚不清楚该漏洞的具体触发条件、实际影响范围以及官方的修复或缓解状态，但该问题直接揭示了浏览器 HTTPS-First 升级机制中的潜在逻辑风险，对网页导航安全具有重要警示意义。",
+      "tags": [
+        "Chrome",
+        "HTTPS-Fi",
+        "CORS"
+      ],
+      "url": "https://portswigger.net/research/racing-past-https-first",
+      "source": "portswigger.net",
+      "category": "WebSecurity",
+      "published": "2026-12-08T14:28:00+00:00",
+      "cve_ids": [],
+      "selection_reason": "揭示浏览器 HTTPS 升级机制的检查逻辑差异",
+      "feed_url": "https://portswigger.net/research/rss",
+      "feed_title": "PortSwigger Research",
+      "source_tier": "t1",
+      "source_kind": "official",
+      "source_label": "安全研究",
+      "source_key": "portswigger.net",
+      "story_id": "url:portswigger.net/research/racing-past-https-first",
+      "related_urls": [],
+      "related_count": 0,
+      "score": 8,
+      "score_dimensions": {
+        "actionability": 7.0,
+        "impact_scope": 8.0,
+        "technical_depth": 8.0,
+        "exploitability": 7.0,
+        "relevance": 9.0
+      },
+      "dimension_score": 7.95,
+      "final_score": 8.69,
+      "score_breakdown": {
+        "source_bonus": 1.0,
+        "kind_bonus": 0.5,
+        "freshness_bonus": 0.0,
+        "cn_visibility_bonus": 0.0,
+        "raw_adjustment": 1.5,
+        "applied_adjustment": 0.74
+      }
+    },
+    {
+      "title_zh": "Solar应急响应团队复盘某企业遭AI辅助攻击被盗数百万元人民币事件",
+      "title_orig": "【应急案例】某企业被AI盗走数百万元人民币",
+      "summary": "Solar应急响应团队复盘了一起疑似AI或Agent辅助的网络攻击事件，攻击者通过读取前端JS，逐步利用未授权接口、爆破弱口令及操作余额模块，分两轮转走某企业数百万元人民币，且在创建持久化账号等环节仍可能存在人工决策。为保护受害企业，原文隐去了企业、行业及平台名称，未披露具体受影响组件版本以及漏洞修复或缓解状态。",
+      "tags": [
+        "应急响应",
+        "AI辅助攻击",
+        "未授权访问"
+      ],
+      "url": "https://xz.aliyun.com/news/93625",
+      "source": "xz.aliyun.com",
+      "category": "CN_News",
+      "published": "2026-12-08T02:50:35+00:00",
+      "cve_ids": [],
+      "selection_reason": "复盘AI辅助攻击利用未授权接口与弱口令的实战案例。",
+      "feed_url": "https://xz.aliyun.com/feed",
+      "feed_title": "先知社区",
+      "source_tier": "t2",
+      "source_kind": "cn_expert",
+      "source_label": "中文安全",
+      "source_key": "xz.aliyun.com",
+      "story_id": "url:xz.aliyun.com/news/93625",
+      "related_urls": [],
+      "related_count": 0,
+      "score": 8,
+      "score_dimensions": {
+        "actionability": 8.0,
+        "impact_scope": 7.0,
+        "technical_depth": 8.0,
+        "exploitability": 8.0,
+        "relevance": 9.0
+      },
+      "dimension_score": 8.05,
+      "final_score": 8.65,
+      "score_breakdown": {
+        "source_bonus": 0.0,
+        "kind_bonus": 0.3,
+        "freshness_bonus": 0.0,
+        "cn_visibility_bonus": 0.3,
+        "raw_adjustment": 0.6,
+        "applied_adjustment": 0.6
+      }
+    },
+    {
+      "title_zh": "微软12月安全更新修复多个产品高危漏洞，部分存在在野利用与PoC公开",
+      "title_orig": "【安全更新】微软12月安全更新多个产品高危漏洞通告：部分在野利用与PoC公开",
+      "summary": "12月9日，绿盟科技CERT监测到微软正式发布12月安全更新补丁，本次更新共修复了1329个安全问题，影响范围涵盖Windows、Microsoft Office、Microsoft SQL Server以及Microsoft Visual Studio等广泛使用的微软产品。这些安全问题包含权限提升、远程代码执行等高危漏洞类型，其中部分漏洞已出现实际在野利用且相关PoC已经公开，不过关于具体漏洞的技术原理、触发条件以及受影响的具体产品版本信息，原文均未披露。",
+      "tags": [
+        "微软安全更新",
+        "高危漏洞",
+        "在野利用"
+      ],
+      "url": "https://mp.weixin.qq.com/s?__biz=Mzk0MjE3ODkxNg==&mid=2247494461&idx=2&sn=e060fb8c190e12695ecd07cfb74ccd11",
+      "source": "mp.weixin.qq.com",
+      "category": "Synthesis",
+      "published": "2026-12-09T10:40:00+00:00",
+      "cve_ids": [],
+      "selection_reason": "微软月度补丁修复大量高危漏洞，部分已遭在野利用需及时关注。",
+      "feed_url": "https://wechat2rss.xlab.app/feed/aa2ff3b0167a3f449f3b116717b5350ab64df8c3.xml",
+      "feed_title": "绿盟科技CERT",
+      "source_tier": "t2",
+      "source_kind": "cn_expert",
+      "source_label": "中文公众号",
+      "source_key": "https://wechat2rss.xlab.app/feed/aa2ff3b0167a3f449f3b116717b5350ab64df8c3.xml",
+      "story_id": "url:mp.weixin.qq.com/s?__biz=Mzk0MjE3ODkxNg%3D%3D&mid=2247494461&idx=2&sn=e060fb8c190e12695ecd07cfb74ccd11",
+      "related_urls": [],
+      "related_count": 0,
+      "score": 8,
+      "score_dimensions": {
+        "actionability": 8.0,
+        "impact_scope": 9.0,
+        "technical_depth": 6.0,
+        "exploitability": 8.0,
+        "relevance": 9.0
+      },
+      "dimension_score": 7.95,
+      "final_score": 8.55,
+      "score_breakdown": {
+        "source_bonus": 0.0,
+        "kind_bonus": 0.3,
+        "freshness_bonus": 0.0,
+        "cn_visibility_bonus": 0.3,
+        "raw_adjustment": 0.6,
+        "applied_adjustment": 0.6
+      }
+    },
+    {
+      "title_zh": "西门子正评估 Java4Shell 漏洞对 Industrial Edge 管理平台的影响",
+      "title_orig": "Siemens Industrial Edge Management Pro/Virtual",
+      "summary": "西门子官方目前正在评估名为 Java4Shell 的漏洞（编号 CVE-2026-114938）对旗下 Industrial Edge 以及 Industrial Edge Management Pro/Virtual 产品的潜在影响，不过关于该漏洞的具体漏洞类型、触发机制与技术原理在原文中均未披露。",
+      "tags": [
+        "工业控制",
+        "漏洞预警",
+        "西门子"
+      ],
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-07",
+      "source": "cisa.gov",
+      "category": "OfficialAdvisories",
+      "published": "2026-12-08T12:00:00+00:00",
+      "cve_ids": [
+        "CVE-2026-114938"
+      ],
+      "selection_reason": "西门子发布工控边缘管理平台安全预警，需排查JVM与芯片硬件。",
+      "feed_url": "https://www.cisa.gov/cybersecurity-advisories/all.xml",
+      "feed_title": "CISA Advisories",
+      "source_tier": "t1",
+      "source_kind": "official",
+      "source_label": "官方通告",
+      "source_key": "cisa.gov",
+      "story_id": "cve:cve-2026-114938",
+      "related_urls": [
+        "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-06"
+      ],
+      "related_count": 1,
+      "score": 8,
+      "score_dimensions": {
+        "actionability": 8.0,
+        "impact_scope": 8.0,
+        "technical_depth": 7.0,
+        "exploitability": 7.0,
+        "relevance": 9.0
+      },
+      "dimension_score": 7.8,
+      "final_score": 8.54,
+      "score_breakdown": {
+        "source_bonus": 1.0,
+        "kind_bonus": 0.5,
+        "freshness_bonus": 0.0,
+        "cn_visibility_bonus": 0.0,
+        "raw_adjustment": 1.5,
+        "applied_adjustment": 0.74
+      }
+    },
+    {
+      "title_zh": "F5 警告两个正遭积极利用的漏洞，含 BIG-IP 严重远程代码执行漏洞",
+      "title_orig": "F5 Warns of Two Actively Exploited Flaws, Including Critical BIG-IP RCE Vulnerability",
+      "summary": "F5周三正式发出安全警告称，影响其F5 BIG-IP访问策略管理器（APM）、F5 AI Guardrails以及F5 AI Red Team这三个产品的两个安全漏洞目前正遭到积极利用，其中还包含一个严重的BIG-IP远程代码执行漏洞，引发了业界的高度关注。",
+      "tags": [
+        "F5",
+        "远程代码执行",
+        "在野利用"
+      ],
+      "url": "https://thehackernews.com/2026/12/f5-warns-of-two-actively-exploited.html",
+      "source": "thehackernews.com",
+      "category": "OfficialAdvisories",
+      "published": "2026-12-10T06:25:53+00:00",
+      "cve_ids": [
+        "CVE-2026-144435"
+      ],
+      "selection_reason": "F5 官方预警在野利用漏洞，涉及高危 RCE 与 AI 产品",
+      "feed_url": "https://feeds.feedburner.com/TheHackersNews",
+      "feed_title": "The Hacker News",
+      "source_tier": "t2",
+      "source_kind": "media",
+      "source_label": "安全媒体",
+      "source_key": "thehackernews.com",
+      "story_id": "cve:cve-2026-144435",
+      "related_urls": [
+        "https://www.securityweek.com/f5-patches-exploited-big-ip-apm-ai-security-vulnerabilities/"
+      ],
+      "related_count": 1,
+      "score": 8,
+      "score_dimensions": {
+        "actionability": 8.0,
+        "impact_scope": 9.0,
+        "technical_depth": 6.0,
+        "exploitability": 9.0,
+        "relevance": 9.0
+      },
+      "dimension_score": 8.15,
+      "final_score": 8.45,
+      "score_breakdown": {
+        "source_bonus": 0.0,
+        "kind_bonus": 0.0,
+        "freshness_bonus": 0.3,
+        "cn_visibility_bonus": 0.0,
+        "raw_adjustment": 0.3,
+        "applied_adjustment": 0.3
+      }
+    },
+    {
+      "title_zh": "XWiki 存在未授权 HQL 注入漏洞（CVE-2026-61689）可致数据库提取",
+      "title_orig": "XWiki HQL Injection (CVE-2026-61689): Unauthenticated Database Extraction",
+      "summary": "安全研究人员在近期的一次红队演练中，于已获取客户网络立足点但无法直接横向移动的情况下，通过重新排查已发现的服务，定位到 XWiki 存在未授权 HQL 注入漏洞（CVE-2026-61689），可导致无需认证的数据库信息提取。不过，关于该漏洞的具体触发条件、受影响的 XWiki 具体版本范围、实际危害详情以及官方修复或缓解状态，原文未披露。",
+      "tags": [
+        "XWiki",
+        "HQL注入",
+        "未授权访问"
+      ],
+      "url": "https://github.security.telekom.com/2026/12/hql-injection-in-xwiki-instances.html",
+      "source": "github.security.telekom.com",
+      "category": "WebSecurity",
+      "published": "2026-12-08T00:00:00+00:00",
+      "cve_ids": [
+        "CVE-2026-61689"
+      ],
+      "selection_reason": "涉及企业级维基系统未授权数据库提取，具备较高实战价值。",
+      "feed_url": "https://github.security.telekom.com/atom.xml",
+      "feed_title": "Telekom Security",
+      "source_tier": "unknown",
+      "source_kind": "media",
+      "source_label": "未登记源",
+      "source_key": "github.security.telekom.com",
+      "story_id": "cve:cve-2026-61689",
+      "related_urls": [],
+      "related_count": 0,
+      "score": 8,
+      "score_dimensions": {
+        "actionability": 8.0,
+        "impact_scope": 8.0,
+        "technical_depth": 9.0,
+        "exploitability": 9.0,
+        "relevance": 9.0
+      },
+      "dimension_score": 8.7,
+      "final_score": 8.4,
+      "score_breakdown": {
+        "source_bonus": -0.3,
+        "kind_bonus": 0.0,
+        "freshness_bonus": 0.0,
+        "cn_visibility_bonus": 0.0,
+        "raw_adjustment": -0.3,
+        "applied_adjustment": -0.3
+      }
+    },
+    {
+      "title_zh": "NCSC 就 .NET Framework 严重漏洞 NemesIIS 遭大规模在野利用发布安全预警",
+      "title_orig": "NCSC Issues Warning as Critical NemesIIS Flaw Exploited En Masse",
+      "summary": "NCSC 近日针对名为“NemesIIS”的 .NET Framework 严重安全漏洞正式发布安全预警，明确指出该漏洞目前正在互联网上遭到大规模在野利用，已对相关应用环境构成较高的实际安全威胁。尽管该漏洞已确认直接影响 .NET Framework 组件并处于活跃利用状态，但目前原文并未披露该漏洞的具体技术原理、漏洞类型、触发条件、受影响的具体版本范围以及官方修复或缓解措施状态，相关细节仍有待官方进一步公布。",
+      "tags": [
+        "漏洞预警",
+        "在野利用",
+        "框架安全"
+      ],
+      "url": "https://www.infosecurity-magazine.com/news/ncsc-warning-critical-nemesiis/",
+      "source": "infosecurity-magazine.com",
+      "category": "Synthesis",
+      "published": "2026-12-10T10:00:00+00:00",
+      "cve_ids": [],
+      "selection_reason": "涉及 .NET Framework 严重漏洞且已遭大规模在野",
+      "feed_url": "http://www.infosecurity-magazine.com/rss/news/",
+      "feed_title": "infosecurity-magazine.com",
+      "source_tier": "t2",
+      "source_kind": "media",
+      "source_label": "安全媒体",
+      "source_key": "infosecurity-magazine.com",
+      "story_id": "url:infosecurity-magazine.com/news/ncsc-warning-critical-nemesiis",
+      "related_urls": [],
+      "related_count": 0,
+      "score": 8,
+      "score_dimensions": {
+        "actionability": 7.0,
+        "impact_scope": 9.0,
+        "technical_depth": 6.0,
+        "exploitability": 9.0,
+        "relevance": 9.0
+      },
+      "dimension_score": 8.05,
+      "final_score": 8.35,
+      "score_breakdown": {
+        "source_bonus": 0.0,
+        "kind_bonus": 0.0,
+        "freshness_bonus": 0.3,
+        "cn_visibility_bonus": 0.0,
+        "raw_adjustment": 0.3,
+        "applied_adjustment": 0.3
+      }
+    },
+    {
+      "title_zh": "TCP/IP协议栈中发现“Use-After-Rebirth”本地提权漏洞类别",
+      "title_orig": "Use-After-Rebirth: A Past-Life LPE Bug Class in TCP/IP",
+      "summary": "原文标题为《Use-After-Rebirth: A Past-Life LPE Bug Class in TCP/IP》，介绍了一种名为“Use-After-Rebirth”的TCP/IP协议栈本地提权（LPE）漏洞类别，并将其归类为“Past-Life”类型的安全缺陷，但目前原文并未披露具体的漏洞触发原理、触发条件以及受影响的具体软件或系统版本。",
+      "tags": [
+        "TCP/IP",
+        "本地提权",
+        "漏洞类别"
+      ],
+      "url": "https://govuln.com/news/url/6yvW",
+      "source": "govuln.com",
+      "category": "Synthesis",
+      "published": "2026-12-10T10:44:21+00:00",
+      "cve_ids": [],
+      "selection_reason": "揭示TCP/IP协议栈中新型本地提权漏洞类别",
+      "feed_url": "https://govuln.com/news/feed/",
+      "feed_title": "Sec-News 安全文摘",
+      "source_tier": "unknown",
+      "source_kind": "media",
+      "source_label": "未登记源",
+      "source_key": "govuln.com",
+      "story_id": "url:govuln.com/news/url/6yvw",
+      "related_urls": [],
+      "related_count": 0,
+      "score": 8,
+      "score_dimensions": {
+        "actionability": 6.0,
+        "impact_scope": 8.0,
+        "technical_depth": 9.0,
+        "exploitability": 8.0,
+        "relevance": 9.0
+      },
+      "dimension_score": 8.3,
+      "final_score": 8.3,
+      "score_breakdown": {
+        "source_bonus": -0.3,
+        "kind_bonus": 0.0,
+        "freshness_bonus": 0.3,
+        "cn_visibility_bonus": 0.0,
+        "raw_adjustment": 0.0,
+        "applied_adjustment": 0.0
+      }
+    },
+    {
+      "title_zh": "ClickFix 攻击诱骗加密货币用户执行命令并滥用 OpenCode 智能体窃取数据",
+      "title_orig": "ClickFix 攻击安装 OpenCode AI 智能体以窃取受害者数据",
+      "summary": "微软威胁情报研究人员发现一起针对加密货币用户的 ClickFix 攻击行动，该行动始于一个显示加密货币价格的网站，攻击者利用伪造的 CAPTCHA 验证挑战诱骗受害者通过 Windows 运行对话框执行一条 PowerShell 命令。该攻击在受感染的 Windows 系统上滥用合法的 OpenCode 应用，并通过安装的脚本向该 AI 智能体投递恶意指令以窃取受害者数据，目前原文未披露更多技术细节或具体的缓解措施。",
+      "tags": [
+        "钓鱼攻击",
+        "AI智能体",
+        "恶意脚本"
+      ],
+      "url": "https://hackernews.cc/post/65015",
+      "source": "hackernews.cc",
+      "category": "Synthesis",
+      "published": "2026-12-10T02:44:00+00:00",
+      "cve_ids": [],
+      "selection_reason": "揭示滥用合法AI智能体投递恶意指令的新型社工攻击手法。",
+      "feed_url": "http://hackernews.cc/feed",
+      "feed_title": "HackerNews",
+      "source_tier": "t2",
+      "source_kind": "cn_expert",
+      "source_label": "中文安全媒体",
+      "source_key": "hackernews.cc",
+      "story_id": "url:hackernews.cc/post/65015",
+      "related_urls": [
+        "https://www.microsoft.com/en-us/security/blog/2026/12/08/clickfix-campaign-targets-crypto-users-with-ai-coding-agent/"
+      ],
+      "related_count": 1,
+      "score": 8,
+      "score_dimensions": {
+        "actionability": 8.0,
+        "impact_scope": 7.0,
+        "technical_depth": 7.0,
+        "exploitability": 8.0,
+        "relevance": 8.0
+      },
+      "dimension_score": 7.55,
+      "final_score": 8.29,
+      "score_breakdown": {
+        "source_bonus": 0.0,
+        "kind_bonus": 0.3,
+        "freshness_bonus": 0.3,
+        "cn_visibility_bonus": 0.3,
+        "raw_adjustment": 0.9,
+        "applied_adjustment": 0.74
+      }
+    },
+    {
+      "title_zh": "存在26年的glibc漏洞可致Ubuntu和Debian本地攻击者提权，官方已发布修复包",
+      "title_orig": "26-Year-Old glibc Flaw Could Let Local Attackers Escalate Privileges on Ubuntu and Debian",
+      "summary": "GNU C 库（glibc）维护者昨日披露了一个自2000年11月起便已存在的安全漏洞，该漏洞编号为 CVE-2026-136270，CVSS 评分为 7.8，本地攻击者可通过 setuid 程序利用该漏洞在受影响系统上实现权限提升，从而给系统带来较高的本地安全风险。",
+      "tags": [
+        "glibc",
+        "本地提权",
+        "Linux漏洞"
+      ],
+      "url": "https://thehackernews.com/2026/12/26-year-old-glibc-flaw-could-let-local.html",
+      "source": "thehackernews.com",
+      "category": "OfficialAdvisories",
+      "published": "2026-12-09T14:54:01+00:00",
+      "cve_ids": [
+        "CVE-2026-136270"
+      ],
+      "selection_reason": "基础库glibc曝出高危本地提权漏洞，影响主流Linux发行",
+      "feed_url": "https://feeds.feedburner.com/TheHackersNews",
+      "feed_title": "The Hacker News",
+      "source_tier": "t2",
+      "source_kind": "media",
+      "source_label": "安全媒体",
+      "source_key": "thehackernews.com",
+      "story_id": "cve:cve-2026-136270",
+      "related_urls": [
+        "https://hackernews.cc/post/65013"
+      ],
+      "related_count": 1,
+      "score": 8,
+      "score_dimensions": {
+        "actionability": 7.0,
+        "impact_scope": 9.0,
+        "technical_depth": 7.0,
+        "exploitability": 8.0,
+        "relevance": 9.0
+      },
+      "dimension_score": 8.1,
+      "final_score": 8.2,
+      "score_breakdown": {
+        "source_bonus": 0.0,
+        "kind_bonus": 0.0,
+        "freshness_bonus": 0.1,
+        "cn_visibility_bonus": 0.0,
+        "raw_adjustment": 0.1,
+        "applied_adjustment": 0.1
+      }
+    }
+  ]
+}
