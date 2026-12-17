@@ -1,23 +1,23 @@
 # Source Registry Audit
 
-- generated_for: 2026-12-14
-- dates: 2026-12-14, 2026-12-10, 2026-12-07, 2026-12-04, 2026-11-30, 2026-11-26, 2026-11-23
+- generated_for: 2026-12-17
+- dates: 2026-12-17, 2026-12-14, 2026-12-10, 2026-12-07, 2026-12-04, 2026-11-30, 2026-11-26
 
 ## Board Coverage
 
 | Board | Items | T1 | T1.5 | T2 | Unknown | Google News | Official | X | CN Expert |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| ai | 105 | 10 | 18 | 74 | 3 | 10 | 10 | 39 | 5 |
-| ai_security | 70 | 13 | 2 | 51 | 4 | 1 | 7 | 5 | 30 |
-| finance | 70 | 20 | 2 | 48 | 0 | 6 | 20 | 2 | 0 |
-| security | 105 | 20 | 0 | 80 | 5 | 0 | 18 | 2 | 57 |
+| ai | 105 | 11 | 18 | 73 | 3 | 10 | 11 | 39 | 6 |
+| ai_security | 70 | 16 | 2 | 48 | 4 | 1 | 8 | 5 | 30 |
+| finance | 70 | 21 | 1 | 48 | 0 | 5 | 21 | 1 | 0 |
+| security | 105 | 24 | 0 | 76 | 5 | 0 | 21 | 2 | 50 |
 
 ## Unknown Selected Sources
 
 | Source | Count | Boards | Latest Example |
 |---|---:|---|---|
 | `cxsecurity.com` | 3 | ai_security, security | [Ruflo MCP Bridge 3.16.2 版本存在未授权远程代码执行漏洞](https://cxsecurity.com/issue/WLB-2026110010) |
-| `machinelearning.apple.com` | 3 | ai | [苹果提出CoRe模型：联合学习图像与文本的上下文表征](https://machinelearning.apple.com/research/core-contextual-representations) |
+| `machinelearning.apple.com` | 3 | ai | [研究人员推出 PhotoPeel：可将图像分解为多个可编辑图层](https://machinelearning.apple.com/research/photopeel-layer-decomposition) |
 | `bughunters.google.com` | 1 | ai_security | [Google 解析 AI 代理困惑代理人漏洞：仅靠系统提示词护栏难以有效防御](https://bughunters.google.com/blog/defending-the-confused-deputy) |
 | `cnxct.com` | 1 | ai_security | [OpenAI与思科推出Shirudo引发关于应用运行时热修复的探讨](https://www.cnxct.com/how-defense-can-keep-up-with-ai-attacks/) |
 | `doublepulsar.com` | 1 | ai_security | [研究人员利用 AI 辅助发现微软 IIS 远程代码执行漏洞 CVE-2026-142748（NemesIIS）](https://doublepulsar.com/nemesiis-the-first-real-and-impactful-ai-assisted-security-vulnerability-d9ba7ec8c380?source=rss-7db6d2df42a6------2) |
