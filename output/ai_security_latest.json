@@ -1,18 +1,19 @@
 {
   "board": "ai_security",
-  "fetched_at": "2026-12-17",
-  "fetched_at_utc": "2026-12-17T02:56:56.557345Z",
+  "fetched_at": "2026-12-21",
+  "fetched_at_utc": "2026-12-21T01:41:10.699310Z",
   "hours": 120,
   "total_feeds": 33,
-  "raw_entry_count": 93,
-  "entry_count": 63,
+  "raw_entry_count": 83,
+  "entry_count": 58,
   "filter_stats": {
-    "input": 93,
-    "dedup_merged": 9,
-    "output": 84
+    "input": 83,
+    "dropped_title_blacklist": 3,
+    "dedup_merged": 3,
+    "output": 77
   },
   "curation_stats": {
-    "dropped_source_cap": 21
+    "dropped_source_cap": 19
   },
   "feed_stats": {
     "https://openai.com/news/rss.xml": {
@@ -34,7 +35,7 @@
       "category": "FirstParty",
       "attempted": 1,
       "succeeded": 1,
-      "raw_count": 0
+      "raw_count": 1
     },
     "https://embracethered.com/blog/index.xml": {
       "feed_title": "Embrace The Red",
@@ -62,14 +63,14 @@
       "category": "AISecurityLabs",
       "attempted": 1,
       "succeeded": 1,
-      "raw_count": 2
+      "raw_count": 3
     },
     "https://unit42.paloaltonetworks.com/feed/": {
       "feed_title": "Unit 42",
       "category": "AISecurityLabs",
       "attempted": 1,
       "succeeded": 1,
-      "raw_count": 3
+      "raw_count": 2
     },
     "https://simonwillison.net/atom/everything/": {
       "feed_title": "Simon Willison",
@@ -97,7 +98,7 @@
       "category": "AISecurityLabs",
       "attempted": 1,
       "succeeded": 1,
-      "raw_count": 3
+      "raw_count": 2
     },
     "https://www.legitsecurity.com/blog/rss.xml": {
       "feed_title": "Legit Security",
@@ -111,28 +112,28 @@
       "category": "AISecurityLabs",
       "attempted": 1,
       "succeeded": 1,
-      "raw_count": 3
+      "raw_count": 2
     },
     "https://snyk.io/blog/feed/": {
       "feed_title": "Snyk Blog",
       "category": "AISecurityLabs",
       "attempted": 1,
       "succeeded": 1,
-      "raw_count": 2
+      "raw_count": 3
     },
     "https://www.aikido.dev/blog/rss.xml": {
       "feed_title": "Aikido Security",
       "category": "AISecurityLabs",
       "attempted": 1,
       "succeeded": 1,
-      "raw_count": 4
+      "raw_count": 5
     },
     "https://www.wiz.io/feed/rss.xml": {
       "feed_title": "Wiz Blog",
       "category": "AISecurityLabs",
       "attempted": 1,
       "succeeded": 1,
-      "raw_count": 6
+      "raw_count": 5
     },
     "https://wechat2rss.xlab.app/feed/d351be711510e0b7ccbcb275cdfab5c4c7e3e839.xml": {
       "feed_title": "嘶吼专业版",
@@ -146,7 +147,7 @@
       "category": "Chinese",
       "attempted": 1,
       "succeeded": 1,
-      "raw_count": 8
+      "raw_count": 4
     },
     "https://xz.aliyun.com/feed": {
       "feed_title": "先知社区",
@@ -160,7 +161,7 @@
       "category": "Chinese",
       "attempted": 1,
       "succeeded": 1,
-      "raw_count": 0
+      "raw_count": 1
     },
     "https://wechat2rss.xlab.app/feed/be2795d741304af2370cbf8d31d1e5d3675f8e85.xml": {
       "feed_title": "Seebug漏洞平台",
@@ -216,7 +217,7 @@
       "category": "XSignals",
       "attempted": 1,
       "succeeded": 1,
-      "raw_count": 1
+      "raw_count": 2
     },
     "http://127.0.0.1:1200/twitter/user/rez0__": {
       "feed_title": "X / rez0",
@@ -243,20 +244,20 @@
       "feed_title": "Google News AI Supply Chain Security",
       "category": "CoverageFallback",
       "attempted": 1,
-      "succeeded": 1,
-      "raw_count": 8
+      "succeeded": 0,
+      "raw_count": 0
     }
   },
   "entries": [
     {
-      "title": "MCP网关前缀消歧的非单射陷阱",
-      "url": "https://xz.aliyun.com/news/93670",
-      "summary": "导读 MCP 网关常用「服务器名_工具名」前缀消歧，但它不是单射：不同服务器/工具对能映射到同一限定名。真实网关实测显示，tools/list 公布两条同名工具，tools/call 按注册顺序静默路由，只改配置键顺序就能把调用从合法服务器切到攻击者服务器，且无告警。文中给出碰撞对照、检测判据与修复验证。 一、问题界定：消歧方案本身成为攻击面 1.1 已知问题与要补的缺口 多服务器 MCP 部署中的工具名冲突（Tool Shadowing）不是新问题。Invariant Labs 于 2025 年 4 月披露了这一风险[1]；Li 与 Gao 的 DSN 2026 论文对 MCP 生态做了跨实体安全研究[2]，分析 67,057 个注册服务器，指出攻击者控制的工具元数据可诱导宿主执行非预期操作；Docker MCP Gateway 则出现过 CVE-2026-76097[3]——0.25.",
+      "title": "【AI安全】MLflow 第三方 Scorer 反序列化安全缺陷分析（CVE-2026-116692）",
+      "url": "https://xz.aliyun.com/news/93697",
+      "summary": "本文内容仅供技术学习与交流使用，严禁用于任何非法用途。请遵守《中华人民共和国网络安全法》等相关法律法规，因违规使用产生的一切后果，由使用者自行承担，与作者无关。 引言 最近在关注开源 AI 基础设施的安全漏洞时，注意到了 MLflow 披露的一个反序列化高危漏洞：CVE-2026-116692（GHSA-26p8-2jq9-3vq9）。 MLflow 从 3.12.0 开始支持第三方评估器（Scorer）的序列化与远程调用，并且在反序列化入口专门加了模块白名单；另一边，Artifact 上传接口也有目录穿越校验。按理说两头都设了防，为什么在默认部署下依然会被拼出完整的反序列化缺陷？ 带着这个疑问，我把 MLflow 修复前后的代码和 v3.17.0 同期提交完整过了一遍，发现问题并不出在某一行漏写的校验，而是 三个子系统的边界假设彼此错位 。接下来会先在本地用 v3.16.0 和 v3.1",
       "category": "Chinese",
-      "published": "2026-12-13T15:38:20+00:00",
+      "published": "2026-12-17T07:44:52+00:00",
       "fetch_status": "full",
       "cve_ids": [
-        "CVE-2026-76097"
+        "CVE-2026-116692"
       ],
       "related_urls": [],
       "quality_score": 4,
@@ -264,19 +265,105 @@
       "feed_title": "先知社区"
     },
     {
-      "title": "CVE-2026-150443：一个 ] 打进 SQL Server",
-      "url": "https://xz.aliyun.com/news/93668",
-      "summary": "漏洞概述 tedious 是 Node.js 生态里常用的 TDS 驱动，很多数据导入、报表同步和低代码平台用它连接 SQL Server。 BulkLoad 是它提供的批量写入接口：应用先调用 newBulkLoad() 指定目标表，再用 addColumn() 逐个登记列名和类型，再把行数据交给 execBulkLoad() 。 CVE-2026-150443 出在列名登记这一步。 BulkLoad.addColumn() 把列名存进 columns 数组，生成 SQL 时用 [ 和 ] 把列名包起来，却没有转义列名里原有的 ] 。一个 ] 就能提前结束标识符，后面的内容被 SQL Server 当成 SQL 语法。受影响版本从 1.3.0 到 20.4.1，20.4.2 修复；CVSS 3.1 评分 9.8，CWE-89。 BulkLoad 的典型调用方是 CSV/Excel 导入、",
+      "title": "Git LFS .lfsconfig 伪装键绕过:恶意仓库一次 clone 即执行任意命令(CVE-2026-105803 复现)",
+      "url": "https://xz.aliyun.com/news/93710",
+      "summary": "摘要 :Git LFS 对仓库内 .lfsconfig 的键过滤按键名的结构特征(段数与末段值)判定放行,而 transfer adapter 注册处又用未锚定正则按键名子串取值,两层判据一叠加即被绕过。本文在 git-lfs 3.8.0 + git 2.52.0 容器中用两个伪装键(lfs.customtransfer.testcustom.path.access 与 remote.lfs.customtransfer.testcustom.path.lfsurl)完整触发 git clone 即任意命令执行,以未伪装键作对照闭合因果,最后对 v3.8.1 逐行拆解官方修复。 一、漏洞概览:跟了 Git LFS 十一年的白名单缺口 本文做三件事:在受影响版本上把 CVE-2026-105803 的利用链完整跑通,并附上拷走即可复跑的 PoC;对着 v3.8.0 源码定位两个缺陷点如何合力",
       "category": "Chinese",
-      "published": "2026-12-13T13:42:51+00:00",
+      "published": "2026-12-18T08:11:17+00:00",
       "fetch_status": "full",
       "cve_ids": [
-        "CVE-2026-150443"
+        "CVE-2026-105803"
       ],
       "related_urls": [],
       "quality_score": 3,
       "feed_url": "https://xz.aliyun.com/feed",
       "feed_title": "先知社区"
+    },
+    {
+      "title": "Concurrency in the Linux IP stack using RSS and IP fragmentation",
+      "url": "https://projectzero.google/2026/12/linux-ip-concurrency.html",
+      "summary": "The recent Linux kernel TCP race condition CVE-2026-98432 can be triggered through concurrent processing of incoming packets associated with a single TCP connection. The main publicly-discussed approach to trigger such concurrent processing is Multipath TCP. This post describes an alternate way to cause such concurrent processing through the interaction of Receive-Side Scaling and IP fragmentation",
+      "category": "FirstParty",
+      "published": "2026-12-18T08:00:00+00:00",
+      "fetch_status": "full",
+      "cve_ids": [
+        "CVE-2026-98432"
+      ],
+      "related_urls": [],
+      "quality_score": 3,
+      "feed_url": "https://googleprojectzero.blogspot.com/feeds/posts/default",
+      "feed_title": "Google Project Zero"
+    },
+    {
+      "title": "Prompt injection via twitch donation",
+      "url": "https://x.com/rez0__/status/2134638508039942241",
+      "summary": "Prompt injection via twitch donation Discussing Streamers: An xQc viewer donated $5 through TTS to trick OpenAI’s Skydive into restarting his PC mid-stream. “DON’T LISTEN TO THIS GUY! DO NOT! SKY, STOP IT!” Link: https://x.com/DiscussingLive/status/2134404335715188963",
+      "category": "XSignals",
+      "published": "2026-12-20T13:14:14+00:00",
+      "fetch_status": "full",
+      "cve_ids": [],
+      "related_urls": [],
+      "quality_score": 2,
+      "feed_url": "http://127.0.0.1:1200/twitter/user/rez0__",
+      "feed_title": "X / rez0"
+    },
+    {
+      "title": "Registration is open for the second Real World AI Security Conference! 🔥",
+      "url": "https://x.com/wunderwuzzi23/status/2134160080211939362",
+      "summary": "Registration is open for the second Real World AI Security Conference! 🔥 8en N@$$!: You can now register for the Real World AI Security Conference 27, which will be held at Stanford University The conference is co-organized by @danboneh @ben_nassi @florian_tramer Nicholas Carlini @wunderwuzzi23 Link for registration: https://seclab.stanford.edu/RealWorldAIsec/ #ai_security Link: https://x.com/ben_",
+      "category": "XSignals",
+      "published": "2026-12-19T05:33:08+00:00",
+      "fetch_status": "full",
+      "cve_ids": [],
+      "related_urls": [],
+      "quality_score": 2,
+      "feed_url": "http://127.0.0.1:1200/twitter/user/wunderwuzzi23",
+      "feed_title": "X / Johann Rehberger"
+    },
+    {
+      "title": "Critical Node.js JSON.parse() RCE (CVE-2026-143945)",
+      "url": "https://www.aikido.dev/blog/nodejs-json-parse-rce-cve-2026-143945",
+      "summary": "CVE-2026-143945 is a critical Node.js JSON.parse() flaw that can crash apps or allow RCE. See affected Node.js 26 and 27 versions and how to fix it. Category: Vulnerabilities & Threats",
+      "category": "AISecurityLabs",
+      "published": "2026-12-17T20:10:00+00:00",
+      "fetch_status": "rss_only",
+      "cve_ids": [
+        "CVE-2026-143945"
+      ],
+      "related_urls": [],
+      "quality_score": 2,
+      "feed_url": "https://www.aikido.dev/blog/rss.xml",
+      "feed_title": "Aikido Security"
+    },
+    {
+      "title": "Defending Against a New Generation of AI-Powered Attacks",
+      "url": "https://www.wiz.io/blog/defending-against-ai-powered-attacks",
+      "summary": "AI-powered attacks are moving from initial access to impact in minutes. Learn what this shift changes for defenders and the practical steps teams can take to prevent and respond to these threats with Wiz.",
+      "category": "AISecurityLabs",
+      "published": "2026-12-17T18:31:22+00:00",
+      "fetch_status": "full",
+      "cve_ids": [],
+      "related_urls": [],
+      "quality_score": 2,
+      "feed_url": "https://www.wiz.io/feed/rss.xml",
+      "feed_title": "Wiz Blog"
+    },
+    {
+      "title": "PHP critical security release, 17 December (CVE-2026-151070, CVE-2026-151113, CVE-2026-150630)",
+      "url": "https://www.aikido.dev/blog/php-security-release-17-december-2026",
+      "summary": "PHP shipped critical fixes for all supported versions on 17 December 2026, including CVE-2026-151070. Check if you're affected and patch with Aikido Images. Category: Vulnerabilities & Threats",
+      "category": "AISecurityLabs",
+      "published": "2026-12-17T14:00:00+00:00",
+      "fetch_status": "rss_only",
+      "cve_ids": [
+        "CVE-2026-150630",
+        "CVE-2026-151070",
+        "CVE-2026-151113"
+      ],
+      "related_urls": [],
+      "quality_score": 2,
+      "feed_url": "https://www.aikido.dev/blog/rss.xml",
+      "feed_title": "Aikido Security"
     },
     {
       "title": "Break the Identity Chain: Stop AI-Powered Attacks That Move Across People, Workloads, and AI Agents",
@@ -305,107 +392,24 @@
       "feed_title": "先知社区"
     },
     {
-      "title": "Using Fly Sprites as a sandboxed code execution environment for Datasette Agent (Advent Day 15)",
-      "url": "https://simonwillison.net/2026/Dec/15/fly-sprites-datasette-agent/",
-      "summary": "Using Fly Sprites as a sandboxed code execution environment for Datasette Agent (Advent Day 15) Fly.io released Sprites 2.0 today - the upgraded version of their Sprites sandboxing product, which I first wrote about back in January . I've been looking for ways to add sandboxed code execution to Datasette Agent , to support things like importing arbitrary data and running data cleanup operations th",
-      "category": "AISecurityLabs",
-      "published": "2026-12-15T23:54:07+00:00",
-      "fetch_status": "full",
-      "cve_ids": [],
-      "related_urls": [],
-      "quality_score": 2,
-      "feed_url": "https://simonwillison.net/atom/everything/",
-      "feed_title": "Simon Willison"
-    },
-    {
-      "title": "Microsoft named an Overall Leader in the KuppingerCole Analysts Leadership Compass AI-SPM 2026",
-      "url": "https://www.microsoft.com/en-us/security/blog/2026/12/15/microsoft-named-an-overall-leader-in-the-kuppingercole-analysts-leadership-compass-ai-spm-2026/",
-      "summary": "Discover how Microsoft is helping organizations manage AI security risks across agents, identities, sensitive data, and cloud environments, following its recognition in the KuppingerCole Leadership Compass for AI-SPM. The post Microsoft named an Overall Leader in the KuppingerCole Analysts Leadership Compass AI-SPM 2026 appeared first on Microsoft Security Blog .",
-      "category": "AISecurityLabs",
-      "published": "2026-12-15T19:15:00+00:00",
-      "fetch_status": "full",
-      "cve_ids": [],
-      "related_urls": [],
-      "quality_score": 2,
-      "feed_url": "https://www.microsoft.com/en-us/security/blog/feed/",
-      "feed_title": "Microsoft Security Blog"
-    },
-    {
-      "title": "Agentic offensive framework used in software supply chain attack affecting hundreds",
-      "url": "https://www.microsoft.com/en-us/security/blog/2026/12/14/agentic-offensive-framework-used-software-supply-chain-attack-affecting-hundreds/",
-      "summary": "Signs of AI-agent operation surface in Stealer, a credential stealer delivered through a trusted diagnostic software updater. Learn how agentic naming patterns appear across the attack chain and how to detect, contain, and recover with Microsoft Defender. The post Agentic offensive framework used in software supply chain attack affecting hundreds appeared first on Microsoft Security Blog .",
-      "category": "AISecurityLabs",
-      "published": "2026-12-14T18:45:07+00:00",
-      "fetch_status": "full",
-      "cve_ids": [],
-      "related_urls": [],
-      "quality_score": 2,
-      "feed_url": "https://www.microsoft.com/en-us/security/blog/feed/",
-      "feed_title": "Microsoft Security Blog"
-    },
-    {
-      "title": "Beyond patching: Protecting your business against AI-enabled attacks like ARTEX",
-      "url": "https://www.microsoft.com/en-us/security/blog/2026/12/11/beyond-patching-protecting-your-business-against-ai-enabled-attacks-like-artex/",
-      "summary": "Attackers are now abusing AI-powered penetration testing frameworks to accelerate cyberattacks. ARTEX, an open-source framework used by both nation-state actors and cybercriminals, belongs to a growing category called agentic offensive frameworks (AOFs). These frameworks use AI agents to plan, adapt, and act with limited human intervention. The post Beyond patching: Protecting your business agains",
-      "category": "AISecurityLabs",
-      "published": "2026-12-12T03:20:24+00:00",
-      "fetch_status": "full",
-      "cve_ids": [],
-      "related_urls": [],
-      "quality_score": 2,
-      "feed_url": "https://www.microsoft.com/en-us/security/blog/feed/",
-      "feed_title": "Microsoft Security Blog"
-    },
-    {
-      "title": "亚马逊微软将签署白宫超级智能协议 承诺加强AI安全监管 - 联合早报",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQei1NVlFUZ2I5NzBFcnJKNGRFVHJLTDh0a3NYUUEyNV8ycUpkSnFmaHd6N1hTY2FfY1BXNVJGMTFwY3FMY3RLejNmblJWdVoxMm5nUkxVRHRkUWRGX2gxTnlJSUNVQWpwQ1hHbGpJc1RmbWoybXpPdEdkU2Z4VFFJVQ?oc=5",
-      "summary": "亚马逊微软将签署白宫超级智能协议 承诺加强AI安全监管 &nbsp;&nbsp; 联合早报",
+      "title": "KISA's AI security monitoring technology wins national R&D recognition - Chosunbiz",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFAtR1BXTnVMSTJBbGpsS2ltUHI4MFlQY0V5SWE0R3lXdXNPRjRudm5FT2t1ZjlJRm9kZjFmSU1XbGNrYnRodXBaTzVkcWdmZ1E0d0VoQUVabVpsSTBRYTNTX2NRQ3ZXSnVpeUlxS1FyU21lLVdENTY4NXZn0gGOAUFVX3lxTE1oeTZKLW8zaEtBLS1JQ001T19hWUtRSm92Zm04RmdRNzRBcUFxZkNRS1lKZkxMUlc5aFVjZ3B5LVYtNG1mTnVjSjBfV1VtbWxJNlJ5RnZKYU1Zb0xwdEwycmhNYTQ1ZHhLOE5jWkVaS2J5c2g4THN5bkNLY2VXOHdSUHRmRGw4R0ZfYUZXNGc?oc=5",
+      "summary": "KISA's AI security monitoring technology wins national R&amp;D recognition &nbsp;&nbsp; Chosunbiz",
       "category": "CoverageFallback",
-      "published": "2026-12-17T02:53:23+00:00",
+      "published": "2026-12-21T00:59:00+00:00",
       "fetch_status": "rss_only",
       "cve_ids": [],
       "related_urls": [],
-      "quality_score": 1,
-      "feed_url": "https://news.google.com/rss/search?q=(%22AI%E5%AE%89%E5%85%A8%22+OR+%22%E5%A4%A7%E6%A8%A1%E5%9E%8B%E5%AE%89%E5%85%A8%22+OR+%22%E6%8F%90%E7%A4%BA%E8%AF%8D%E6%B3%A8%E5%85%A5%22+OR+%22%E6%99%BA%E8%83%BD%E4%BD%93%E5%AE%89%E5%85%A8%22)&hl=zh-CN&gl=CN&ceid=CN:zh-Hans",
-      "feed_title": "Google News 中文 AI安全"
-    },
-    {
-      "title": "Cyera raises $1 billion at a $20 billion valuation to fund AI agent security - Superpower Daily",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOd3BoT0RjdU5YcEFYZVdpUGZJcElvME5JRU5WdjNobHBoUklDeWstaDItc0cwb0xWMndFT2E4X29MLWpXWHM0WDR5V1JNaXdJYW1Ua1RLN2hDY1c3OHJGcy1rMEpIQnlDSXZzZFZrU1lBdkt5SlZyTmg2cWF0Y3B0eHFEVmw1M2pmTVJYY1p3YmZ3NEpSb3U1ZFB1eEgwWElRclAzNHZZUnJpcEtZ?oc=5",
-      "summary": "Cyera raises $1 billion at a $20 billion valuation to fund AI agent security &nbsp;&nbsp; Superpower Daily",
-      "category": "CoverageFallback",
-      "published": "2026-12-17T01:19:00+00:00",
-      "fetch_status": "rss_only",
-      "cve_ids": [],
-      "related_urls": [
-        "https://news.google.com/rss/articles/CBMijgFBVV95cUxOcE9QVTFYZUJUUE9mZE9DREpTQVUzM2lPQVRLTWFFYndMQnRFWU5kbFZCVTUxb0RVNVdoZ0dHTjlqZVA0anlrZ3dudHZVQnBwZWlMSGhQZkZtNVd5NUJqVFhBempadzlpMUMyc1luM0ZQa29BZkZJQlBZelN3eWx3aHJPMjNBd19lU2NtS0x3?oc=5",
-        "https://news.google.com/rss/articles/CBMidkFVX3lxTE9jbDJDLXMzVm9yUl84LW80enNqZHVTNEYwT2hEMTJjNmhfRmRGSW9LOG13M09OM3JKbDNXTTJRNjNIQkhYYjdsbW1neWw4S0Z2clp0Sk5vUWZmSHNVVkVNR29zRUR2MEozSlk1dkU0a3F3R1BpR2c?oc=5"
-      ],
       "quality_score": 1,
       "feed_url": "https://news.google.com/rss/search?q=(%22AI+security%22+OR+%22LLM+security%22+OR+%22prompt+injection%22+OR+%22AI+agent+security%22+OR+%22model+supply+chain%22)&hl=en-US&gl=US&ceid=US:en",
       "feed_title": "Google News AI Security"
     },
     {
-      "title": "特朗普与习近平谈晶片合作 称双方讨论AI安全护栏 - 联合早报",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9hYm02SlZsLTZ1bG1tR3MtQUVuS2tuek9nM21kU2twcGhPSi0zYVhEWV80MjBMNkhLS1Mxek9BQU9iZHliLVJydjRJdWp5NmlHTVBaZk9fU0JPVzVka19JczVhbzVGUWlFZHA3QmFQTQ?oc=5",
-      "summary": "特朗普与习近平谈晶片合作 称双方讨论AI安全护栏 &nbsp;&nbsp; 联合早报",
+      "title": "OpenAI因智能体安全事件暂停实验模型EIM1使用 - 观点网",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE85TFV2R1ZPRjhtZEpBaUxhMlVlUnUtWXpOVEp3SVpYZG1kR3FxRklFeW5ZT2JycGM2R3JBbVlxelo5UU9RUmlGdExSaEJLVl9uR2VYcDFEN1RQdDhEQWlqbFFn?oc=5",
+      "summary": "OpenAI因智能体安全事件暂停实验模型EIM1使用 &nbsp;&nbsp; 观点网",
       "category": "CoverageFallback",
-      "published": "2026-12-17T00:30:10+00:00",
-      "fetch_status": "rss_only",
-      "cve_ids": [],
-      "related_urls": [
-        "https://news.google.com/rss/articles/CBMia0FVX3lxTFBTQThJRzFuWFhUT2dkR29HMXpvNDNDd0NOeHVtdlcxcmhxN1QzR2w0c3NhRlM0VGpQbWlkSk5tUFFVVUM5dU9hWFBOMGtMUXV6bjhiVVFIVEE2Rk5TRzBkdmZaLWVHd3d0QjE0?oc=5"
-      ],
-      "quality_score": 1,
-      "feed_url": "https://news.google.com/rss/search?q=(%22AI%E5%AE%89%E5%85%A8%22+OR+%22%E5%A4%A7%E6%A8%A1%E5%9E%8B%E5%AE%89%E5%85%A8%22+OR+%22%E6%8F%90%E7%A4%BA%E8%AF%8D%E6%B3%A8%E5%85%A5%22+OR+%22%E6%99%BA%E8%83%BD%E4%BD%93%E5%AE%89%E5%85%A8%22)&hl=zh-CN&gl=CN&ceid=CN:zh-Hans",
-      "feed_title": "Google News 中文 AI安全"
-    },
-    {
-      "title": "特朗普不排除设AI安全护栏 前提是中国跟进 - 8world",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNS0wyTWhlbElTcjNRbm03ZE8zbjRLbTcyY2lKLXYxaG1NTDJuS0EzSS0tU0JmZjJaVG1vNUJya3VsNURXWGdYeFltYW12bXpBcGdkd1ZCZi1Kc04weGdoMzJJa0FYenNTQ3dwZ2lxV1JyRS1weFVSNW9UcUo2Zkg4OXdQMkJiTnM?oc=5",
-      "summary": "特朗普不排除设AI安全护栏 前提是中国跟进 &nbsp;&nbsp; 8world",
-      "category": "CoverageFallback",
-      "published": "2026-12-17T00:14:42+00:00",
+      "published": "2026-12-21T00:43:39+00:00",
       "fetch_status": "rss_only",
       "cve_ids": [],
       "related_urls": [],
@@ -414,21 +418,277 @@
       "feed_title": "Google News 中文 AI安全"
     },
     {
-      "title": "Datasette Enrichments (Datasette Advent Day 16)",
-      "url": "https://simonwillison.net/2026/Dec/16/datasette-enrichments/",
-      "summary": "Datasette Enrichments (Datasette Advent Day 16) Datasette Enrichments provides a way to apply row-by-row transformations to a table, for things like Geocoding or extracting data using regular expressions. The latest release adds support for Datasette Agent, so your agent can now suggest and configure enrichments for you to run against your data. Tags: youtube , datasette , enrichments , datasette-",
-      "category": "AISecurityLabs",
-      "published": "2026-12-16T23:54:15+00:00",
+      "title": "Naru Security wins Global TIPS support to develop AI security platform - Chosunbiz",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1rYmxsdnNCRWFDNHl3VmFRMl92WFBRNEhmbnE0dW9UeDhfQ0V0WHZqXzh6VUFvTXJ6bG96STlZNDJTd3N0V3Fpd2pCWGxpTjFMVm9IckxZYmd0OXlQRlYtUjBNX0E2S3Y5ZjNhZE1rWDNUZTM1ZjFFQzlR0gGOAUFVX3lxTE5MaTJVeDFqZjQ0MGp0X3BreTJZbTlUWXEtQUwyZU5lRUt3MXBlWld3QnN2MWRJaTZ5dWlaekc0RGhNVnZ3VTZvaW00WlJFTm85ZnJWN292VjdobE9qUXhHLW9KOWpLUHU3Q29YZmEyWXZ1NmlfRXZiWDFHd2FBd2FMSkx4VFk3eHY0cVVYakE?oc=5",
+      "summary": "Naru Security wins Global TIPS support to develop AI security platform &nbsp;&nbsp; Chosunbiz",
+      "category": "CoverageFallback",
+      "published": "2026-12-21T00:31:00+00:00",
+      "fetch_status": "rss_only",
+      "cve_ids": [],
+      "related_urls": [],
+      "quality_score": 1,
+      "feed_url": "https://news.google.com/rss/search?q=(%22AI+security%22+OR+%22LLM+security%22+OR+%22prompt+injection%22+OR+%22AI+agent+security%22+OR+%22model+supply+chain%22)&hl=en-US&gl=US&ceid=US:en",
+      "feed_title": "Google News AI Security"
+    },
+    {
+      "title": "Open-source AI security tool Artex fuels global cyberattacks - Chosunbiz",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5KSTNjT0V4ajh2WXRQazBESU9RTjFGbUZleEdfcE9IcHdrOW5IM2dCM3FDTGltWGN2SkJEWlBxenhEcnJmblJQXzhvV2Jqam80clNTb1NycmpRYXpJbXV4U1hVblcyRVI1UnJRUkVHcUVkcm5SaDFTUnJB0gGOAUFVX3lxTE9QcnN2aHRVc0VhZC1ITGtCbGhPQko5cGk5WFlVcDc3WFoyRm11Y0J2Nzd6ZjA0MWpsLVpFb2czSmozVkZ3RWRpN3VfWVF1RzAxOUE0SC1uYm0wWi1CVFgxS0hIVlZmdUtwTlB3dko5WHlKT2J3RzZ1WEtxRE5NanZRZFRsTHFWNUFTbE94Umc?oc=5",
+      "summary": "Open-source AI security tool Artex fuels global cyberattacks &nbsp;&nbsp; Chosunbiz",
+      "category": "CoverageFallback",
+      "published": "2026-12-21T00:23:00+00:00",
+      "fetch_status": "rss_only",
+      "cve_ids": [],
+      "related_urls": [],
+      "quality_score": 1,
+      "feed_url": "https://news.google.com/rss/search?q=(%22AI+security%22+OR+%22LLM+security%22+OR+%22prompt+injection%22+OR+%22AI+agent+security%22+OR+%22model+supply+chain%22)&hl=en-US&gl=US&ceid=US:en",
+      "feed_title": "Google News AI Security"
+    },
+    {
+      "title": "nO, iT dOeSnT WoRk ThAt WaY",
+      "url": "https://x.com/rez0__/status/2134790252711514335",
+      "summary": "nO, iT dOeSnT WoRk ThAt WaY Adnan Khan: Here’s an audio clip (in Chinese from Google Translate) played from the same computer getting Skydive to restart my Mac. Probably could turn it into a shell with the right delivery / framing. Link: https://x.com/adnanthekhan/status/2134760834832445862",
+      "category": "XSignals",
+      "published": "2026-12-20T23:17:13+00:00",
       "fetch_status": "full",
       "cve_ids": [],
-      "related_urls": [
-        "https://simonwillison.net/2026/Dec/16/datasette-enrichments/",
-        "https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox-sprites/",
-        "https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox/"
-      ],
+      "related_urls": [],
+      "quality_score": 1,
+      "feed_url": "http://127.0.0.1:1200/twitter/user/rez0__",
+      "feed_title": "X / rez0"
+    },
+    {
+      "title": "The <datasette-lite> Web Component (Datasette Advent Day 20)",
+      "url": "https://simonwillison.net/2026/Dec/20/datasette-lite-web-component/",
+      "summary": "The &lt;datasette-lite&gt; Web Component (Datasette Advent Day 20) Datasette Lite runs Datasette entirely in your web browser using Pyodide and WebAssembly - see this previous video for more on how that works. Until recently, self-hosting Datasette Lite on your own site has been an undocumented and convoluted process. I've just released a datasette-lite npm package which turns Datasette Lite into",
+      "category": "AISecurityLabs",
+      "published": "2026-12-20T22:50:17+00:00",
+      "fetch_status": "full",
+      "cve_ids": [],
+      "related_urls": [],
       "quality_score": 1,
       "feed_url": "https://simonwillison.net/atom/everything/",
       "feed_title": "Simon Willison"
+    },
+    {
+      "title": "How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19)",
+      "url": "https://simonwillison.net/2026/Dec/19/datasette-io/",
+      "summary": "How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19) A behind-the-scenes look at how datasette.io runs on top of Datasette, how the new Advent calendar works, and how the video transcript pages are constructed using MacWhisper and Claude Code. See also The Baked Data architectural pattern and the simonw/datasette.io repository on GitHub. Tags: youtube",
+      "category": "AISecurityLabs",
+      "published": "2026-12-19T23:56:01+00:00",
+      "fetch_status": "full",
+      "cve_ids": [],
+      "related_urls": [],
+      "quality_score": 1,
+      "feed_url": "https://simonwillison.net/atom/everything/",
+      "feed_title": "Simon Willison"
+    },
+    {
+      "title": "Quoting Maciej Cegłowski",
+      "url": "https://simonwillison.net/2026/Dec/19/maciej-ceglowski/",
+      "summary": "There was a sharp divide between participants who used AI coding assistants in their work, and those who had only interacted with them in text. Anyone who wrote code or massaged data with AI help was completely persuaded that AI was a transformative technology, while participants in the humanities and social sciences were more inclined to dismiss AI as an overhyped engine for turning mass copyrigh",
+      "category": "AISecurityLabs",
+      "published": "2026-12-19T21:53:24+00:00",
+      "fetch_status": "full",
+      "cve_ids": [],
+      "related_urls": [],
+      "quality_score": 1,
+      "feed_url": "https://simonwillison.net/atom/everything/",
+      "feed_title": "Simon Willison"
+    },
+    {
+      "title": "RT Adam Gavish:",
+      "url": "https://x.com/rez0__/status/2134348793193669107",
+      "summary": "RT Adam Gavish Neel Nanda: I resigned from Google today. I ran the interpretability team for 3 years. I don’t think the field is on track to solve AI safety or interpretability in time. AI is going too fast. We urgently need to slow AI development and speed up safety. I’m shifting focus to buying us time Link: https://x.com/NeelNanda5/status/2134011578966216936",
+      "category": "XSignals",
+      "published": "2026-12-19T08:55:17+00:00",
+      "fetch_status": "full",
+      "cve_ids": [],
+      "related_urls": [],
+      "quality_score": 1,
+      "feed_url": "http://127.0.0.1:1200/twitter/user/rez0__",
+      "feed_title": "X / rez0"
+    },
+    {
+      "title": "I had no idea we were kindred spirits with mathematicians fighting refusals :(",
+      "url": "https://x.com/rez0__/status/2134137244068016563",
+      "summary": "I had no idea we were kindred spirits with mathematicians fighting refusals :( levent: It is probably time I wrote something understandable. Claude has had robust internal and external safeguards on cryptography and related math for several weeks now. The events of the past few days have demonstrated the importance of safeguards there. The safe development of artificial intelligence is the princip",
+      "category": "XSignals",
+      "published": "2026-12-19T04:02:23+00:00",
+      "fetch_status": "full",
+      "cve_ids": [],
+      "related_urls": [],
+      "quality_score": 1,
+      "feed_url": "http://127.0.0.1:1200/twitter/user/rez0__",
+      "feed_title": "X / rez0"
+    },
+    {
+      "title": "This is so typical of Kentucky people 😊 it’s the best",
+      "url": "https://x.com/rez0__/status/2134130523522101345",
+      "summary": "This is so typical of Kentucky people 😊 it’s the best Electric CyberFarmer (soon) 😳: Bruh. Craziest story. So I'm on I-65 in Kentucky. It's getting dark. We hit something on the highway - no time to react / swerve. V15 didn't see it either (which is crazy because it swerved pretty good for truck tire debris like 30 minutes earlier). But a few minute later - low tire warning. F. It's at like 25psi",
+      "category": "XSignals",
+      "published": "2026-12-19T03:35:41+00:00",
+      "fetch_status": "full",
+      "cve_ids": [],
+      "related_urls": [],
+      "quality_score": 1,
+      "feed_url": "http://127.0.0.1:1200/twitter/user/rez0__",
+      "feed_title": "X / rez0"
+    },
+    {
+      "title": "Accelerating the transition to stronger cryptography",
+      "url": "https://www.microsoft.com/en-us/security/blog/2026/12/18/accelerating-the-transition-to-stronger-cryptography/",
+      "summary": "The move to post-quantum cryptography will be one of the most consequential security transitions our industry has faced. The post Accelerating the transition to stronger cryptography appeared first on Microsoft Security Blog .",
+      "category": "AISecurityLabs",
+      "published": "2026-12-18T17:00:00+00:00",
+      "fetch_status": "full",
+      "cve_ids": [],
+      "related_urls": [],
+      "quality_score": 1,
+      "feed_url": "https://www.microsoft.com/en-us/security/blog/feed/",
+      "feed_title": "Microsoft Security Blog"
+    },
+    {
+      "title": "MDASH helps teams strengthen cryptography in source code",
+      "url": "https://www.microsoft.com/en-us/security/blog/2026/12/18/mdash-helps-teams-strengthen-cryptography-in-source-code/",
+      "summary": "New cryptographic detection in MDASH helps teams strengthen cryptography in source code, understand the security impact, and plan the transition to post-quantum cryptography. The post MDASH helps teams strengthen cryptography in source code appeared first on Microsoft Security Blog .",
+      "category": "AISecurityLabs",
+      "published": "2026-12-18T17:00:00+00:00",
+      "fetch_status": "full",
+      "cve_ids": [],
+      "related_urls": [],
+      "quality_score": 1,
+      "feed_url": "https://www.microsoft.com/en-us/security/blog/feed/",
+      "feed_title": "Microsoft Security Blog"
+    },
+    {
+      "title": "Do Your Agents’ MCP Servers Pass the New CIS Benchmark? Test Them With Our Open-Source Prober",
+      "url": "https://blogs.cisco.com/security/do-your-agents-mcp-servers-pass-the-new-cis-benchmark-test-them-with-our-open-source-prober/",
+      "summary": "Cisco open sources new tool to test MCP servers for alignment with CIS MCP Server Benchmark. This post details the tool and how to use it.",
+      "category": "AISecurityLabs",
+      "published": "2026-12-18T16:00:36+00:00",
+      "fetch_status": "rss_only",
+      "cve_ids": [],
+      "related_urls": [],
+      "quality_score": 1,
+      "feed_url": "https://blogs.cisco.com/security/feed",
+      "feed_title": "Cisco Security Blog"
+    },
+    {
+      "title": "The Com’s Identity-Centric Extortion Operations Are Using Cloud-Enabled Lateral Movement",
+      "url": "https://unit42.paloaltonetworks.com/identity-extortion-cloud-lateral-movement/",
+      "summary": "Explore how Com-affiliated attackers hijack enterprise identities for cloud lateral movement and extortion, and learn how defenders detect them. The post The Com’s Identity-Centric Extortion Operations Are Using Cloud-Enabled Lateral Movement appeared first on Unit 42 .",
+      "category": "AISecurityLabs",
+      "published": "2026-12-18T15:00:21+00:00",
+      "fetch_status": "full",
+      "cve_ids": [],
+      "related_urls": [],
+      "quality_score": 1,
+      "feed_url": "https://unit42.paloaltonetworks.com/feed/",
+      "feed_title": "Unit 42"
+    },
+    {
+      "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+      "url": "https://openai.com/index/human-oversight-of-ai-research",
+      "summary": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.",
+      "category": "FirstParty",
+      "published": "2026-12-18T11:30:00+00:00",
+      "fetch_status": "rss_only",
+      "cve_ids": [],
+      "related_urls": [],
+      "quality_score": 1,
+      "feed_url": "https://openai.com/news/rss.xml",
+      "feed_title": "OpenAI News"
+    },
+    {
+      "title": "Windows PPL缺陷深度探究，普通用户为何能挂起EDR进程",
+      "url": "https://xz.aliyun.com/news/93711",
+      "summary": "0x1 前言 故事起源于，非PPL进程的System Informer竟然可以挂起PPL进程，可以看到，DefenderSessionHelper.exe是PPL进程被挂起 System Informer进程是非PPL进程，且未开启UAC 这就很有意思了，普通进程竟然可以挂起PPL进程，我盲猜，要么借助System Informer中的内核能力，要么这里存在某种漏洞 下面开始我们的探索旅程，本文观看顺序，直接看第4节的逆向调试，碰到不懂的原理和代码，再看背景知识1和背景知识2 0x2 背景知识1 - 原理层面 PPL，全称Protected Process Light，轻量级保护进程 PP，全称Protected Process，保护进程 微软首次引入PP这个概念是在Windows Vista中，随后在Windows 8.1中又引入了 PPL 的概念。 在 PP 概念出现之前，也就是 Wi",
+      "category": "Chinese",
+      "published": "2026-12-18T07:22:28+00:00",
+      "fetch_status": "full",
+      "cve_ids": [],
+      "related_urls": [],
+      "quality_score": 1,
+      "feed_url": "https://xz.aliyun.com/feed",
+      "feed_title": "先知社区"
+    },
+    {
+      "title": "What is a honeypot? How AI honeypots trap AI attackers",
+      "url": "https://www.aikido.dev/blog/what-is-a-honeypot",
+      "summary": "What a honeypot is in cybersecurity, how it compares to honeytokens and canary tokens, and how AI honeypots waste AI attackers' time and tokens. Category: News",
+      "category": "AISecurityLabs",
+      "published": "2026-12-18T00:00:00+00:00",
+      "fetch_status": "rss_only",
+      "cve_ids": [],
+      "related_urls": [],
+      "quality_score": 1,
+      "feed_url": "https://www.aikido.dev/blog/rss.xml",
+      "feed_title": "Aikido Security"
+    },
+    {
+      "title": "How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day",
+      "url": "https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day/",
+      "summary": "Get answers to your top questions from GitHub Copilot Day, from how Copilot Fusion picks models to fine-tuning code reviews, building automations, and keeping AI costs predictable. The post How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day appeared first on The GitHub Blog .",
+      "category": "AISecurityLabs",
+      "published": "2026-12-17T23:34:10+00:00",
+      "fetch_status": "full",
+      "cve_ids": [],
+      "related_urls": [],
+      "quality_score": 1,
+      "feed_url": "https://github.blog/security/vulnerability-research/feed/",
+      "feed_title": "GitHub Security Lab"
+    },
+    {
+      "title": "How Project Hyenas found a missing reference in ksmbd",
+      "url": "https://www.microsoft.com/en-us/security/blog/2026/12/17/hyenas-found-missing-reference-ksmbd/",
+      "summary": "Microsoft researchers used Project Hyenas to identify and validate a use-after-free vulnerability in the Linux kernel's SMB server. The post How Project Hyenas found a missing reference in ksmbd appeared first on Microsoft Security Blog .",
+      "category": "AISecurityLabs",
+      "published": "2026-12-17T21:07:16+00:00",
+      "fetch_status": "full",
+      "cve_ids": [],
+      "related_urls": [],
+      "quality_score": 1,
+      "feed_url": "https://www.microsoft.com/en-us/security/blog/feed/",
+      "feed_title": "Microsoft Security Blog"
+    },
+    {
+      "title": "Thrilled to announce @albinowax has been awarded Practitioner of the Year: Red Teamer / Offensive Operator category at the SANS Institute Difference M...",
+      "url": "https://x.com/PortSwigger/status/2133551289170567202",
+      "summary": "Thrilled to announce @albinowax has been awarded Practitioner of the Year: Red Teamer / Offensive Operator category at the SANS Institute Difference Maker Awards 2026. This award recognizes James and the @PortSwiggerRes team's significant contributions to web security research that continue to enable organizations to test and secure their web assets against the latest threats.",
+      "category": "XSignals",
+      "published": "2026-12-17T13:14:01+00:00",
+      "fetch_status": "full",
+      "cve_ids": [],
+      "related_urls": [],
+      "quality_score": 1,
+      "feed_url": "http://127.0.0.1:1200/twitter/user/PortSwigger",
+      "feed_title": "X / PortSwigger Research"
+    },
+    {
+      "title": "两层 QEMU 固件仿真环境搭建与调试",
+      "url": "https://xz.aliyun.com/news/93634",
+      "summary": "两层 QEMU 固件仿真环境搭建与调试 关于前段时间在客户那看到 DrayTek Vigor1000B 的 固件，我就好奇企业级的网络设备出现的具体问题和家用型的区别，仔细一看客户的还是2023年十月份的旧版本，心想着研究一下，但因为没有真实机器，我就在官网上找到了厂商发布的 .all 整包。 这是官网给的历史版本下载地址，方便各位取用： https://fw.draytek.com.tw/Vigor1000B/Firmware/ 最开始我也想省事，直接在 x86 Kali 上用 qemu-system-aarch64 起里面的 sohod64.bin ，结果串口信息很少，根本没法判断系统到底走到了哪一步。 后来换成了两层 QEMU：第一层先跑一个 Debian ARM64，第二层再使用固件 rootfs 里自带的厂商 QEMU 跑 DrayOS。这样虽然步骤多了，但每一层出问题都能单独排",
+      "category": "Chinese",
+      "published": "2026-12-17T12:10:46+00:00",
+      "fetch_status": "full",
+      "cve_ids": [],
+      "related_urls": [],
+      "quality_score": 1,
+      "feed_url": "https://xz.aliyun.com/feed",
+      "feed_title": "先知社区"
+    },
+    {
+      "title": "SiteServer CMS 检索分页接口模板二次解析导致前台 SQL 注入漏洞分析",
+      "url": "https://xz.aliyun.com/news/93698",
+      "summary": "摘要：某开源系统的检索分页接口用一段加密并签名的模板渲染分页 HTML，验签和 IsSqlBlocked 只覆盖了 template，拼进 onclick 的 ajaxDivId 却不在检查范围里；拼完的结果又被整体送回模板引擎做第二次解析。ajaxDivId 里的 {stl:sqlContent queryString=\"...\"} 因此被抽成元素并执行，最终落到 ExecuteScalar，分页按钮和报错回显里都能带出查询结果。where、union、order by 等词被设备拦截时，换成 sum(c=CHAR(...))、group_concat(if(...)) 仍可取数。同族的 dynamic、pagecontents 两个接口，执行的就是被检查的那一份，没有这个洞。 起因是一段毫不起眼的分页。检索页是 AJAX 的，输入关键词、翻页都不刷新整页，后端返回一段拼好的分页 HTM",
+      "category": "Chinese",
+      "published": "2026-12-17T11:45:38+00:00",
+      "fetch_status": "full",
+      "cve_ids": [],
+      "related_urls": [],
+      "quality_score": 1,
+      "feed_url": "https://xz.aliyun.com/feed",
+      "feed_title": "先知社区"
     },
     {
       "title": "The Future of OAuth Threats",
@@ -444,56 +704,17 @@
       "feed_title": "Unit 42"
     },
     {
-      "title": "I understand there are risk considerations, but if its: - a known bug hunter for Google - attendee of their live hacking events - under their nda for ...",
-      "url": "https://x.com/rez0__/status/2133288513437311061",
-      "summary": "I understand there are risk considerations, but if its: - a known bug hunter for Google - attendee of their live hacking events - under their nda for special programs - a trusted submitter of thousands of bugs - willing to ID verify Then why not let us help secure the planet!?? Joseph Thacker: oh look, another model that bug hunters (who have ethically reported 10 million+ bugs in the last few yea",
-      "category": "XSignals",
-      "published": "2026-12-16T19:49:50+00:00",
-      "fetch_status": "full",
-      "cve_ids": [],
-      "related_urls": [],
-      "quality_score": 1,
-      "feed_url": "http://127.0.0.1:1200/twitter/user/rez0__",
-      "feed_title": "X / rez0"
-    },
-    {
-      "title": "oh look, another model that bug hunters (who have ethically reported 10 million+ bugs in the last few years) can’t use",
-      "url": "https://x.com/rez0__/status/2133284905551372360",
-      "summary": "oh look, another model that bug hunters (who have ethically reported 10 million+ bugs in the last few years) can’t use Nagli: Meet Gemini Titanium, our new frontier cyber model, trained together with @GoogleDeepMind. The last 3 months have been the most interesting of my career, leading a post-training stream to help create a truly beautiful model, especially for penetration testing. Link: https:/",
-      "category": "XSignals",
-      "published": "2026-12-16T19:35:30+00:00",
-      "fetch_status": "full",
-      "cve_ids": [],
-      "related_urls": [],
-      "quality_score": 1,
-      "feed_url": "http://127.0.0.1:1200/twitter/user/rez0__",
-      "feed_title": "X / rez0"
-    },
-    {
-      "title": "California Brown Pelican",
-      "url": "https://simonwillison.net/2026/Dec/16/sighting-420517649/",
-      "summary": "California Brown Pelican, in Pillar Point Harbor, CA, US It's bad news that we still have these glorious pelicans on our local beaches at this time of year. Ocean conditions mean food is scarce, and these birds should have returned to the south end of their range for breeding season. International Bird Rescue wrote about this in A Tough Winter for Brown Pelicans Amid an Already Difficult Year for",
+      "title": "We found two security vulnerabilities in PewDiePie’s Odysseus AI workspace | Endor Labs",
+      "url": "https://www.endorlabs.com/learn/bro-your-ai-is-leaking-we-found-two-security-vulnerabilities-in-pewdiepies-odysseus-ai-workspace",
+      "summary": "A poisoned RSS headline could make PewDiePie's Odysseus AI run shell commands while you sleep. How Endor Labs AI SAST found two flaws, and how to fix them.",
       "category": "AISecurityLabs",
-      "published": "2026-12-16T16:35:00+00:00",
-      "fetch_status": "full",
+      "published": "2026-12-16T20:36:00+00:00",
+      "fetch_status": "rss_only",
       "cve_ids": [],
       "related_urls": [],
       "quality_score": 1,
-      "feed_url": "https://simonwillison.net/atom/everything/",
-      "feed_title": "Simon Willison"
-    },
-    {
-      "title": "Cover your hands!",
-      "url": "https://x.com/rez0__/status/2133201161754993099",
-      "summary": "Cover your hands! Intelligence (DesignArena): GPT-6.3 Astra can guess your phone password from a video. In 4 out of 5 videos taken with the phone screen completely obscured, 6.3 Astra guessed the correct password within its first 10 tries. Link: https://x.com/Intelligence_ai/status/2132995321836052915",
-      "category": "XSignals",
-      "published": "2026-12-16T14:02:44+00:00",
-      "fetch_status": "full",
-      "cve_ids": [],
-      "related_urls": [],
-      "quality_score": 1,
-      "feed_url": "http://127.0.0.1:1200/twitter/user/rez0__",
-      "feed_title": "X / rez0"
+      "feed_url": "https://www.endorlabs.com/learn/rss.xml",
+      "feed_title": "Endor Labs"
     },
     {
       "title": "What NSPM-19 Means for Securing Federal and Critical Infrastructure",
@@ -535,238 +756,121 @@
       "feed_title": "Aikido Security"
     },
     {
-      "title": "NemesIIS Aftermath: What Attackers Ran on 6,000 IIS Servers, Seen Without an Agent",
-      "url": "https://www.wiz.io/blog/nemesiis-aftermath-agentless-post-exploitation",
-      "summary": "Wiz Research used agentless scanning to find NemesIIS exploitation, and the exact commands attackers executed, across more than 6,000 cloud IIS servers.",
-      "category": "AISecurityLabs",
-      "published": "2026-12-15T20:19:30+00:00",
-      "fetch_status": "rss_only",
-      "cve_ids": [],
-      "related_urls": [],
-      "quality_score": 1,
-      "feed_url": "https://www.wiz.io/feed/rss.xml",
-      "feed_title": "Wiz Blog"
-    },
-    {
-      "title": "RT thijs: 6.3 astra can reconstruct shredded documents given just an overhead scan of the shreds. i shredded four documents with a cross cut (secure) ...",
-      "url": "https://x.com/rez0__/status/2132945241468473351",
-      "summary": "RT thijs 6.3 astra can reconstruct shredded documents given just an overhead scan of the shreds. i shredded four documents with a cross cut (secure) shredder. they were recovered perfectly in just 20 minutes. it had no prior context on the documents, or even how many!",
+      "title": "RT Vitor Falcão \"busfactor\": lol told skydive he was spending all my weekly usage and asked him to make a meme on that",
+      "url": "https://x.com/rez0__/status/2134693166142107900",
+      "summary": "RT Vitor Falcão \"busfactor\" lol told skydive he was spending all my weekly usage and asked him to make a meme on that",
       "category": "XSignals",
-      "published": "2026-12-15T19:49:59+00:00",
-      "fetch_status": "full",
-      "cve_ids": [],
-      "related_urls": [],
-      "quality_score": 1,
-      "feed_url": "http://127.0.0.1:1200/twitter/user/rez0__",
-      "feed_title": "X / rez0"
-    },
-    {
-      "title": "RT HackerOnTwoWheels: Our latest extreme severity report to @coinbase was closed as INTERNAL duplicate. Which is impossible since: 1- the technique is...",
-      "url": "https://x.com/rez0__/status/2132944539153498166",
-      "summary": "RT HackerOnTwoWheels Our latest extreme severity report to @coinbase was closed as INTERNAL duplicate. Which is impossible since: 1- the technique is novel and we discovered it ourselves. 2- The impact is way too serious to have been left knowingly unpatched. 3- it was only fixed after report was already triaged and acknowledged. Report is locked, so we cannot even talk there or request mediation.",
-      "category": "XSignals",
-      "published": "2026-12-15T19:31:41+00:00",
-      "fetch_status": "full",
-      "cve_ids": [],
-      "related_urls": [],
-      "quality_score": 1,
-      "feed_url": "http://127.0.0.1:1200/twitter/user/rez0__",
-      "feed_title": "X / rez0"
-    },
-    {
-      "title": "7 in 10 people who test web applications say testing falls short on depth, frequency or breadth. How do you scale routine testing and keep expert dept...",
-      "url": "https://x.com/PortSwigger/status/2132892726546829730",
-      "summary": "7 in 10 people who test web applications say testing falls short on depth, frequency or breadth. How do you scale routine testing and keep expert depth where it matters? Going Deeper: AI Agents and Pentesting 2026 👉 https://bit.ly/4jNBQGW #GoingDeeper\"",
-      "category": "XSignals",
-      "published": "2026-12-15T17:37:07+00:00",
-      "fetch_status": "full",
-      "cve_ids": [],
-      "related_urls": [],
-      "quality_score": 1,
-      "feed_url": "http://127.0.0.1:1200/twitter/user/PortSwigger",
-      "feed_title": "X / PortSwigger Research"
-    },
-    {
-      "title": "How GitHub Copilot Fusion can save energy on coding agent tasks",
-      "url": "https://blog.github.com/ai-and-ml/github-copilot/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks/",
-      "summary": "In a new analysis with Microsoft's AI for Good Lab, Copilot Fusion used an estimated 41% less energy per attempt than the runner-up on Terminal-Bench 4.1. The post How GitHub Copilot Fusion can save energy on coding agent tasks appeared first on The GitHub Blog .",
-      "category": "AISecurityLabs",
-      "published": "2026-12-15T16:00:00+00:00",
-      "fetch_status": "full",
-      "cve_ids": [],
-      "related_urls": [],
-      "quality_score": 1,
-      "feed_url": "https://github.blog/security/vulnerability-research/feed/",
-      "feed_title": "GitHub Security Lab"
-    },
-    {
-      "title": "Blockchain-Powered Malware: How 16 Open VSX Extensions Turned Ethereum into C2",
-      "url": "https://unit42.paloaltonetworks.com/open-vsx-solidity-malware-ethereum/",
-      "summary": "Our analysis of 16 malicious Open VSX Solidity extensions using Ethereum smart contracts for C2 and JPEG-embedded Trojans loaded directly into memory. The post Blockchain-Powered Malware: How 16 Open VSX Extensions Turned Ethereum into C2 appeared first on Unit 42 .",
-      "category": "AISecurityLabs",
-      "published": "2026-12-15T15:00:08+00:00",
-      "fetch_status": "full",
-      "cve_ids": [],
-      "related_urls": [],
-      "quality_score": 1,
-      "feed_url": "https://unit42.paloaltonetworks.com/feed/",
-      "feed_title": "Unit 42"
-    },
-    {
-      "title": "How Meesho lets AI clear low-risk pull requests",
-      "url": "https://openai.com/business/customer-stories/meesho-code-review-codex",
-      "summary": "Built with GPT‑6.1 Sol and the Codex SDK, Meesho’s code review system checks for proven bugs and flags higher-risk changes for human review.",
-      "category": "FirstParty",
-      "published": "2026-12-15T08:00:00+00:00",
-      "fetch_status": "rss_only",
-      "cve_ids": [],
-      "related_urls": [],
-      "quality_score": 1,
-      "feed_url": "https://openai.com/news/rss.xml",
-      "feed_title": "OpenAI News"
-    },
-    {
-      "title": "AI use is accelerating. So is the gap between companies.",
-      "url": "https://openai.com/index/enterprise-ai-in-2027",
-      "summary": "Enterprise AI use more than doubled in 2026, and agents spread across industries. See how frontier firms work with AI and how to prepare for agentic enterprises in 2027.",
-      "category": "FirstParty",
-      "published": "2026-12-15T06:00:00+00:00",
-      "fetch_status": "rss_only",
-      "cve_ids": [],
-      "related_urls": [],
-      "quality_score": 1,
-      "feed_url": "https://openai.com/news/rss.xml",
-      "feed_title": "OpenAI News"
-    },
-    {
-      "title": "Booba Project: A New Extortion Group Targeting Healthcare",
-      "url": "https://unit42.paloaltonetworks.com/booba-project-extortion/",
-      "summary": "Unit 42 analyzes a rising extortion threat hitting medical groups. Discover why reactive recovery fails and how to protect patient data. The post Booba Project: A New Extortion Group Targeting Healthcare appeared first on Unit 42 .",
-      "category": "AISecurityLabs",
-      "published": "2026-12-14T23:00:26+00:00",
-      "fetch_status": "full",
-      "cve_ids": [],
-      "related_urls": [],
-      "quality_score": 1,
-      "feed_url": "https://unit42.paloaltonetworks.com/feed/",
-      "feed_title": "Unit 42"
-    },
-    {
-      "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
-      "url": "https://openai.com/index/norad-tracks-santa-2026",
-      "summary": "Explore three holiday activities from OpenAI and NORAD in the Holiday Workshop. Dress up an elf, design your own toy, or put your own spin on a classic holiday story.",
-      "category": "FirstParty",
-      "published": "2026-12-14T20:00:00+00:00",
-      "fetch_status": "rss_only",
-      "cve_ids": [],
-      "related_urls": [],
-      "quality_score": 1,
-      "feed_url": "https://openai.com/news/rss.xml",
-      "feed_title": "OpenAI News"
-    },
-    {
-      "title": "36万份文件、8000万美元：雀巢这一夜，勒索团伙开了个天价",
-      "url": "https://www.anquanke.com/post/id/316657",
-      "summary": "",
-      "category": "Chinese",
-      "published": "2026-12-14T13:24:22+00:00",
-      "fetch_status": "title_only",
-      "cve_ids": [],
-      "related_urls": [],
-      "quality_score": 1,
-      "feed_url": "https://api.anquanke.com/data/v1/rss",
-      "feed_title": "安全客"
-    },
-    {
-      "title": "富士康被勒索 1 亿：55GB 员工数据挂上暗网",
-      "url": "https://www.anquanke.com/post/id/316651",
-      "summary": "",
-      "category": "Chinese",
-      "published": "2026-12-14T13:13:41+00:00",
-      "fetch_status": "title_only",
-      "cve_ids": [],
-      "related_urls": [],
-      "quality_score": 1,
-      "feed_url": "https://api.anquanke.com/data/v1/rss",
-      "feed_title": "安全客"
-    },
-    {
-      "title": "基于多级证据链的暴露面资产测绘工具 CyberCensus 设计与实现",
-      "url": "https://xz.aliyun.com/news/93468",
-      "summary": "CyberCensus 是我维护的开源暴露面测绘工具（Apache-2.0， https://github.com/Zerdon-me/CyberCensus ）：输入一个单位名称或域名，输出它在公网上的资产台账，每条带\"确认 / 疑似 / 剔除\"分级和证据链。 它的证据分级不是一开始就设计好的，而是在真实使用中跟着事故逐步演进的。这篇文章以事故为引子，重点拆每个设计的 代码实现和决策过程 ：问题是什么、这段代码在做什么、备选方案为什么不行。引用的都是当前版本源码，可以对着仓库核验。 先交代架构，后面反复用到： 数据面（被动源 / pivots / 平台聚合）──只产候选──▶ 判定面（A/B/C 证据分级）──▶ 人工复核 数据面可以随便脏，判定面只认证据。这条边界的实现要点：数据面与判定面之间 没有可信度传递 ——不管候选来自权威测绘平台还是垃圾反查站，进判定面时一律平等，证据说话。这",
-      "category": "Chinese",
-      "published": "2026-12-14T08:06:57+00:00",
-      "fetch_status": "full",
-      "cve_ids": [],
-      "related_urls": [],
-      "quality_score": 1,
-      "feed_url": "https://xz.aliyun.com/feed",
-      "feed_title": "先知社区"
-    },
-    {
-      "title": "TongWeb 7.0.4.3 EJB反序列化与HttpInvoker远程调用RCE漏洞分析",
-      "url": "https://xz.aliyun.com/news/93674",
-      "summary": "没有特殊说明的话，默认在7.0.4.3版本下复现。 前言 前段时间整理了tomcat的历史漏洞，准备趁热打铁，把其他web中间件也看一遍，比较一下有哪些异同。 关于环境搭建，网上可以找到docker镜像： https://hub.docker.com/r/xuwenkeke/tongweb 新一点的版本在其他论坛里也能找到，可以让AI帮忙全网搜索，说不定会有意外惊喜。 搭建和许可证的问题也交给AI就行。 端口分析 分析一个应用的攻击面时，先检查它有哪些端口： 这里我使用脚本根据PID让系统列出了这个进程及其子进程持有的套接字，可以看到一共有7个端口。 Protocol LocalAddress LocalPort PID Service TCP 0.0.0.0 47117 184 JDWP TCP :: 34969 184 Unknown TCP :: 9060 184 HTTP TCP",
-      "category": "Chinese",
-      "published": "2026-12-14T07:20:48+00:00",
-      "fetch_status": "full",
-      "cve_ids": [],
-      "related_urls": [],
-      "quality_score": 1,
-      "feed_url": "https://xz.aliyun.com/feed",
-      "feed_title": "先知社区"
-    },
-    {
-      "title": "基于 Go 的终端应急响应分析平台设计与实现",
-      "url": "https://xz.aliyun.com/news/93640",
-      "summary": "从采集到研判：终端应急响应分析平台 本人做安全运营，业余用 Go 写了这套平台。它不是常驻 EDR，而是现场采一份快照，带回控制台做规则研判，再用证据约束的大模型把链路说清楚。 这篇要说明的是三道门，不是菜单有多少项。会话门用 LogonId 把远程登录和随后的计划任务绑在 30 秒里，5 分钟的反例必须拆开。签名门把文件分成已签名、未签名、签名无效，目录名像随机串不够告警。模型门只把已经收敛的命中放进提示词，回答里的路径必须能回到表里。 一、为什么自己做 日志往往不能出内网，商业取证平台采购和私有化都要等，规则也改不进产品。采集脚本、杀软导出、表格也能看，但采集、上传、匹配、看进程、看外联、看持久化、再问一句有没有后门，散在好几套工具里。 平台收到一个控制台里。分析平台默认端口 8000，规则后台 8001。每份报告一份 SQLite（analysis.db）。平台库可以是 SQLite",
-      "category": "Chinese",
-      "published": "2026-12-14T02:25:29+00:00",
-      "fetch_status": "full",
-      "cve_ids": [],
-      "related_urls": [],
-      "quality_score": 1,
-      "feed_url": "https://xz.aliyun.com/feed",
-      "feed_title": "先知社区"
-    },
-    {
-      "title": "从工程视角下拆解 RLHF 如何把“意图判定”写进残差流与安全护栏底层机制",
-      "url": "https://xz.aliyun.com/news/93671",
-      "summary": "前言：AI 时代下的\"栅栏\"与\"斧头\" 在 AI 时代下，模型的能力越来越强，由于现在模型能力上来了，各家对 \"安全\" 的态度也各有不同，当前大致能看到三种玩法： 有的厂商从源头下手，比如 Kimi K3.1pro 干脆把训练阶段的网络安全相关数据删除，让模型学不到，只要训练中期和强化学习阶段都剔除网络相关数据，模型下游的网络安全能力会明显变弱， 有的反过来，把 Cyber 这种高危能力从模型里单独移出，你想用就得单独申请，避免用户拿去做恶意的漏洞利用、网络攻击那些事，像 DeepSeek、MiniMax 就是这么干的 还有的 AI 厂商是给模型加一层安全护栏，例如阿里开源的 PGuard 就是这种思路——尽管不一定拦得住所有危险指令，但至少能挡住大部分直接伸手的 三种玩法本质上都是因为模型太能打了，安全能力不能像以前那样随便就放出去，避免危害社会基础设施 正所谓上有政策、下有对策。安全限",
-      "category": "Chinese",
-      "published": "2026-12-13T20:40:46+00:00",
-      "fetch_status": "full",
-      "cve_ids": [],
-      "related_urls": [],
-      "quality_score": 1,
-      "feed_url": "https://xz.aliyun.com/feed",
-      "feed_title": "先知社区"
-    },
-    {
-      "title": "Pwned as intended: weaponizing documentation at scale",
-      "url": "https://portswigger.net/research/pwned-as-intended",
-      "summary": "TLDR This research uncovers a series of common infrastructure misconfigurations that lead to severe security vulnerabilities: authentication bypass through Akamai Pragma variable disclosure, platform-",
-      "category": "AISecurityLabs",
-      "published": "2026-12-12T17:00:00+00:00",
-      "fetch_status": "full",
-      "cve_ids": [],
-      "related_urls": [],
-      "quality_score": 1,
-      "feed_url": "https://portswigger.net/research/rss",
-      "feed_title": "PortSwigger Research"
-    },
-    {
-      "title": "If you’ve got time to read it all, we can’t be friends.",
-      "url": "https://x.com/rez0__/status/2133393414398078985",
-      "summary": "If you’ve got time to read it all, we can’t be friends. Jake Keuhlen: If you also love today's xkcd, we can be friends. Link: https://x.com/JakeKeuhlen/status/2133281018673311990",
-      "category": "XSignals",
-      "published": "2026-12-17T02:46:41+00:00",
+      "published": "2026-12-20T15:50:10+00:00",
       "fetch_status": "rss_only",
       "cve_ids": [],
       "related_urls": [],
       "quality_score": 0,
       "feed_url": "http://127.0.0.1:1200/twitter/user/rez0__",
       "feed_title": "X / rez0"
+    },
+    {
+      "title": "RT bugcrowd: Why hacking agents struggle to get past login 🤔 @rez0__ tells us why:",
+      "url": "https://x.com/rez0__/status/2134789937153159649",
+      "summary": "RT bugcrowd Why hacking agents struggle to get past login 🤔 @rez0__ tells us why:",
+      "category": "XSignals",
+      "published": "2026-12-19T14:03:06+00:00",
+      "fetch_status": "rss_only",
+      "cve_ids": [],
+      "related_urls": [],
+      "quality_score": 0,
+      "feed_url": "http://127.0.0.1:1200/twitter/user/rez0__",
+      "feed_title": "X / rez0"
+    },
+    {
+      "title": "Security by deception is back. Was it ever gone?",
+      "url": "https://www.aikido.dev/blog/deception-technology-history-honeypots",
+      "summary": "Cyber deception stalled because decoys were expensive and easy to spot. AI made deception technology cheap for defenders and a drain on attackers. Category: News",
+      "category": "AISecurityLabs",
+      "published": "2026-12-18T18:42:00+00:00",
+      "fetch_status": "rss_only",
+      "cve_ids": [],
+      "related_urls": [],
+      "quality_score": 0,
+      "feed_url": "https://www.aikido.dev/blog/rss.xml",
+      "feed_title": "Aikido Security"
+    },
+    {
+      "title": "Adding custom CodeQL queries to Code Scanning",
+      "url": "https://blog.github.com/security/adding-custom-codeql-queries-to-code-scanning/",
+      "summary": "Learn how to configure options in the advanced setup and add custom CodeQL queries. The post Adding custom CodeQL queries to Code Scanning appeared first on The GitHub Blog .",
+      "category": "AISecurityLabs",
+      "published": "2026-12-18T16:00:00+00:00",
+      "fetch_status": "rss_only",
+      "cve_ids": [],
+      "related_urls": [],
+      "quality_score": 0,
+      "feed_url": "https://github.blog/security/vulnerability-research/feed/",
+      "feed_title": "GitHub Security Lab"
+    },
+    {
+      "title": "How we built Intelligent UI in ChatGPT",
+      "url": "https://openai.com/index/how-we-built-intelligent-ui",
+      "summary": "Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers.",
+      "category": "FirstParty",
+      "published": "2026-12-18T08:00:00+00:00",
+      "fetch_status": "rss_only",
+      "cve_ids": [],
+      "related_urls": [],
+      "quality_score": 0,
+      "feed_url": "https://openai.com/news/rss.xml",
+      "feed_title": "OpenAI News"
+    },
+    {
+      "title": "Introducing GPT-Live-1.2 with full-duplex video",
+      "url": "https://openai.com/index/introducing-gpt-live-1-2",
+      "summary": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.",
+      "category": "FirstParty",
+      "published": "2026-12-18T08:00:00+00:00",
+      "fetch_status": "rss_only",
+      "cve_ids": [],
+      "related_urls": [],
+      "quality_score": 0,
+      "feed_url": "https://openai.com/news/rss.xml",
+      "feed_title": "OpenAI News"
+    },
+    {
+      "title": "[AI安全论文] (57)UsenixSec26 AttriGuard：通过工具调用的因果归因抵御LLM智能体中的间接提示注入",
+      "url": "https://mp.weixin.qq.com/s?__biz=Mzg5MTM5ODU2Mg==&mid=2247503503&idx=1&sn=4d605d0ce0e04bbb5d8a7ddfdc7285c6",
+      "summary": "智能体间接提示注入攻防，希望您喜欢！",
+      "category": "Chinese",
+      "published": "2026-12-18T02:37:00+00:00",
+      "fetch_status": "title_only",
+      "cve_ids": [],
+      "related_urls": [],
+      "quality_score": 0,
+      "feed_url": "https://wechat2rss.xlab.app/feed/ac86a71f04b6d10cc5a87ec9ecc8c94fff5d80d1.xml",
+      "feed_title": "娜璋AI安全之家"
+    },
+    {
+      "title": "We Ran Evo on 1,000+ of Our Own Repos: Our Post-Quantum Answers Got Faster, Cheaper, and More Complete",
+      "url": "https://snyk.io/blog/evo-cbom-post-quantum-benchmark/",
+      "summary": "Snyk tested Evo CBOM across more than 1,000 repositories. With a cryptography inventory, an AI agent found more, answered faster, and usually cost less.",
+      "category": "AISecurityLabs",
+      "published": "2026-12-18T00:00:00+00:00",
+      "fetch_status": "rss_only",
+      "cve_ids": [],
+      "related_urls": [],
+      "quality_score": 0,
+      "feed_url": "https://snyk.io/blog/feed/",
+      "feed_title": "Snyk Blog"
+    },
+    {
+      "title": "How to Evaluate Agentic Development Security Tools: Takeaways From Snyk Webinar Featuring Forrester",
+      "url": "https://snyk.io/blog/evaluate-agentic-development-security-tools-forrester/",
+      "summary": "",
+      "category": "AISecurityLabs",
+      "published": "2026-12-17T05:00:00+00:00",
+      "fetch_status": "title_only",
+      "cve_ids": [],
+      "related_urls": [],
+      "quality_score": 0,
+      "feed_url": "https://snyk.io/blog/feed/",
+      "feed_title": "Snyk Blog"
     },
     {
       "title": "Yo! 🔥 Found a new way to reliably compromise Claude Duet (and Cowork). Even Fable 5.2 couldn't prevent it. 😈 Anthropic rated it Critical (CVSS 9...",
@@ -873,32 +977,6 @@
       "feed_title": "Wiz Blog"
     },
     {
-      "title": "daybreak: on *required to use a model that is 3 generations behind",
-      "url": "https://x.com/rez0__/status/2133189186803159373",
-      "summary": "daybreak: on *required to use a model that is 3 generations behind",
-      "category": "XSignals",
-      "published": "2026-12-16T13:15:09+00:00",
-      "fetch_status": "rss_only",
-      "cve_ids": [],
-      "related_urls": [],
-      "quality_score": 0,
-      "feed_url": "http://127.0.0.1:1200/twitter/user/rez0__",
-      "feed_title": "X / rez0"
-    },
-    {
-      "title": "RT Xinyang Ge: contributed to over half of the cves fixed in today's chrome release (129 out of 236). i predict all security-critical software will be...",
-      "url": "https://x.com/rez0__/status/2133226034883350996",
-      "summary": "RT Xinyang Ge contributed to over half of the cves fixed in today's chrome release (129 out of 236). i predict all security-critical software will be rewritten in 2027.",
-      "category": "XSignals",
-      "published": "2026-12-16T06:56:06+00:00",
-      "fetch_status": "rss_only",
-      "cve_ids": [],
-      "related_urls": [],
-      "quality_score": 0,
-      "feed_url": "http://127.0.0.1:1200/twitter/user/rez0__",
-      "feed_title": "X / rez0"
-    },
-    {
       "title": "What Building the Snyk Software Factory Taught Us",
       "url": "https://snyk.io/blog/building-snyk-software-factory-ai-agents/",
       "summary": "Building Snyk’s agent-powered software factory helped teams ship security capabilities faster—and revealed what it takes to make agent-driven development work.",
@@ -910,149 +988,6 @@
       "quality_score": 0,
       "feed_url": "https://snyk.io/blog/feed/",
       "feed_title": "Snyk Blog"
-    },
-    {
-      "title": "How a Shared Platform Is Changing the Way Cisco Reaches Regulated Markets",
-      "url": "https://blogs.cisco.com/security/how-a-shared-platform-is-changing-the-way-cisco-reaches-regulated-markets/",
-      "summary": "Cisco's F9 Platform turns compliance from a per-product barrier into a shared, reusable engineering capability — cutting audit-readiness time by 90% and earning Cisco's 2026 Pinnacle Velocity Award.",
-      "category": "AISecurityLabs",
-      "published": "2026-12-15T16:00:32+00:00",
-      "fetch_status": "rss_only",
-      "cve_ids": [],
-      "related_urls": [],
-      "quality_score": 0,
-      "feed_url": "https://blogs.cisco.com/security/feed",
-      "feed_title": "Cisco Security Blog"
-    },
-    {
-      "title": "From NSA Guidance to Action: Planning Your Post-Quantum Migration with Snyk",
-      "url": "https://snyk.io/blog/planning-your-post-quantum-migration-snyk/",
-      "summary": "NSA guidance makes cryptographic inventory the first step toward post-quantum migration. Learn how Snyk helps find at-risk algorithms in code, endpoints, and container images.",
-      "category": "AISecurityLabs",
-      "published": "2026-12-15T04:00:00+00:00",
-      "fetch_status": "rss_only",
-      "cve_ids": [],
-      "related_urls": [],
-      "quality_score": 0,
-      "feed_url": "https://snyk.io/blog/feed/",
-      "feed_title": "Snyk Blog"
-    },
-    {
-      "title": "ZeroDay.Cloud 2026 Results: $810,000 Awarded Across 12 Confirmed Zero-Days",
-      "url": "https://www.wiz.io/blog/zeroday-cloud-2026-hacking-competition-results",
-      "summary": "At the competition hosted by Wiz Research at Black Hat Europe, researchers from around the globe exploited open-source software that underpins cloud and AI infrastructure",
-      "category": "AISecurityLabs",
-      "published": "2026-12-14T18:17:37+00:00",
-      "fetch_status": "rss_only",
-      "cve_ids": [],
-      "related_urls": [],
-      "quality_score": 0,
-      "feed_url": "https://www.wiz.io/feed/rss.xml",
-      "feed_title": "Wiz Blog"
-    },
-    {
-      "title": "Secure Every Connection Without Slowing Education",
-      "url": "https://blogs.cisco.com/security/secure-every-connection-without-slowing-education/",
-      "summary": "See how Cisco Access Manager helps lean education IT teams simplify network access, protect sensitive systems, and keep students and staff connected.",
-      "category": "AISecurityLabs",
-      "published": "2026-12-14T16:00:37+00:00",
-      "fetch_status": "rss_only",
-      "cve_ids": [],
-      "related_urls": [],
-      "quality_score": 0,
-      "feed_url": "https://blogs.cisco.com/security/feed",
-      "feed_title": "Cisco Security Blog"
-    },
-    {
-      "title": "Introducing Sidequest",
-      "url": "https://www.aikido.dev/blog/aikido-sidequest-ai-attacker-decoys",
-      "summary": "Aikido Sidequest feeds AI attackers fake leads like leaked .env files and exposed git repos, so automated probes burn their time and tokens on decoys. Category: Company Updates",
-      "category": "AISecurityLabs",
-      "published": "2026-12-14T14:11:00+00:00",
-      "fetch_status": "rss_only",
-      "cve_ids": [],
-      "related_urls": [],
-      "quality_score": 0,
-      "feed_url": "https://www.aikido.dev/blog/rss.xml",
-      "feed_title": "Aikido Security"
-    },
-    {
-      "title": "Introducing Cryptographic Bill of Materials (CBOM) exports | Endor Labs",
-      "url": "https://www.endorlabs.com/learn/introducing-cryptographic-bill-of-materials-cbom-exports",
-      "summary": "Endor Labs now records the cryptography your code calls and exports it as a Cryptographic Bill of Materials (CBOM) in CycloneDX alongside your SBOM.",
-      "category": "AISecurityLabs",
-      "published": "2026-12-14T14:00:00+00:00",
-      "fetch_status": "rss_only",
-      "cve_ids": [],
-      "related_urls": [],
-      "quality_score": 0,
-      "feed_url": "https://www.endorlabs.com/learn/rss.xml",
-      "feed_title": "Endor Labs"
-    },
-    {
-      "title": "底层模型备过案就安全了？公安部通报：200余款AI服务连等保都没做",
-      "url": "https://www.anquanke.com/post/id/316660",
-      "summary": "",
-      "category": "Chinese",
-      "published": "2026-12-14T13:26:48+00:00",
-      "fetch_status": "title_only",
-      "cve_ids": [],
-      "related_urls": [],
-      "quality_score": 0,
-      "feed_url": "https://api.anquanke.com/data/v1/rss",
-      "feed_title": "安全客"
-    },
-    {
-      "title": "你下架一个AI黑客框架，它反手长出7596个",
-      "url": "https://www.anquanke.com/post/id/316654",
-      "summary": "",
-      "category": "Chinese",
-      "published": "2026-12-14T13:20:57+00:00",
-      "fetch_status": "title_only",
-      "cve_ids": [],
-      "related_urls": [],
-      "quality_score": 0,
-      "feed_url": "https://api.anquanke.com/data/v1/rss",
-      "feed_title": "安全客"
-    },
-    {
-      "title": "Top 7 Microsoft Defender for Cloud alternatives in 2026",
-      "url": "https://www.aikido.dev/blog/microsoft-defender-alternatives",
-      "summary": "Compare seven Microsoft Defender for Cloud alternatives for container fixes, patched images and runtime protection, with clear deployment trade-offs. Category: DevSec Tools & Comparisons",
-      "category": "AISecurityLabs",
-      "published": "2026-12-12T16:53:00+00:00",
-      "fetch_status": "rss_only",
-      "cve_ids": [],
-      "related_urls": [],
-      "quality_score": 0,
-      "feed_url": "https://www.aikido.dev/blog/rss.xml",
-      "feed_title": "Aikido Security"
-    },
-    {
-      "title": "Top Echo.ai alternatives for hardened container images in 2026",
-      "url": "https://www.aikido.dev/blog/echo-alternatives",
-      "summary": "Compare the top Echo alternatives in 2026, from tools that patch the base images you already run to hardened catalogs you'd migrate onto. Category: DevSec Tools & Comparisons",
-      "category": "AISecurityLabs",
-      "published": "2026-12-12T15:41:00+00:00",
-      "fetch_status": "rss_only",
-      "cve_ids": [],
-      "related_urls": [],
-      "quality_score": 0,
-      "feed_url": "https://www.aikido.dev/blog/rss.xml",
-      "feed_title": "Aikido Security"
-    },
-    {
-      "title": "| Endor Labs",
-      "url": "https://www.endorlabs.com/learn/bro-your-ai-is-leaking-we-found-two-security-vulnerabilities-in-pewdiepies-odysseus-ai-workspace",
-      "summary": "",
-      "category": "AISecurityLabs",
-      "published": "2026-12-16T20:36:00+00:00",
-      "fetch_status": "title_only",
-      "cve_ids": [],
-      "related_urls": [],
-      "quality_score": -1,
-      "feed_url": "https://www.endorlabs.com/learn/rss.xml",
-      "feed_title": "Endor Labs"
     },
     {
       "title": "170 万本护照躺在泄露数据里：樟宜机场栽在一次云端「辅助系统」上",
